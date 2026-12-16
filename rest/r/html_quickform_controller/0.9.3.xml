@@ -27,6 +27,6 @@ a POTENTIAL BC BREAK, so pay attention if you wrote your own Actions.
 * Back action in modal forms does not validate the page anymore (the previous behaviour was
 non-intuitive, thanks to Bob Van Zant for reporting).</n>
  <f>11683</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

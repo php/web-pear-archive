@@ -16,6 +16,6 @@
  <da>2003-09-05 18:38:00</da>
  <n>fixed bug with zero as tag content in createTagFromArray and createTag</n>
  <f>5094</f>
- <g>https://pear.php.net/get/XML_Util-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

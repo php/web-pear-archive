@@ -40,6 +40,6 @@
 - Fixed bug #558 : PHPCBF adds brace for ELSE IF split over multiple lines
 - Fixed bug #564 : Generic MultipleStatementAlignment sniff reports incorrect errors for multiple assignments on a single line</n>
  <f>467430</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.1</g>
  <x xlink:href="package.2.3.1.xml"/>
 </r>

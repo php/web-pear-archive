@@ -20,6 +20,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
 * Show request information in debug mode.  Request 8240.
 * Creating the payload before opening a socket connection.  Request 11981.</n>
  <f>31717</f>
- <g>https://pear.php.net/get/XML_RPC-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

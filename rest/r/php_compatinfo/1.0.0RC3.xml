@@ -18,6 +18,6 @@ which shows which functions require which version and CLI output script
  <da>2005-01-11 00:21:47</da>
  <n>Fixed bug #2771</n>
  <f>94804</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

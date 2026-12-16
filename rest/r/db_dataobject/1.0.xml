@@ -39,6 +39,6 @@
   be a little unstable especially with Zend Encoder. (Note: if DataObjects causes crashes 
   , remove the overload code at the bottom of DataObjects.php)</n>
  <f>26278</f>
- <g>https://pear.php.net/get/DB_DataObject-1.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

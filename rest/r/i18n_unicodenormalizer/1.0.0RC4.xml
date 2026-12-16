@@ -22,6 +22,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
  <n>* Fixed Bug #11674: test failures on 64-bit Linux, 
 actually due to PHP Bug #42101: mb_substr error if length = PHP_INT_MAX</n>
  <f>2154550</f>
- <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

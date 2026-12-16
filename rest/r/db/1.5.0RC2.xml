@@ -41,6 +41,6 @@ Bugs fixed:
 - SQLite driver now passes all the tests
 - Various others bugfixes</n>
  <f>68128</f>
- <g>https://pear.php.net/get/DB-1.5.0RC2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.5.0RC2</g>
  <x xlink:href="package.1.5.0RC2.xml"/>
 </r>

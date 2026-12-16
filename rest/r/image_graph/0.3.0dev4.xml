@@ -16,6 +16,6 @@
  <da>2005-01-28 03:22:32</da>
  <n>Fixed problem with logarithmic axis causing an infinite loop</n>
  <f>144077</f>
- <g>https://pear.php.net/get/Image_Graph-0.3.0dev4.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.3.0dev4</g>
  <x xlink:href="package.0.3.0dev4.xml"/>
 </r>

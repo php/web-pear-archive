@@ -45,6 +45,6 @@ you might want (default used PEAR_Error object)
          CHM/  download (190 kb) the Windows Help Compiled version
          PDF/  download (757 kb) the Acrobat Reader version</n>
  <f>359992</f>
- <g>https://pear.php.net/get/HTML_Progress-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

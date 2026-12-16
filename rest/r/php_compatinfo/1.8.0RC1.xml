@@ -37,6 +37,6 @@ the new API.
 - Test Suites (Standard, Bugs, Cli) included in this first release candidate
 are full compatible with API 1.8.0</n>
  <f>144430</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0RC1</g>
  <x xlink:href="package.1.8.0RC1.xml"/>
 </r>

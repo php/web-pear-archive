@@ -18,6 +18,6 @@
  <n>Improved handling of atom:text construct to allow for more media types (thanks to Mohanaraj Gonpala Krishnan for initial patch)
 Fixed typos and removed duplicate return statements (request #8445)</n>
  <f>74325</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

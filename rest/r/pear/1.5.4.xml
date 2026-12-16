@@ -46,6 +46,6 @@ see http://pear.php.net/news/vulnerability2.php
 * Fix Bug #10865: using --packagingroot regression [tias/cellog]
 * Fix Bug #10873: pear channel-discover broken - pear temp directories not writeable [cellog]</n>
  <f>293070</f>
- <g>https://pear.php.net/get/PEAR-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

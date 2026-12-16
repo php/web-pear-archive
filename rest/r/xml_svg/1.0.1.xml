@@ -17,6 +17,6 @@
  <da>2006-04-12 17:44:25</da>
  <n>Use htmlspecialchars() instead of htmlentities() in XML_SVG_Textpath::printElement() (PEAR Bug #4961).</n>
  <f>5225</f>
- <g>https://pear.php.net/get/XML_SVG-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/XML_SVG-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

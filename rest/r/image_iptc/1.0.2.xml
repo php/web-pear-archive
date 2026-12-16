@@ -16,6 +16,6 @@
  <da>2003-08-12 14:21:00</da>
  <n>Added a patch contributed by Pierre-Alain Joye which checks if the supplied tag to getTag() method is already set avoiding a possible E_NOTICE.</n>
  <f>3530</f>
- <g>https://pear.php.net/get/Image_IPTC-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Image_IPTC-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

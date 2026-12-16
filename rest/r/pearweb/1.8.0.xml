@@ -18,6 +18,6 @@
 * implement REST1.2 (maintainer role information in p/maintainers2.xml)
 * Fixed bug #9127 extending make_ticket_links() matched words [mj]</n>
  <f>873071</f>
- <g>https://pear.php.net/get/pearweb-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

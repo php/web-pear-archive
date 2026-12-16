@@ -49,6 +49,6 @@
 * Fix Bug #17359: loadExtension() fails over missing dl() when used in multithread env [dufuz]
 * Fix Bug #17378: pear info $package fails if directory with that name exists [dufuz]</n>
  <f>293587</f>
- <g>https://pear.php.net/get/PEAR-1.9.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.9.1</g>
  <x xlink:href="package.1.9.1.xml"/>
 </r>

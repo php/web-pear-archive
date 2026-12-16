@@ -19,6 +19,6 @@ If you are using MS-CHAP you need also the mhash extension.
  <da>2003-02-01 22:36:00</da>
  <n>* Fully functional and reasonably tested</n>
  <f>7548</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.0.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

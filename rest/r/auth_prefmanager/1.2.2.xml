@@ -20,6 +20,6 @@ to obtain the user's id - including your own code.</d>
 
 Bug #19408	package installs files to extra Auth subdir</n>
  <f>10376</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

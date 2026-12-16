@@ -21,6 +21,6 @@ font size for a given text box.
  <da>2004-09-23 06:43:00</da>
  <n>* Fixed bug 2265: Init a heigth without a canvas.</n>
  <f>12603</f>
- <g>https://pear.php.net/get/Image_Text-0.5.2beta2.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.5.2beta2</g>
  <x xlink:href="package.0.5.2beta2.xml"/>
 </r>

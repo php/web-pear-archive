@@ -72,6 +72,6 @@ Currently, the following decorators are provided:
 - Added a new &quot;encoding&quot; column to the langsAvail table
 - New xml container by Olivier Guilyardi</n>
  <f>32676</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta3.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta3</g>
  <x xlink:href="package.2.0.0beta3.xml"/>
 </r>

@@ -18,6 +18,6 @@
 - Fix coding style problems
 - BC break: Add real visibility to properties and methods</n>
  <f>125576</f>
- <g>https://pear.php.net/get/Text_LanguageDetect-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Text_LanguageDetect-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

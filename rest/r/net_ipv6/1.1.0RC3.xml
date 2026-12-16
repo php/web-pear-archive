@@ -21,6 +21,6 @@
  <n>Fix Bug #12442, thanks to pear at erikdebruijn dot nl
 + add getNetmaskSpec()</n>
  <f>5261</f>
- <g>https://pear.php.net/get/Net_IPv6-1.1.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.1.0RC3</g>
  <x xlink:href="package.1.1.0RC3.xml"/>
 </r>

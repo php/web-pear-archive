@@ -26,6 +26,6 @@ ways are found to use it.  When the API stabilizes, the stability will increase.
 
 - fixed #158: total screwup in example if SAN entered in FEN box</n>
  <f>50978</f>
- <g>https://pear.php.net/get/Games_Chess-0.6alpha.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-0.6alpha</g>
  <x xlink:href="package.0.6alpha.xml"/>
 </r>

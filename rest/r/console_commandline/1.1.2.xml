@@ -32,6 +32,6 @@ Main features:
 * added the possibility to pass &quot;false&quot; as exitCode to the display*() methods to prevent exit() calls,
 * fixed some typos in code comments.</n>
  <f>38508</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

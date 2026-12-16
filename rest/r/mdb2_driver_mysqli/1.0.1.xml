@@ -30,6 +30,6 @@
 open todo item:
 - use native prepared queries for prepared SELECT statements</n>
  <f>24906</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

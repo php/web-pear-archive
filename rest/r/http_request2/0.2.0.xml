@@ -43,6 +43,6 @@ Fixes:
    encoding (bug #15305)
  * Curl Adapter now passes full request headers in 'sentHeaders' event</n>
  <f>49399</f>
- <g>https://pear.php.net/get/HTTP_Request2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

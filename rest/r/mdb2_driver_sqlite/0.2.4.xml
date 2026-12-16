@@ -33,6 +33,6 @@ open todo items:
 - the test replace test fails because sqlite reports an incorrect affected rows
   value when no existing data was replaced</n>
  <f>18448</f>
- <g>https://pear.php.net/get/MDB2_Driver_sqlite-0.2.4.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_sqlite-0.2.4</g>
  <x xlink:href="package.0.2.4.xml"/>
 </r>

@@ -34,6 +34,6 @@ Bug #19014	remove error_reporting (for PEAR QA team)
 
 Request #19299	Handle max + exclude version</n>
  <f>55600</f>
- <g>https://pear.php.net/get/PEAR_Command_Packaging-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Command_Packaging-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

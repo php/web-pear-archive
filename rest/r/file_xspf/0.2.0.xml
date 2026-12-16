@@ -15,6 +15,6 @@
  <da>2006-02-01 08:58:23</da>
  <n>This is a bug fix release.  Solved issues #6548 and #6649.  Thanks to norman at dontblink dot com for the diff for Track.php!</n>
  <f>17738</f>
- <g>https://pear.php.net/get/File_XSPF-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_XSPF-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

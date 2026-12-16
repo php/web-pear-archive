@@ -16,6 +16,6 @@
  <n>* Fix header height if first data row has more than one line (Bug #11064).
 * Fix notice if header is not set.</n>
  <f>7485</f>
- <g>https://pear.php.net/get/Console_Table-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

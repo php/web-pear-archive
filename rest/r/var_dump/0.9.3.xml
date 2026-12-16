@@ -29,6 +29,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
 - Corrected whenever parts of a string are matched by the internal regexp.
 - Added an option to show end-of-lines, by inserting a char before newlines.</n>
  <f>11025</f>
- <g>https://pear.php.net/get/Var_Dump-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

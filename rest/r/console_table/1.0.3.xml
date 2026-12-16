@@ -20,6 +20,6 @@
 * Fix notice if no data has been provided (Bug 5851).
 * Added multibyte support (Requests 2934 and 7014).</n>
  <f>5711</f>
- <g>https://pear.php.net/get/Console_Table-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

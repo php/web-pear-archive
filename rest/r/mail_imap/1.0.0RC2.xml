@@ -30,6 +30,6 @@ by imap_delete when using an array.
 Altered Mail_IMAP::extractMIME to accept either an array of MIME types or
 a single string.</n>
  <f>17076</f>
- <g>https://pear.php.net/get/Mail_IMAP-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAP-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

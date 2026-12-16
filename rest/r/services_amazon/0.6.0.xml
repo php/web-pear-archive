@@ -28,6 +28,6 @@ Services_Amazon:
  <n>Services_AmazonECS4 (AmazonECS4.php):
 * Fixed Bug #8182: _checkContentError() always returns an error when doBatch() is called</n>
  <f>17372</f>
- <g>https://pear.php.net/get/Services_Amazon-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

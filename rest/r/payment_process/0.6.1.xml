@@ -20,6 +20,6 @@
 * Added missing LinkPoint.php driver file.
 * Added optional dependency for XML_Parser for LinkPoint driver.</n>
  <f>32522</f>
- <g>https://pear.php.net/get/Payment_Process-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

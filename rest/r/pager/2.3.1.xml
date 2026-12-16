@@ -21,6 +21,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - if the value of &quot;arg_separator.output&quot; in php.ini is &quot;&amp;amp;&quot;, don't encode it again
 - tweaked Pager_Wrapper query rewriting function, now it is fully case insensitive</n>
  <f>23180</f>
- <g>https://pear.php.net/get/Pager-2.3.1.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.1</g>
  <x xlink:href="package.2.3.1.xml"/>
 </r>

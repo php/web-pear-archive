@@ -109,6 +109,6 @@ into an output XML tree without the need for XSLT.
   that provides default element handlers the old behaviour can
   be achieved.</n>
  <f>13302</f>
- <g>https://pear.php.net/get/XML_Transformer-0.7.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-0.7</g>
  <x xlink:href="package.0.7.xml"/>
 </r>

@@ -68,6 +68,6 @@ Bug fixes
 Backwards compatibility issues
   * Methods marked as deprecated in release 0.4.0 are now removed</n>
  <f>138925</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

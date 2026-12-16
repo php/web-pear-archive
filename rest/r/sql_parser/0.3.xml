@@ -22,6 +22,6 @@ Mostly focusing on the Lexer this time.
 * Add support for ellipsis tokens
 * Removed extraneous negative-number parsing</n>
  <f>15459</f>
- <g>https://pear.php.net/get/SQL_Parser-0.3.tgz</g>
+ <g>https://pear.php.net/get/SQL_Parser-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

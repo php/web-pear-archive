@@ -38,6 +38,6 @@ More are soon to follow.
  <n>* one file was not included in the 0.8 distribution
 * Administration class DB_Medium now extends from the DB_Common admin class</n>
  <f>108949</f>
- <g>https://pear.php.net/get/LiveUser-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

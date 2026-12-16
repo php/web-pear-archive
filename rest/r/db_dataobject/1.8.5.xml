@@ -58,6 +58,6 @@
         your extended generator.. it however needs some support in dataobjects so currently 
         flagged as EXPERIMENTAL</n>
  <f>61135</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.5.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.5</g>
  <x xlink:href="package.1.8.5.xml"/>
 </r>

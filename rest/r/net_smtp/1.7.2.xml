@@ -15,6 +15,6 @@
  <da>2016-05-29 20:35:45</da>
  <n>- Fix size calculation when headers are provided (#27)</n>
  <f>14795</f>
- <g>https://pear.php.net/get/Net_SMTP-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

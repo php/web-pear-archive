@@ -26,6 +26,6 @@ circumvent the warnings/errors given by some versions
 of the PHP interpreter. Thanks to Stephen Evans for
 pointing this problem out.</n>
  <f>7083</f>
- <g>https://pear.php.net/get/Math_Stats-0.8.5.tgz</g>
+ <g>https://pear.php.net/get/Math_Stats-0.8.5</g>
  <x xlink:href="package.0.8.5.xml"/>
 </r>

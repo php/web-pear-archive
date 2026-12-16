@@ -43,6 +43,6 @@
 - #9575: Example trips over MySQL boolean/int
 - #9581: Add support for session.cookie_httponly</n>
  <f>76849</f>
- <g>https://pear.php.net/get/LiveUser-0.16.13.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.13</g>
  <x xlink:href="package.0.16.13.xml"/>
 </r>

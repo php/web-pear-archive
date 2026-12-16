@@ -23,6 +23,6 @@
  <n>* Fixed Bug #9632: PHPConstants container not registered. Thanks to 
   Clemens Lang &lt;neverpanic at gmail dot com&gt;</n>
  <f>27015</f>
- <g>https://pear.php.net/get/Config-1.10.9.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.9</g>
  <x xlink:href="package.1.10.9.xml"/>
 </r>

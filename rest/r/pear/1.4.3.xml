@@ -71,6 +71,6 @@ faster list-all/remote-list!!
 * fix Bug #5789: small typo
 * fix Bug #5810: internet should not be contacted on install if dependencies are installed</n>
  <f>276859</f>
- <g>https://pear.php.net/get/PEAR-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

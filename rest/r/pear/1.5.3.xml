@@ -56,6 +56,6 @@
 * Fix Bug #10768: if a package is not installed, upgrade will not install it [cellog]
 * Fix Bug #10771: upgrade-all/upgrade will not upgrade non-PEAR channels [cellog]</n>
  <f>292552</f>
- <g>https://pear.php.net/get/PEAR-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

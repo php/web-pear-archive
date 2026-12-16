@@ -36,6 +36,6 @@ It provides :
 - Bug #13784 driver load check does not work 	cweiske
 - Bug #14711 typo on file Imagick2.php - strcasecomp instead of strcasecmp 	dufuz</n>
  <f>588089</f>
- <g>https://pear.php.net/get/Image_Transform-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/Image_Transform-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

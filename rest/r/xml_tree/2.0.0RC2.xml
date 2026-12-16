@@ -18,6 +18,6 @@ representation, without the need for an extension like DOMXML.
  <n>Fixed XML_Tree::isValidName() when adding a CDATA childNode.
 Dependencies like XML_DTD should now work again.</n>
  <f>8827</f>
- <g>https://pear.php.net/get/XML_Tree-2.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/XML_Tree-2.0.0RC2</g>
  <x xlink:href="package.2.0.0RC2.xml"/>
 </r>

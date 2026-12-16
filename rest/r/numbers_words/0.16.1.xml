@@ -48,6 +48,6 @@ The following languages are supported:
 * Better cast/sanitation of non-integer values;
 * Fixed bug #16019 (incorrect trimming of vowels in the Italian extension).</n>
  <f>52503</f>
- <g>https://pear.php.net/get/Numbers_Words-0.16.1.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.16.1</g>
  <x xlink:href="package.0.16.1.xml"/>
 </r>

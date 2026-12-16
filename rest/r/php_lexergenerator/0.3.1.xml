@@ -30,6 +30,6 @@
 - fix Bug #9230: Escape sequences
 - fix Bug #9231: Non-greedy regex extension</n>
  <f>51182</f>
- <g>https://pear.php.net/get/PHP_LexerGenerator-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_LexerGenerator-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

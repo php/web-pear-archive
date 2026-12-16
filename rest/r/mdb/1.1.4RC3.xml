@@ -68,6 +68,6 @@
 - interbase/oci8 driver: fixed autofree in fetchInto()
 - fixed bug 22328 in the mysql driver</n>
  <f>214110</f>
- <g>https://pear.php.net/get/MDB-1.1.4RC3.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.4RC3</g>
  <x xlink:href="package.1.1.4RC3.xml"/>
 </r>

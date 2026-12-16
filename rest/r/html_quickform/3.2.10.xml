@@ -37,6 +37,6 @@ Features:
 * 'filename' rule returned integer instead of expected boolean (bug #12015)
 * Regexps in Default renderer missed necessary 's' modifier (bug #12026)</n>
  <f>101851</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.10.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.10</g>
  <x xlink:href="package.3.2.10.xml"/>
 </r>

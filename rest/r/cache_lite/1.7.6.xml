@@ -15,6 +15,6 @@
  <da>2009-01-25 07:54:26</da>
  <n>- Changed PEAR dependency to 1.5.4. See http://pear.php.net/advisory-20070507.txt</n>
  <f>29917</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.6.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.6</g>
  <x xlink:href="package.1.7.6.xml"/>
 </r>

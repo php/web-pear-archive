@@ -27,6 +27,6 @@
 * ob_get_clean
 * ob_get_flush</n>
  <f>20181</f>
- <g>https://pear.php.net/get/PHP_Compat-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

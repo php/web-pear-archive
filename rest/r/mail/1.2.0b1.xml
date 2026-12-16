@@ -15,6 +15,6 @@
  <da>2008-07-02 02:26:14</da>
  <n>- _hasUnclosedQuotes() doesn't properly handle a double slash before an end quote (slusarz@curecanti.org, Bug #9137).</n>
  <f>20828</f>
- <g>https://pear.php.net/get/Mail-1.2.0b1.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.2.0b1</g>
  <x xlink:href="package.1.2.0b1.xml"/>
 </r>

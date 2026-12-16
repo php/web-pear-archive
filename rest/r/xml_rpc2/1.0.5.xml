@@ -16,6 +16,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
  <da>2008-09-10 15:04:31</da>
  <n>- Fixed bug 13145: Server sends the wrong content-length header if mbstring is used</n>
  <f>49522</f>
- <g>https://pear.php.net/get/XML_RPC2-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

@@ -22,6 +22,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - fixed the Net_DNS2_RR_PTR class so we can pass ptrdname's with spaces in them so that we can support DNS-Based Service Discovery (RFC 6763).
 - added support for the CSYNC resource record - see RFC 7477.</n>
  <f>80324</f>
- <g>https://pear.php.net/get/Net_DNS2-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

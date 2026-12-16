@@ -24,6 +24,6 @@ For auto filling of data and such then check out http://pear.php.net/package/HTM
  <n>- Bug #12705: the &lt;col&gt; tag is now XHTML compliant
   (thanks to Denny Shimkoski)</n>
  <f>16988</f>
- <g>https://pear.php.net/get/HTML_Table-1.8.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.8.2</g>
  <x xlink:href="package.1.8.2.xml"/>
 </r>

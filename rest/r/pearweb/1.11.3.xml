@@ -30,6 +30,6 @@
 * Fix Bug #10498: extra symbols are appended to patches [cellog]
 * Fix Bug #10523: Bug tracker emails need validation to prevent ,another@example.com [cellog]</n>
  <f>927313</f>
- <g>https://pear.php.net/get/pearweb-1.11.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.11.3</g>
  <x xlink:href="package.1.11.3.xml"/>
 </r>

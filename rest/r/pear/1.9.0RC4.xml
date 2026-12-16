@@ -41,6 +41,6 @@
 * Output issues with pear search [dufuz]
 * Fixed couple of stray notices [dufuz]</n>
  <f>291674</f>
- <g>https://pear.php.net/get/PEAR-1.9.0RC4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.9.0RC4</g>
  <x xlink:href="package.1.9.0RC4.xml"/>
 </r>

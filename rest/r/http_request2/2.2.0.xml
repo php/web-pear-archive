@@ -36,6 +36,6 @@ Other changes and fixes
  * Updated Public Suffix List to the latest version and updated its download script
  * Unit tests fixes</n>
  <f>108788</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

@@ -44,6 +44,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
  - PHP minimum set to 4.3.0 (removed compatfunction file_get_contents)
  - PEAR installer minimum set to 1.5.4 (to avoid security vulnerability)</n>
  <f>82393</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.3</g>
  <x xlink:href="package.1.6.3.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <da>2009-02-03 14:42:13</da>
  <n>- fix #15658: getUserName() fails on mac when _ENV not set</n>
  <f>8435</f>
- <g>https://pear.php.net/get/System_Folders-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/System_Folders-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

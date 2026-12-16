@@ -19,6 +19,6 @@ This package is derived from the miPHP Akismet class written by Bret Kuhns for u
  <da>2008-02-23 01:41:31</da>
  <n>First PEAR release. Made included $_SERVER variables in Comment a whitelist instead of a blacklist to address privacy and security concerns.</n>
  <f>11161</f>
- <g>https://pear.php.net/get/Services_Akismet-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Akismet-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

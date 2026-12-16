@@ -16,6 +16,6 @@
  <da>2005-01-03 11:37:45</da>
  <n>This is a bug fix release. It fixes a wrong parsing difference operator after right bracket.</n>
  <f>5139</f>
- <g>https://pear.php.net/get/Math_RPN-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Math_RPN-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

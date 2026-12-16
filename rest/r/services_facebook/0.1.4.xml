@@ -17,6 +17,6 @@
 * Added CURL timeout for requests.
 * Added method getPhoto for users.</n>
  <f>389592</f>
- <g>https://pear.php.net/get/Services_Facebook-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

@@ -36,6 +36,6 @@ Bugfixes:
 * Compatibility fix for PHP5 in parseSelectors
 * Now parseSelectors correctly divides selectors with IDs (output mode 2)</n>
  <f>16249</f>
- <g>https://pear.php.net/get/HTML_CSS-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

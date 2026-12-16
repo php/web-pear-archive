@@ -31,6 +31,6 @@ Changes/New Features
 * make createTables honour debug level in ini file.
 * Added support in generator, for MDB2 backend to generate the class files (bate)</n>
  <f>55760</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

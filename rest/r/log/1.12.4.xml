@@ -16,6 +16,6 @@
  <n>- The display handler now has a 'rawText' configuration option that disables HTML-safe message text conversion.
 - Improved the way that the composite handler stores references its children.</n>
  <f>46307</f>
- <g>https://pear.php.net/get/Log-1.12.4.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.4</g>
  <x xlink:href="package.1.12.4.xml"/>
 </r>

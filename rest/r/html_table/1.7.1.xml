@@ -24,6 +24,6 @@ For auto filling of data and such then check out http://pear.php.net/package/HTM
  <n>- Bug #7971: setTab() (from HTML_Common) had no effect anymore
 (thanks to Kristoffer Paro, kristoffer dot paro at gmail dot com)</n>
  <f>13973</f>
- <g>https://pear.php.net/get/HTML_Table-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

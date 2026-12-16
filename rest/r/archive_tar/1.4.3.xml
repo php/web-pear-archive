@@ -19,6 +19,6 @@ loaded. Bz2 compression is also supported with the bz2 extension loaded.</d>
  <n>* Fix Bug #21218: Cannot use result of built-in function in write context in PHP
    7.2.0alpha1 [mrook]</n>
  <f>20682</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

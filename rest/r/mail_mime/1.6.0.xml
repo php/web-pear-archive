@@ -35,6 +35,6 @@ Implemented Features:
  * Make sure that Received: headers are returned on the top [alec]
  * Added saveMessageBody() and getMessageBody() functions [alec]</n>
  <f>29925</f>
- <g>https://pear.php.net/get/Mail_Mime-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

@@ -23,6 +23,6 @@ produce images using GD or Scalable Vector Graphics (SVG).</d>
 
 ! PHP 5.0.0 (or higher) is now required.</n>
  <f>5899</f>
- <g>https://pear.php.net/get/Image_GIS2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Image_GIS2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

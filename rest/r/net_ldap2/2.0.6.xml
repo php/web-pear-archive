@@ -25,6 +25,6 @@
  <n>* switched LICENSE to LGPL v3
 * added some documentation</n>
  <f>88089</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.6</g>
  <x xlink:href="package.2.0.6.xml"/>
 </r>

@@ -53,6 +53,6 @@ The following languages are supported:
 	- incorrect values for 80 and 81 in French Belgium;
 - #15260 uninitialized string offset in Brazilian Portuguese.</n>
  <f>52354</f>
- <g>https://pear.php.net/get/Numbers_Words-0.16.0.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.16.0</g>
  <x xlink:href="package.0.16.0.xml"/>
 </r>

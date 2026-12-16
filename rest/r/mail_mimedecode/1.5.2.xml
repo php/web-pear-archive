@@ -22,6 +22,6 @@
     #17325 - empty body messages are valid messages
     #17276 - remove &amp;new usage which throws errors now</n>
  <f>9986</f>
- <g>https://pear.php.net/get/Mail_mimeDecode-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Mail_mimeDecode-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

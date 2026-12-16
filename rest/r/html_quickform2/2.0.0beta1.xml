@@ -62,6 +62,6 @@ Bug fixes
 Backwards compatibility issues
   * Items marked deprecated in version 0.6.0 are now removed</n>
  <f>165334</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.0.0beta1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.0.0beta1</g>
  <x xlink:href="package.2.0.0beta1.xml"/>
 </r>

@@ -20,6 +20,6 @@
 - use &quot;'&quot; as the escape character 
 - limit fetch to 1 row in listTableFields()</n>
  <f>21761</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

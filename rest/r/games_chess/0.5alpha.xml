@@ -26,6 +26,6 @@ ways are found to use it.  When the API stabilizes, the stability will increase.
 
 - added gameOver() method, returns color of winner, or D for draw, or false</n>
  <f>51319</f>
- <g>https://pear.php.net/get/Games_Chess-0.5alpha.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-0.5alpha</g>
  <x xlink:href="package.0.5alpha.xml"/>
 </r>

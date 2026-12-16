@@ -19,6 +19,6 @@ Note: Due to a PHP bug, PHP versions 5.2.2 to 5.2.6 are incompatible with this p
  <da>2011-08-05 16:20:58</da>
  <n>* Add 'useLocalWsdl' that can work around bad WSDL files hosted by PayPal</n>
  <f>171000</f>
- <g>https://pear.php.net/get/Payment_PayPal_SOAP-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Payment_PayPal_SOAP-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

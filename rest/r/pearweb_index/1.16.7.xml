@@ -19,6 +19,6 @@
  <n>Add option for specifying required user karma, require registered users
 for remote login</n>
  <f>55779</f>
- <g>https://pear.php.net/get/pearweb_index-1.16.7.tgz</g>
+ <g>https://pear.php.net/get/pearweb_index-1.16.7</g>
  <x xlink:href="package.1.16.7.xml"/>
 </r>

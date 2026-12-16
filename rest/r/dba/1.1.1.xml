@@ -15,6 +15,6 @@
  <da>2007-04-16 03:59:55</da>
  <n>* Added bugfix #44664 so that way we do not get errors on dba_*open</n>
  <f>12964</f>
- <g>https://pear.php.net/get/DBA-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/DBA-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

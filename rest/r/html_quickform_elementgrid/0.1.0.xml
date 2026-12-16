@@ -16,6 +16,6 @@
  <n>First PEAR Release
 Fixed a notice about unset row names</n>
  <f>3649</f>
- <g>https://pear.php.net/get/HTML_QuickForm_ElementGrid-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_ElementGrid-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

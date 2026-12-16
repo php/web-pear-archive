@@ -16,6 +16,6 @@
  <da>2004-07-02 13:19:01</da>
  <n>- fixed bug with autodetection of connection abort</n>
  <f>8784</f>
- <g>https://pear.php.net/get/Net_Server-0.11.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-0.11.3</g>
  <x xlink:href="package.0.11.3.xml"/>
 </r>

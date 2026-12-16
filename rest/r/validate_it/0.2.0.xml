@@ -25,6 +25,6 @@
  - Added pIva() function. With this function you validate Value Added Tax Identification Number (VATIN) (the italian Partita IVA).
  - Added driverLicense() function. With this function you can validate an italian driver license.</n>
  <f>7420</f>
- <g>https://pear.php.net/get/Validate_IT-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_IT-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

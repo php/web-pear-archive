@@ -15,6 +15,6 @@
  <da>2010-06-22 21:11:29</da>
  <n>* Fixed urldecoding issue in provider code</n>
  <f>50966</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.15.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.15</g>
  <x xlink:href="package.0.1.15.xml"/>
 </r>

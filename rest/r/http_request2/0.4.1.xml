@@ -26,6 +26,6 @@ the request progress with Observers...</d>
   rapidshare.com, added first usage example: file uploading to rapidshare.com
 * Added forgotten optional dependency on OpenSSL PHP extension</n>
  <f>55747</f>
- <g>https://pear.php.net/get/HTTP_Request2-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

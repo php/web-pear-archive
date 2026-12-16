@@ -20,6 +20,6 @@ You can  influence the way your document is beautified with several options, ran
 - Fixed Bug #1009:  Data in &lt;![CDATA[ ... ]]&gt; [schst]
 - Fixed Bug #1232:  The standalone attributes turned to 'on' [schst]</n>
  <f>11761</f>
- <g>https://pear.php.net/get/XML_Beautifier-1.2.0a1.tgz</g>
+ <g>https://pear.php.net/get/XML_Beautifier-1.2.0a1</g>
  <x xlink:href="package.1.2.0a1.xml"/>
 </r>

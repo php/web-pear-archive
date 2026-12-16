@@ -20,6 +20,6 @@
 - Drop link to planet pear [clockwerx]
 - Fix HTML errors [cweiske]</n>
  <f>57339</f>
- <g>https://pear.php.net/get/pearweb_index-1.22.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_index-1.22.0</g>
  <x xlink:href="package.1.22.0.xml"/>
 </r>

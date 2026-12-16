@@ -20,6 +20,6 @@ plugin project.</d>
  <n>- added test support
 - #include generation now working</n>
  <f>9213</f>
- <g>https://pear.php.net/get/CodeGen_MySQL_Plugin-0.1.1dev.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_MySQL_Plugin-0.1.1dev</g>
  <x xlink:href="package.0.1.1dev.xml"/>
 </r>

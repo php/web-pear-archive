@@ -41,6 +41,6 @@
 * PR #87:  Comparison fixes
 * PR #88:  Only add bin_dir to PATH if not already there (fixes PHP Bug #75852)</n>
  <f>291931</f>
- <g>https://pear.php.net/get/PEAR-1.10.9.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.9</g>
  <x xlink:href="package.1.10.9.xml"/>
 </r>

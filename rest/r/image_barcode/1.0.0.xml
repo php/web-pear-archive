@@ -21,6 +21,6 @@
  <n>- Corrected str_split problem in code 39 (Closes Bug #1986).
 - Corrected grammatical Error on Package Summary (Closes Bug #3957).</n>
  <f>7471</f>
- <g>https://pear.php.net/get/Image_Barcode-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

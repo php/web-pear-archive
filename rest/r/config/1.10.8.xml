@@ -22,6 +22,6 @@
  <da>2006-11-09 20:02:46</da>
  <n>* Fixed Bug #7097: writeConfig incorrect when root has attributes</n>
  <f>30744</f>
- <g>https://pear.php.net/get/Config-1.10.8.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.8</g>
  <x xlink:href="package.1.10.8.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2008-01-08 18:34:45</da>
  <n>* Fix cell padding with multibyte strings under certain circumstances (Bug #12853).</n>
  <f>8096</f>
- <g>https://pear.php.net/get/Console_Table-1.0.8.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.8</g>
  <x xlink:href="package.1.0.8.xml"/>
 </r>

@@ -39,6 +39,6 @@ Bug fixes:
   operator in XML_Query2XML constructor;
   see also: http://bugs.php.net/bug.php?id=29736</n>
  <f>73604</f>
- <g>https://pear.php.net/get/XML_Query2XML-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

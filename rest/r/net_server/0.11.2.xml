@@ -18,6 +18,6 @@
 - fixed bug #1429 (fails on reading a 0 character),
 - fixed some coding style issues</n>
  <f>8758</f>
- <g>https://pear.php.net/get/Net_Server-0.11.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-0.11.2</g>
  <x xlink:href="package.0.11.2.xml"/>
 </r>

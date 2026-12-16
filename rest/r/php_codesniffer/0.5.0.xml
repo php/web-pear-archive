@@ -39,6 +39,6 @@
 - Errors now thrown for using ob_get_clean/flush functions to end buffers in Squiz OutputBufferingIndentSniff
 - Errors now thrown for all missing member variable comments in Squiz VariableCommentSniff</n>
  <f>148898</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

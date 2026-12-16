@@ -31,6 +31,6 @@
 - Fix fatal errors on PHP 5.6
 - Fix HTML in bug report page</n>
  <f>566784</f>
- <g>https://pear.php.net/get/pearweb-1.27.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.27.0</g>
  <x xlink:href="package.1.27.0.xml"/>
 </r>

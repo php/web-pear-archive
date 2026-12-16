@@ -25,6 +25,6 @@
 - update tests to match the normalized API (Ian)
 - Better vehicle registration number validation (Ian)</n>
  <f>5809</f>
- <g>https://pear.php.net/get/Validate_UK-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Validate_UK-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

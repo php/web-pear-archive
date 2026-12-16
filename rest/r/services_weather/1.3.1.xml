@@ -26,6 +26,6 @@ usable API and are properly documented.
 - Ejse.php
     o Fixed error when receiving empty LastUpdated from EJSE</n>
  <f>44818</f>
- <g>https://pear.php.net/get/Services_Weather-1.3.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.3.1</g>
  <x xlink:href="package.1.3.1.xml"/>
 </r>

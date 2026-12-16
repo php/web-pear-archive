@@ -21,6 +21,6 @@
 * request: #13572 - move cli processing intelligence from PEAR_Size to separate class
 * request: #13573 - integration with pear command</n>
  <f>11853</f>
- <g>https://pear.php.net/get/PEAR_Size-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Size-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

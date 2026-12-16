@@ -58,6 +58,6 @@
 - MDB2_Schema 0.5 and MDB2 2.0.1 handles nulls in schema files properly so
   there is no need to disable MDB2_PORTABILITY_EMPTY_TO_NULL in the installer</n>
  <f>76510</f>
- <g>https://pear.php.net/get/LiveUser-0.16.11.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.11</g>
  <x xlink:href="package.0.16.11.xml"/>
 </r>

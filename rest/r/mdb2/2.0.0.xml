@@ -48,6 +48,6 @@ portability. Among other things MDB2 features:
  <da>2006-02-09 09:24:26</da>
  <n>- handle null as resource when disable_query option is enabled in result object</n>
  <f>88940</f>
- <g>https://pear.php.net/get/MDB2-2.0.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0</g>
  <x xlink:href="package.2.0.0.xml"/>
 </r>

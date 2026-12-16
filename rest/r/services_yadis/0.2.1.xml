@@ -15,6 +15,6 @@
  <da>2007-09-30 08:37:05</da>
  <n>* Fixed base directory install issue</n>
  <f>12895</f>
- <g>https://pear.php.net/get/Services_Yadis-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

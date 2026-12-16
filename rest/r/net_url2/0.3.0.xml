@@ -19,6 +19,6 @@
 * Fixed #15367 (Use RFC 3986-compliant version of rawurlencode() in PHP &lt; 5.2)
 * Fixed #14289 (Add __get() and __set())</n>
  <f>8371</f>
- <g>https://pear.php.net/get/Net_URL2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

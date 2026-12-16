@@ -26,6 +26,6 @@
 * fix: config-set did not work with &quot;set&quot; parameters
 * disable magic_quotes_runtime</n>
  <f>57738</f>
- <g>https://pear.php.net/get/PEAR-0.11.tgz</g>
+ <g>https://pear.php.net/get/PEAR-0.11</g>
  <x xlink:href="package.0.11.xml"/>
 </r>

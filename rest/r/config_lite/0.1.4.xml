@@ -18,6 +18,6 @@
  <da>2012-07-02 22:21:22</da>
  <n>remove method fixes closes issue #4(github) and pear-bug #19389</n>
  <f>8726</f>
- <g>https://pear.php.net/get/Config_Lite-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Config_Lite-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

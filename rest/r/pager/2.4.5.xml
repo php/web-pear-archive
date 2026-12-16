@@ -29,6 +29,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - request #12797: added '%d' placeholder to altPage (by default, page number is appended)
 - fixed bug #12837: if $_SESSION['setPerPage'] is set, Pager always uses it</n>
  <f>34021</f>
- <g>https://pear.php.net/get/Pager-2.4.5.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.5</g>
  <x xlink:href="package.2.4.5.xml"/>
 </r>

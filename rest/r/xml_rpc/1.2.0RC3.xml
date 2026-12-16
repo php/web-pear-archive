@@ -17,6 +17,6 @@ It has support for HTTP transport, proxies and authentication.
  <da>2005-01-19 18:08:26</da>
  <n>- ssl uses port 443, not 445.</n>
  <f>15354</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC3.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC3</g>
  <x xlink:href="package.1.2.0RC3.xml"/>
 </r>

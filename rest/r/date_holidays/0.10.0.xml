@@ -16,6 +16,6 @@
  <da>2004-08-30 14:19:08</da>
  <n>added optional $restrict-param for Date_Holidays_Driver::isHoliday()</n>
  <f>22984</f>
- <g>https://pear.php.net/get/Date_Holidays-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

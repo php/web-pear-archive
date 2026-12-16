@@ -22,6 +22,6 @@
 - We now have a strong, quicker phone validator
 - validate_ca::phone checks for open brackets before accepting closing one.</n>
  <f>5163</f>
- <g>https://pear.php.net/get/Validate_CA-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_CA-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

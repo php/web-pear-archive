@@ -27,6 +27,6 @@ The Mail_Queue class puts mails in a temporary container, waiting to be fed to t
 * implemented #16064 (callback support, patch by kguest) 
 * implemented #16068 (save greeting), patch by kguest)</n>
  <f>19482</f>
- <g>https://pear.php.net/get/Mail_Queue-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

@@ -23,6 +23,6 @@
 - Convert to package.xml v2
 - Stabilize after 4 years in beta</n>
  <f>6045</f>
- <g>https://pear.php.net/get/XML_RSS-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/XML_RSS-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

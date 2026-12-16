@@ -20,6 +20,6 @@
  <da>2003-08-15 13:48:00</da>
  <n>- Set back the default library path (BC issues)</n>
  <f>83126</f>
- <g>https://pear.php.net/get/PEAR-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

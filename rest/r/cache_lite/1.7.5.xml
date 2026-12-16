@@ -16,6 +16,6 @@
  <n>- Bug #7446 - use time() instead if mktime() to prevent a strict error beeing raised.
 - Request #11766 - Use mt_rand() instead of rand()</n>
  <f>29858</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.5.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.5</g>
  <x xlink:href="package.1.7.5.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>- find-documentation.php uses xpath now and does not remove existing links
   anymore</n>
  <f>22984</f>
- <g>https://pear.php.net/get/pearweb_manual-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_manual-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

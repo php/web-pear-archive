@@ -97,6 +97,6 @@ open todo items:
 - add test cases for the various module methods
 - add getServerVersion()</n>
  <f>86438</f>
- <g>https://pear.php.net/get/MDB2-2.0.0beta6.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0beta6</g>
  <x xlink:href="package.2.0.0beta6.xml"/>
 </r>

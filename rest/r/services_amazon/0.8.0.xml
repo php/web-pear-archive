@@ -33,6 +33,6 @@ Services_AmazonECS4:
 Services_AmazonECS4 (AmazonECS4.php):
 * Fixed Bug #13556: Incorrect Operation value for TransactionLookup</n>
  <f>20992</f>
- <g>https://pear.php.net/get/Services_Amazon-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

@@ -130,6 +130,6 @@
   * make list-upgrades only search channels from which we have installed packages
   * remove &lt;max&gt; tag requirement for php dependency</n>
  <f>252733</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a11.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a11</g>
  <x xlink:href="package.1.4.0a11.xml"/>
 </r>

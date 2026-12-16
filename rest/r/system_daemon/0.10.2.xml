@@ -33,6 +33,6 @@ spawning standalone daemons, and for example includes:
  * Use intval around uids &amp; gids. Fixes #17216
  * Fixed bug that results in warnings as autoload is used before another autload</n>
  <f>31154</f>
- <g>https://pear.php.net/get/System_Daemon-0.10.2.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.10.2</g>
  <x xlink:href="package.0.10.2.xml"/>
 </r>

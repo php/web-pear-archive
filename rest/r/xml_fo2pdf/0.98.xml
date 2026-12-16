@@ -16,6 +16,6 @@
  <da>2003-03-31 08:44:00</da>
  <n>- changed code to work with FOP 0.20.4 (Arnaud)</n>
  <f>6267</f>
- <g>https://pear.php.net/get/XML_fo2pdf-0.98.tgz</g>
+ <g>https://pear.php.net/get/XML_fo2pdf-0.98</g>
  <x xlink:href="package.0.98.xml"/>
 </r>

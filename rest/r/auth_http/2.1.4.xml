@@ -19,6 +19,6 @@ realm-based .htaccess authentication.
  <n>- Fixed a bug #2380: constractor couldn't handle non-array option.
 - The first stable release with HTTP Digest Authenthication support.</n>
  <f>7835</f>
- <g>https://pear.php.net/get/Auth_HTTP-2.1.4.tgz</g>
+ <g>https://pear.php.net/get/Auth_HTTP-2.1.4</g>
  <x xlink:href="package.2.1.4.xml"/>
 </r>

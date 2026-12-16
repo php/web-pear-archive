@@ -27,6 +27,6 @@
 * Xhtml List and Table renderers apply CSS classes now instead of inline attributes
 * NOTE: Documentation on this new Text_Wiki is not yet complete</n>
  <f>30038</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19</g>
  <x xlink:href="package.0.19.xml"/>
 </r>

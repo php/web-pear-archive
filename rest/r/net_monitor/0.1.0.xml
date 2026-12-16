@@ -16,6 +16,6 @@
  <da>2005-01-08 23:51:34</da>
  <n>Net_SMTP has been completely rewritten to use the Mail class and accept additional server parameters</n>
  <f>11222</f>
- <g>https://pear.php.net/get/Net_Monitor-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

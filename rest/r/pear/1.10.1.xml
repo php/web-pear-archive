@@ -40,6 +40,6 @@
 * Fix bug #20968: Incorrect call to __construct() from PEAR() [edlman]
 * Add legacy constructor for PEAR_Error for backwards compatibility [cweiske]</n>
  <f>291167</f>
- <g>https://pear.php.net/get/PEAR-1.10.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.1</g>
  <x xlink:href="package.1.10.1.xml"/>
 </r>

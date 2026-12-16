@@ -43,6 +43,6 @@
 - removed old 'with' handling code that is no longer necessary from getGroups()
   in the medium container</n>
  <f>56683</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

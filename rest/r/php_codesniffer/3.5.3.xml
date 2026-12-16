@@ -66,6 +66,6 @@
   -- Thanks to Michał Bundyra for the patch
 - Fixed bug #2702 : Generic.WhiteSpace.ScopeIndent false positive when using ternary operator with short arrays</n>
  <f>687601</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.3</g>
  <x xlink:href="package.3.5.3.xml"/>
 </r>

@@ -24,6 +24,6 @@
 - API stability was changed from beta to stable
 - examples/withoutFrontend.php script was changed a bit to clarify Doc bug #10079</n>
  <f>12189</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

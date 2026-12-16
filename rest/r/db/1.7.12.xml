@@ -59,6 +59,6 @@ pgsql:
 tests:
 * Updated DIVZERO tests to reflect which DB backends actually return errors upon division by zero.  Bug 10894.</n>
  <f>131836</f>
- <g>https://pear.php.net/get/DB-1.7.12.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.12</g>
  <x xlink:href="package.1.7.12.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2011-08-06 23:49:21</da>
  <n>* Fix setting Courier fonts with font style (PEAR Bug #18550).</n>
  <f>42187</f>
- <g>https://pear.php.net/get/File_PDF-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/File_PDF-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

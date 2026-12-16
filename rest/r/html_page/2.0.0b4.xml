@@ -29,6 +29,6 @@ Bugfixes:
 * fixed Content-Type meta tag generation
 * fixed style definition based on mime type</n>
  <f>10529</f>
- <g>https://pear.php.net/get/HTML_Page-2.0.0b4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Page-2.0.0b4</g>
  <x xlink:href="package.2.0.0b4.xml"/>
 </r>

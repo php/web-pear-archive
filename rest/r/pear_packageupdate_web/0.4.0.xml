@@ -23,6 +23,6 @@ This beta version will be the last one before final stable release 1.0.0
 - removed PPU resource from main class.
 - prevent updating new copy of a package if it was not installed first</n>
  <f>11199</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

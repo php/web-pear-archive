@@ -21,6 +21,6 @@ Fixed Bug #5392: encoding of ISO-8859-1 is the only supported encoding [ashnazg]
 Fixed Bug #4950: Incorrect CDATA serializing [ashnazg|drry]
 -- (this fix differs from the one in v1.2.0a1)</n>
  <f>16667</f>
- <g>https://pear.php.net/get/XML_Util-1.2.0a2.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-1.2.0a2</g>
  <x xlink:href="package.1.2.0a2.xml"/>
 </r>

@@ -29,6 +29,6 @@ Changes in this release:
  * don't throw an exception when importing duplicate keys, and
  * unit tests are complete for PHP driver.</n>
  <f>51562</f>
- <g>https://pear.php.net/get/Crypt_GPG-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

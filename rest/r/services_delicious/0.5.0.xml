@@ -19,6 +19,6 @@ Services_Delicious allows you to select, add and delete your bookmarks from any 
  <da>2006-09-02 10:31:29</da>
  <n>- Fixed bug #8528: Invalid response code</n>
  <f>5646</f>
- <g>https://pear.php.net/get/Services_Delicious-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Delicious-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

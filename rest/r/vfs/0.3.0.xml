@@ -34,6 +34,6 @@ Reading, writing and listing of files are all supported, and there are both obje
 * Use streams for file transfers in VFS_ssh2 (jives@jives.ixum.net, Horde Request #8323)
 * Check quota when copying files (Horde Bug #8643).</n>
  <f>51510</f>
- <g>https://pear.php.net/get/VFS-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/VFS-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

@@ -24,6 +24,6 @@
 - allowing setting of temp dir for OLE_PPS_File and OLE_PPS_Root objects
 - fixed problem when reading files (not reading the whole OLE tree)</n>
  <f>9058</f>
- <g>https://pear.php.net/get/OLE-0.5.tgz</g>
+ <g>https://pear.php.net/get/OLE-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

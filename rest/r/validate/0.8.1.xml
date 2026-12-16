@@ -21,6 +21,6 @@
  <da>2007-12-12 14:20:09</da>
  <n>* Fix Bug #12658: New lines at end of file create output [davidc]</n>
  <f>19588</f>
- <g>https://pear.php.net/get/Validate-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

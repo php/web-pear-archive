@@ -17,6 +17,6 @@
  <n>Attempt to fix package file so it installs,
            some of the warnings have been fixed</n>
  <f>70008</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk-0.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

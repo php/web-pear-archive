@@ -16,6 +16,6 @@
  <da>2004-02-12 12:56:42</da>
  <n>* The parser was modified to parse any BODY[XXXXXX] response (not supported spaces in XXXXX yet) thanks to Richard Heyes for the tip</n>
  <f>26109</f>
- <g>https://pear.php.net/get/Net_IMAP-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

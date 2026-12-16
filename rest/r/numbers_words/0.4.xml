@@ -27,6 +27,6 @@ The following languages are supported:
  <da>2003-09-30 22:07:00</da>
  <n>New language files for Italian, Estonian languages. New toCurrency() method. Small bug fixes, documentation polishing.</n>
  <f>24368</f>
- <g>https://pear.php.net/get/Numbers_Words-0.4.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

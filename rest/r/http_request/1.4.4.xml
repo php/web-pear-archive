@@ -24,6 +24,6 @@ Fixes:
   * Do not send &quot;Content-Length: 0&quot; header for methods other than
     POST and PUT, as some servers may return error 400 (bug #14740)</n>
  <f>17109</f>
- <g>https://pear.php.net/get/HTTP_Request-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

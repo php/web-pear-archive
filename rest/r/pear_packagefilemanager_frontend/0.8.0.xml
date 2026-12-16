@@ -29,6 +29,6 @@ Rely only on package 2.0
 PHP 5 as a minimum dependency
 Bug #17772 Patch: Avoiding eregi in favor of PCRE functions</n>
  <f>17297</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

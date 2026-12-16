@@ -18,6 +18,6 @@ Net_SMPP does not provide a SMPP client or server, but they can easily be built 
 Added more PDU definitions
 Added an example implementation under docs</n>
  <f>34173</f>
- <g>https://pear.php.net/get/Net_SMPP-0.4.5.tgz</g>
+ <g>https://pear.php.net/get/Net_SMPP-0.4.5</g>
  <x xlink:href="package.0.4.5.xml"/>
 </r>

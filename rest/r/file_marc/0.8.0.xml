@@ -19,6 +19,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
   * Drop Structures_LinkedList dependency in favour of SplDoublyLinkedList.
     This bumps the minimum PHP version up to 5.2.0.</n>
  <f>87026</f>
- <g>https://pear.php.net/get/File_MARC-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

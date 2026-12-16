@@ -19,6 +19,6 @@ Bug #14442 Undefined variable $entry in _removeCurlyBraces
 Bug #15323 Multiple entries with the same cite
 Bug #16010 TeX special characters should be escaped in BibTeX exports</n>
  <f>16002</f>
- <g>https://pear.php.net/get/Structures_BibTex-1.0.0RC6.tgz</g>
+ <g>https://pear.php.net/get/Structures_BibTex-1.0.0RC6</g>
  <x xlink:href="package.1.0.0RC6.xml"/>
 </r>

@@ -20,6 +20,6 @@
  <n>- Deprecated Validate_CA::Luhn() method
  - Fixes bug #11785 (PEAR coding standard compliance)</n>
  <f>6317</f>
- <g>https://pear.php.net/get/Validate_CA-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Validate_CA-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

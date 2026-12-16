@@ -85,6 +85,6 @@ ChangeLog:
   - class Net_SmartIRC_user, stores info about one user, only used if channelsynching is on.
   - class Net_SmartIRC_channel, stores info about one channel, only used if channelsynching is on.</n>
  <f>62678</f>
- <g>https://pear.php.net/get/Net_SmartIRC-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

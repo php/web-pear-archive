@@ -20,6 +20,6 @@ Don't use with PHP's on-the-fly output compression, because files may be sent co
  <n>* License updated to PHP License 3.0
 * State changed from alpha to beta</n>
  <f>5142</f>
- <g>https://pear.php.net/get/HTTP_Download-0.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

@@ -31,6 +31,6 @@ spawning standalone daemons, and for example includes:
  * Pack and release r181 as 0.6.8-alpha
  * fixed notice: Non-static method System_Daemon_Options::_replaceVars() cannot be called statically</n>
  <f>31696</f>
- <g>https://pear.php.net/get/System_Daemon-0.6.8.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.6.8</g>
  <x xlink:href="package.0.6.8.xml"/>
 </r>

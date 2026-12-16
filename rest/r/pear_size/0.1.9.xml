@@ -17,6 +17,6 @@
 * Fix Bug #14975: Unit test failures - 'Killzero' isn't rendered [kguest]
 * Implement Feature #14748: option to not display zero lines in verbose mode [kguest]</n>
  <f>16071</f>
- <g>https://pear.php.net/get/PEAR_Size-0.1.9.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Size-0.1.9</g>
  <x xlink:href="package.0.1.9.xml"/>
 </r>

@@ -23,6 +23,6 @@ unsupported by the backend (jan)
 setting a sane default - of 3 packages 
 to be sent (jan)</n>
  <f>8408</f>
- <g>https://pear.php.net/get/Net_Ping-2.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Ping-2.4</g>
  <x xlink:href="package.2.4.xml"/>
 </r>

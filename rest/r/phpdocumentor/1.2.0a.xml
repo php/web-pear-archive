@@ -79,6 +79,6 @@ XML:DocBook/peardoc2:default.
 We have removed the HTML:default converter entirely, use HTML:frames.  This
 will fix the last of the persistent windows installation bugs.</n>
  <f>2474864</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.2.0a.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.2.0a</g>
  <x xlink:href="package.1.2.0a.xml"/>
 </r>

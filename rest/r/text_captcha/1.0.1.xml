@@ -18,6 +18,6 @@
  <n>* Bug #20201 license file does not exist,
 causing error on upgrade.</n>
  <f>196583</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

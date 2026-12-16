@@ -17,6 +17,6 @@
  <da>2005-07-20 16:53:49</da>
  <n>Removed UTF-8 de- and encoding. Added File_Bittorrent_MakeTorrent which creates .torrent files.</n>
  <f>34258</f>
- <g>https://pear.php.net/get/File_Bittorrent-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

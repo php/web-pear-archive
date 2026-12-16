@@ -20,6 +20,6 @@
  <da>2003-06-26 16:33:00</da>
  <n>* Bug fixes to Attribute_Parser to cope with newline, tag, forward slash and whitespace issues.</n>
  <f>9987</f>
- <g>https://pear.php.net/get/XML_HTMLSax-1.1.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

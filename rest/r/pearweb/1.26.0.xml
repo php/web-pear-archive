@@ -29,6 +29,6 @@
  <n>Fix Ohloh CSS annoyance
 Add some X-PHP headers to patch emails.</n>
  <f>541605</f>
- <g>https://pear.php.net/get/pearweb-1.26.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.26.0</g>
  <x xlink:href="package.1.26.0.xml"/>
 </r>

@@ -23,6 +23,6 @@ trivial to build a validation system for web publishing.</d>
  <da>2009-01-20 12:35:30</da>
  <n>* Switch to HTTP_Request2</n>
  <f>13656</f>
- <g>https://pear.php.net/get/Services_W3C_HTMLValidator-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Services_W3C_HTMLValidator-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

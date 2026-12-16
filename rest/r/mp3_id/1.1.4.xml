@@ -19,6 +19,6 @@ writing information tags (version 1) in MP3 files.
  <n>Fixed bug #4179 (workaround for php bug)
 (thanks to vincentlascaux)</n>
  <f>7784</f>
- <g>https://pear.php.net/get/MP3_Id-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/MP3_Id-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

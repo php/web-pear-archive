@@ -24,6 +24,6 @@ An Admin class is provided to easily manage translations (add/remove a language,
 - new getPage() resorts to fallback lang and replaces parameters when needed
 - added error checking/codes</n>
  <f>13724</f>
- <g>https://pear.php.net/get/Translation2-2.0.0alpha2.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0alpha2</g>
  <x xlink:href="package.2.0.0alpha2.xml"/>
 </r>

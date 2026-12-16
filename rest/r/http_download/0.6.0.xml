@@ -16,6 +16,6 @@
  <da>2004-03-18 11:35:10</da>
  <n>* Added static method HTTP_Download::sendArchive()</n>
  <f>6183</f>
- <g>https://pear.php.net/get/HTTP_Download-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

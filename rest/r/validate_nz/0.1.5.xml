@@ -22,6 +22,6 @@
  <n>Bug #18290	strict post code validation fails
 Bug #18291	Lax postcode validation doesn't work</n>
  <f>8793</f>
- <g>https://pear.php.net/get/Validate_NZ-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/Validate_NZ-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

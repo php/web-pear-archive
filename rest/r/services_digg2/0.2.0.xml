@@ -16,6 +16,6 @@
  <n>* Fixed #17545, added comment.post to the list of writable methods
 * Added version dependency of 0.1.17 for HTTP_OAuth, which has its own bug fixes</n>
  <f>5689</f>
- <g>https://pear.php.net/get/Services_Digg2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

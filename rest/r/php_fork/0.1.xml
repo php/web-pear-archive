@@ -37,6 +37,6 @@ Only runs on *NIX systems, because Windows lacks of the pcntl ext.
  <da>2004-03-18 05:52:46</da>
  <n>Initial release</n>
  <f>10695</f>
- <g>https://pear.php.net/get/PHP_Fork-0.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Fork-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

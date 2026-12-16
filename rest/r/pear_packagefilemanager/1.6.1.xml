@@ -41,6 +41,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
 * Fix Bug #10995: addPostInstallTask() should validate incoming tasks [cellog]
 * Implement Feature #9559: files not included under certain conditions [cellog]</n>
  <f>81969</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

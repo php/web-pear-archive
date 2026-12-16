@@ -24,6 +24,6 @@
 * bugfix: scram-sha-224 broken #11
 * task: mark authentication methods cram-md5, digest-md5, and login as deprecated #11</n>
  <f>9116</f>
- <g>https://pear.php.net/get/Auth_SASL2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Auth_SASL2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

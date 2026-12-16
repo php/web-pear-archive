@@ -31,6 +31,6 @@
 * Quality Assurance
 - add @throws phpdoc tag on all necessary function comment block</n>
  <f>11848</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

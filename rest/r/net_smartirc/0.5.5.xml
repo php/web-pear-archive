@@ -147,6 +147,6 @@ new:
  - added isError() for more advanced errorhandling, needed for encapsulation.
  - added _isValidType() method, which checks for valid SMARTIRC_TYPE_* types.</n>
  <f>186541</f>
- <g>https://pear.php.net/get/Net_SmartIRC-0.5.5.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-0.5.5</g>
  <x xlink:href="package.0.5.5.xml"/>
 </r>

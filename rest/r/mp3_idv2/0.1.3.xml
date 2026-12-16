@@ -18,6 +18,6 @@ files in a MPEG format.</d>
  <n>Fix bug #12102,
 Thanks to esaurin at sogesi dot it!</n>
  <f>34511</f>
- <g>https://pear.php.net/get/MP3_IDv2-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/MP3_IDv2-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

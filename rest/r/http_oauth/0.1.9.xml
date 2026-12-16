@@ -16,6 +16,6 @@
  <n>* Added HTTP_OAuth_Consumer::getLastResponse()
 * Fixed #17018 - Incorrect method names in comment examples</n>
  <f>50004</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.9.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.9</g>
  <x xlink:href="package.0.1.9.xml"/>
 </r>

@@ -19,6 +19,6 @@ the batik files from http://xml.apache.org/batik
  <n>- tested with batik 1.0
 - has almost the same api as XML_fo2pdf</n>
  <f>7436</f>
- <g>https://pear.php.net/get/XML_svg2image-0.1.tgz</g>
+ <g>https://pear.php.net/get/XML_svg2image-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

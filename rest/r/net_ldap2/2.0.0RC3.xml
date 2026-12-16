@@ -30,6 +30,6 @@
 * Bugfix in filter class for approx matching and not combination
 * Bugfix for Schema-&gt;isBinary() bug if unknown attribute type is requested</n>
  <f>77686</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC3</g>
  <x xlink:href="package.2.0.0RC3.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2018-03-04 03:03:54</da>
  <n>* Support GSSAPI authentication</n>
  <f>16272</f>
- <g>https://pear.php.net/get/Net_Sieve-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

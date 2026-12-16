@@ -26,6 +26,6 @@ Features:
  <da>2004-06-16 00:06:02</da>
  <n>* HTML_Table_Matrix instance was being copied in Filler::factory() instead of being passed by reference. This caused problems if you set up the filler before you set the table size.</n>
  <f>5240</f>
- <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

@@ -25,6 +25,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
 * Using Consol_Getopt for the CLI
 * Various fixes and enhancements</n>
  <f>41407</f>
- <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

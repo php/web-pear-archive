@@ -15,6 +15,6 @@
  <da>2014-07-12 21:14:04</da>
  <n>- The syslog handler now emits PEAR_LOG_* priorities. (pear/Log#1)</n>
  <f>46725</f>
- <g>https://pear.php.net/get/Log-1.12.8.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.8</g>
  <x xlink:href="package.1.12.8.xml"/>
 </r>

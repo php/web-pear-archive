@@ -15,6 +15,6 @@
  <da>2009-10-13 00:33:17</da>
  <n>* Fixed support for accepting HTTP_Request2 objects directly into HTTP_OAuth_Consumer</n>
  <f>48626</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

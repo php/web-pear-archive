@@ -15,6 +15,6 @@
  <da>2010-05-25 19:44:43</da>
  <n>* Including query string variables in incoming requests to providers</n>
  <f>50901</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.14.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.14</g>
  <x xlink:href="package.0.1.14.xml"/>
 </r>

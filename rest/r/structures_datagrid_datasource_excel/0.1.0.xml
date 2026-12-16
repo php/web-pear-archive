@@ -20,6 +20,6 @@ as a PEAR package, but via Sourceforge: http://sourceforge.net/projects/phpexcel
 Please note the warning about the die() statement in Spreadsheet_Excel_Reader on
 the manual page for this driver.</n>
  <f>2595</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Excel-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Excel-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

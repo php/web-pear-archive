@@ -19,6 +19,6 @@
 * Added &quot;Anchor&quot; parser and Xhtml renderer to mark anchors on a page, submitted by Manuel Holtgrewe (e.g., &quot;[[# anchorName nice anchor text]]&quot; to mark anchor, &quot;#anchorName&quot; to link to it)
 * Updated &quot;URL&quot; parser and Xhtml renderer to recognize on-page anchors</n>
  <f>30757</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.4.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19.4</g>
  <x xlink:href="package.0.19.4.xml"/>
 </r>

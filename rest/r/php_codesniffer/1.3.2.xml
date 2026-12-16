@@ -34,6 +34,6 @@
   -- Adds new error message to ban empty lines in multi-line function calls
 - Fixed bug #18975 : &quot;Closing parenthesis must be on a line by itself&quot; also causes indentation error</n>
  <f>328845</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

@@ -43,6 +43,6 @@ to do so in under a hour!
 - added error handler to example1 so that notices and warnings will not go
   unnoticed so easily in the large output</n>
  <f>56487</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

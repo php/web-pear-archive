@@ -29,6 +29,6 @@ Features:
  <da>2005-04-13 09:02:27</da>
  <n>Removed work around for importing options. Bug in PEAR_PackageFileManager has been fixed.</n>
  <f>18692</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_GUI_Gtk-1.0.0rc1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_GUI_Gtk-1.0.0rc1</g>
  <x xlink:href="package.1.0.0rc1.xml"/>
 </r>

@@ -20,6 +20,6 @@ hash structure. Different modes for the HTML output are supported.
  <n>Fixed bug #8161: URL prefix was sometimes not prepended to URLs in menu of
 type 'prevnext'</n>
  <f>14325</f>
- <g>https://pear.php.net/get/HTML_Menu-2.1.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Menu-2.1.3</g>
  <x xlink:href="package.2.1.3.xml"/>
 </r>

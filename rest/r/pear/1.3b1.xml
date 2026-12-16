@@ -54,6 +54,6 @@ System Class:
 * Fixed recursion deep param in _dirToStruct()
 * Added the System::find() command (read API doc for more info)</n>
  <f>86292</f>
- <g>https://pear.php.net/get/PEAR-1.3b1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.3b1</g>
  <x xlink:href="package.1.3b1.xml"/>
 </r>

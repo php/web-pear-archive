@@ -39,6 +39,6 @@ spawning standalone daemons, and for example includes:
  * Return original string if unable to replace var between { and }. Fixes #18561 where json was being printed
  * Added warning about caps &amp; long appNames. Those cause restarting issues</n>
  <f>32939</f>
- <g>https://pear.php.net/get/System_Daemon-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

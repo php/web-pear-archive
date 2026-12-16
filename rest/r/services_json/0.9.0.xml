@@ -30,6 +30,6 @@
   - encodeUnsafe() - encodes only
   - Some UTF8 fixes (better handling of invalid characters)</n>
  <f>8306</f>
- <g>https://pear.php.net/get/Services_JSON-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/Services_JSON-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

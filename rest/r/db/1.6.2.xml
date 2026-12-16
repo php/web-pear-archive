@@ -67,6 +67,6 @@ Change isset() to !empty() for 'options' and 'tty'
 elements of $dsninfo to keep empty strings from
 being used in pg_connect() arguments.  (danielc)</n>
  <f>90423</f>
- <g>https://pear.php.net/get/DB-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

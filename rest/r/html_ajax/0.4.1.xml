@@ -26,6 +26,6 @@
 	Added a new HTML_AJAX_Action example
 	Disabled form elements are now ignored by formEncode() and formSubmit()</n>
  <f>128846</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

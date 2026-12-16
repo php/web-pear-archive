@@ -21,6 +21,6 @@ The DB_Table_Generator class auto-generates the php code necessary to create an 
  <da>2008-06-08 13:50:02</da>
  <n>- Bug #14106: &quot;PRIMARY&quot; not allowed as index name</n>
  <f>81920</f>
- <g>https://pear.php.net/get/DB_Table-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

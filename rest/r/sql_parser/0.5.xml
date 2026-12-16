@@ -25,6 +25,6 @@
     * Added SQL Compiler that takes a parse tree and generates a
       SQL statement (John Griffin)</n>
  <f>20050</f>
- <g>https://pear.php.net/get/SQL_Parser-0.5.tgz</g>
+ <g>https://pear.php.net/get/SQL_Parser-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

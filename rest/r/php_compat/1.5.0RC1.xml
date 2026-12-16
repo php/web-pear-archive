@@ -35,6 +35,6 @@ Bug fixes:
 * Fixed #5469 (md5_file)
 * Fixed #6082 (file_put_contents)</n>
  <f>44166</f>
- <g>https://pear.php.net/get/PHP_Compat-1.5.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.5.0RC1</g>
  <x xlink:href="package.1.5.0RC1.xml"/>
 </r>

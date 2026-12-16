@@ -20,6 +20,6 @@
   possible to optionally use the same named placeholder in multiple places
   inside a single prepared statement</n>
  <f>28053</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

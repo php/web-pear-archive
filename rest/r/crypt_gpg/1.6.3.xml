@@ -22,6 +22,6 @@ Make possible to get a list of GnuPG warnings collected on last operation.
 Fix Bug #21242: PHPUnit tests fail sometimes while deleting S.gpg-agent.extra.
 Fix mode argument type in docblock.</n>
  <f>346999</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.3.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.3</g>
  <x xlink:href="package.1.6.3.xml"/>
 </r>

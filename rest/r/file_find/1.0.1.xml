@@ -19,6 +19,6 @@ directory searching, as well as a slew of other cool features.
  <da>2005-08-30 09:05:52</da>
  <n>* fixed package.xml to avoid installation problems with PHP 5.1.X</n>
  <f>4891</f>
- <g>https://pear.php.net/get/File_Find-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/File_Find-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

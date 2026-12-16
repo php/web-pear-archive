@@ -33,6 +33,6 @@ Features:
 * Added javascript validation for select multiple and checkboxes.
 * Added simple javascript validation for groups: values are imploded in a string.</n>
  <f>37933</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.9.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.9</g>
  <x xlink:href="package.2.9.xml"/>
 </r>

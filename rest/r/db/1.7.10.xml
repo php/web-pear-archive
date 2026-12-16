@@ -51,6 +51,6 @@ using the mysqli driver.
 mysqli:
 * Added a type map for BIT fields.  Bug 10211.</n>
  <f>131946</f>
- <g>https://pear.php.net/get/DB-1.7.10.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.10</g>
  <x xlink:href="package.1.7.10.xml"/>
 </r>

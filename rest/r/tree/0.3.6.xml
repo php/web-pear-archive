@@ -39,6 +39,6 @@ This package has the following drivers:
  <da>2012-01-04 02:46:30</da>
  <n>* Fixed mistaken file structure in installed versions of release 0.3.5.</n>
  <f>75664</f>
- <g>https://pear.php.net/get/Tree-0.3.6.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.3.6</g>
  <x xlink:href="package.0.3.6.xml"/>
 </r>

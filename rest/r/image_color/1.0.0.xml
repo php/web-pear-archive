@@ -21,6 +21,6 @@
 * allocateColor() now works with both color names and
   hex color codes.</n>
  <f>7675</f>
- <g>https://pear.php.net/get/Image_Color-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Color-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

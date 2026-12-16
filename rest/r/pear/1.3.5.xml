@@ -29,6 +29,6 @@
 * enhance pear run-tests dramatically
 * fix Bug #3506: pear install should export the pear version into the environment</n>
  <f>108423</f>
- <g>https://pear.php.net/get/PEAR-1.3.5.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.3.5</g>
  <x xlink:href="package.1.3.5.xml"/>
 </r>

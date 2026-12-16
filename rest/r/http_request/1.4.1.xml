@@ -23,6 +23,6 @@ Proxy Authentication, SSL, file uploads etc.</d>
   using gzip Content-Encoding when said overloading is switched on
 * Added proper header comment blocks, improved phpdoc comments</n>
  <f>15927</f>
- <g>https://pear.php.net/get/HTTP_Request-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

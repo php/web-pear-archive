@@ -16,6 +16,6 @@
  <n>* Fixed bug #17075.  Wrong test in package
 * Added mb_string requirement after reported issues</n>
  <f>38464</f>
- <g>https://pear.php.net/get/Services_Twitter-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

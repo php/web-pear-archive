@@ -23,6 +23,6 @@ This package is to be used with PackageFileManager v1 and v2 and can't be used o
  <da>2015-12-15 11:36:21</da>
  <n>* Correct instatllation directory</n>
  <f>20967</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Plugins-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Plugins-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

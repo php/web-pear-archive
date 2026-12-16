@@ -20,6 +20,6 @@ configuration it is given.
  <da>2004-09-30 12:46:34</da>
  <n>Implement feature request #2409: Parse args like '-dt'...</n>
  <f>8879</f>
- <g>https://pear.php.net/get/Console_Getargs-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Getargs-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

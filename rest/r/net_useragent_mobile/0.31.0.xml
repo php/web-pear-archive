@@ -47,6 +47,6 @@ Defect Fixes
 - Fixed a defect that caused supported HTML versions for some user agents that support HTML version 6.0 or greater to be detected as 5.0. (Net_UserAgent_Mobile_DoCoMo)
 - Fixed invalid width and height of some models. (Net_UserAgent_Mobile_DoCoMoDisplayMap)</n>
  <f>44720</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.31.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.31.0</g>
  <x xlink:href="package.0.31.0.xml"/>
 </r>

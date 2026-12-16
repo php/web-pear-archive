@@ -32,6 +32,6 @@ Bugs Fixed:
 5908 		- PHP 5 bug fix, auto loading of classes not working in php5 for an unknown reason, just load serializer as a normal include
 5029 		- init bug in auto_server</n>
  <f>35075</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

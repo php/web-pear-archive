@@ -17,6 +17,6 @@
 PHP 5 as a minimum dependency
 Bug #17487 File_XSPF::setLocation($location) Bug</n>
  <f>19984</f>
- <g>https://pear.php.net/get/File_XSPF-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_XSPF-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

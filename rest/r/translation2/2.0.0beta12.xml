@@ -49,6 +49,6 @@ Currently, the following decorators are provided:
   (thanks to Sascha Grossenbacher)
 - fixed bug #5539: DefaultText decorator does not call _replaceParams()</n>
  <f>54213</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta12.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta12</g>
  <x xlink:href="package.2.0.0beta12.xml"/>
 </r>

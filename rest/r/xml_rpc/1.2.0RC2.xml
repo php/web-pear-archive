@@ -19,6 +19,6 @@ It has support for HTTP transport, proxies and authentication.
 - Also default to port 445 for ssl:// requests as well.  (danielc)
 - Enhance debugging in the server.  (danielc)</n>
  <f>15416</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC2.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC2</g>
  <x xlink:href="package.1.2.0RC2.xml"/>
 </r>

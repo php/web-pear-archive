@@ -33,6 +33,6 @@ Bug #16921 PHP_Compat includes functions that no version of PHP does 	hm2k
 Bug #16922 bad minimum reqirements - getopt 	hm2k
 Bug #16945 Spelling error in long desc 	saltybeagle</n>
  <f>68377</f>
- <g>https://pear.php.net/get/PHP_Compat-1.6.0a3.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.6.0a3</g>
  <x xlink:href="package.1.6.0a3.xml"/>
 </r>

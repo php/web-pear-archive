@@ -22,6 +22,6 @@ It currently supports the BIFF5 format (Excel 5.0), so functionality appeared in
 - Fixed Bug #6509, Object of class Spreadsheet_Excel_Writer_Format could not be converted to int (Christian Schmidt)
 - Fixed Bug #7840, Notices on default formats (Christian Schmidt)</n>
  <f>55037</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

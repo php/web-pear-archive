@@ -50,6 +50,6 @@ Beta 3 that will come shortly will include 2 new more renderers :
 - Do no search Unit tests in this release, it is not yet ready, so I have removed
   them until beta3</n>
  <f>88613</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b2</g>
  <x xlink:href="package.1.8.0b2.xml"/>
 </r>

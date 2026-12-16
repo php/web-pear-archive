@@ -19,6 +19,6 @@ based on the given configuration.
  <da>2005-05-13 08:55:21</da>
  <n>Implement feature request #4091: New method: getValues() (Stephan Schmidt)</n>
  <f>17453</f>
- <g>https://pear.php.net/get/Console_Getargs-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Getargs-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

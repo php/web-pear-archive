@@ -24,6 +24,6 @@ Cool features:
  <n>* perform() methods of all Action subclasses now consistently return 
   values (bug #2689)</n>
  <f>15631</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

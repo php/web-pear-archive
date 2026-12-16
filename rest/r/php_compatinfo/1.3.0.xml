@@ -27,6 +27,6 @@ which shows which functions require which version and CLI output script</d>
 - better render of PHP_CompatInfo_CLI output by using Console_Table separator.
 - PHP_CompatInfo_CLI output is limited to 80 columns</n>
  <f>56531</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

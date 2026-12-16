@@ -73,6 +73,6 @@
 - Fixed bug #13446 : crash with src of phpMyAdmin
   -- Thanks to Manuel Pichler for the path</n>
  <f>235008</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.1.0a1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.1.0a1</g>
  <x xlink:href="package.1.1.0a1.xml"/>
 </r>

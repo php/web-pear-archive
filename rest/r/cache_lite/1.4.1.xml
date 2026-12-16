@@ -19,6 +19,6 @@
 - problem of the returning value in clean() method (integer and not void)
   (thanks to Demian Turner (demian (at) phpkitchen (dot) com))</n>
  <f>20618</f>
- <g>https://pear.php.net/get/Cache_Lite-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

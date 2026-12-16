@@ -27,6 +27,6 @@ Cool features:
 * Controller's setDefaults() and setConstants() methods now accept filters,
   like corresponding HTML_QuickForm's methods do (request #1547)</n>
  <f>15053</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

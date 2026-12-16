@@ -28,6 +28,6 @@
  <da>2009-09-28 18:08:50</da>
  <n>- Fix E_WARNING with DOAP output for pearweb [cweiske]</n>
  <f>511245</f>
- <g>https://pear.php.net/get/pearweb-1.23.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.23.1</g>
  <x xlink:href="package.1.23.1.xml"/>
 </r>

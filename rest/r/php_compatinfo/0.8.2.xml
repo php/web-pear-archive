@@ -20,6 +20,6 @@ which shows which functions require which version and CLI output script
 * Removed Sockets dependency
 * Fixed some more version data</n>
  <f>95744</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

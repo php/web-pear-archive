@@ -23,6 +23,6 @@ currently JSON and Null encodings are provided
 Support for generating multiple stubs in a single request stub=test,test2
 304 Http Cache support for Client and Stub generation, this is on by default, caching rules are configurable see docblocks for more info</n>
  <f>32688</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

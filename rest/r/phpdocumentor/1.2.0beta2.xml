@@ -95,6 +95,6 @@ There are MANY in the new XML DocBook Converter.  Please try it out and find
 them so we can begin to fix them.  HTML Converters are both very stable, as is
 the Parser.</n>
  <f>939814</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.2.0beta2.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.2.0beta2</g>
  <x xlink:href="package.1.2.0beta2.xml"/>
 </r>

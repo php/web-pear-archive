@@ -32,6 +32,6 @@ spawning standalone daemons, and for example includes:
  * fixed request #15895: Added RedHat support (thanks to Igor Feghali)
  * fixed bug #15894 getAutoRunTemplate reads wrong path (thanks to Igor Feghali)</n>
  <f>31486</f>
- <g>https://pear.php.net/get/System_Daemon-0.6.7.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.6.7</g>
  <x xlink:href="package.0.6.7.xml"/>
 </r>

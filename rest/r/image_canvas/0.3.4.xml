@@ -20,6 +20,6 @@ Bug #18366 Call to undefined function ps_new()
 Bug #18507 SVG output of multi-line axis labels is screwed up.
 Bug #18549 setThickness not working on GD / PNG output</n>
  <f>54681</f>
- <g>https://pear.php.net/get/Image_Canvas-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

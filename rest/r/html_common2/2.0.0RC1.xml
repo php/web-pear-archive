@@ -22,6 +22,6 @@
   element's CSS classes (see request #10191).
 * Packaging fixes: added AllTests.php, updated PEAR installer dependency</n>
  <f>7598</f>
- <g>https://pear.php.net/get/HTML_Common2-2.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-2.0.0RC1</g>
  <x xlink:href="package.2.0.0RC1.xml"/>
 </r>

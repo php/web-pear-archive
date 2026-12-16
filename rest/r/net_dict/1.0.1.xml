@@ -16,6 +16,6 @@
  <da>2002-10-05 08:48:00</da>
  <n>Fixed a bug in define() where dictionary sources other then the first were not shown. -- Thanks Xing Li for pointing it out.</n>
  <f>4797</f>
- <g>https://pear.php.net/get/Net_Dict-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Dict-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

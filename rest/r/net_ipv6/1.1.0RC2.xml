@@ -23,6 +23,6 @@
  <n>- fixed a notice, when removeNetmaskSpec is used on an IP
 without a netmask</n>
  <f>4897</f>
- <g>https://pear.php.net/get/Net_IPv6-1.1.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.1.0RC2</g>
  <x xlink:href="package.1.1.0RC2.xml"/>
 </r>

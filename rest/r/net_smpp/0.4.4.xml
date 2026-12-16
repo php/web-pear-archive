@@ -17,6 +17,6 @@ Net_SMPP does not provide a SMPP client or server, but they can easily be built 
  <da>2005-09-16 22:36:29</da>
  <n>- Add constants for esm_class paramater.</n>
  <f>22088</f>
- <g>https://pear.php.net/get/Net_SMPP-0.4.4.tgz</g>
+ <g>https://pear.php.net/get/Net_SMPP-0.4.4</g>
  <x xlink:href="package.0.4.4.xml"/>
 </r>

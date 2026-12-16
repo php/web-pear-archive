@@ -19,6 +19,6 @@
  <n>Fixed an install problem. It should now install properly on
 	  $PEAR/Science/Chemistry</n>
  <f>112588</f>
- <g>https://pear.php.net/get/Science_Chemistry-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Science_Chemistry-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

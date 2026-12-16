@@ -27,6 +27,6 @@ Bug Fixes:
   #3708 - Generator did not clear last files contents when generating new files.
   #3706 - Joins broke on everything except mysql (database prefix now only added to mysql)</n>
  <f>49077</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.6.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.6</g>
  <x xlink:href="package.1.7.6.xml"/>
 </r>

@@ -20,6 +20,6 @@ For MS-CHAP the mhash and mcrypt extensions must be loaded.</d>
  <da>2009-08-28 11:23:51</da>
  <n>* remove mt_srand() security fix</n>
  <f>5494</f>
- <g>https://pear.php.net/get/Crypt_CHAP-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CHAP-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -22,6 +22,6 @@ isExpired(), isIdled() and others.</d>
 - implemented request #9261: Add destructor to allow usage in PHP &gt; 5.0.5
 - added End-user Documentation</n>
  <f>12693</f>
- <g>https://pear.php.net/get/HTTP_Session-0.5.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.5.4</g>
  <x xlink:href="package.0.5.4.xml"/>
 </r>

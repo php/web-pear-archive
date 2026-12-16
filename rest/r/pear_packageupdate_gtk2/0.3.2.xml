@@ -19,6 +19,6 @@
  <da>2006-09-18 09:26:17</da>
  <n>Dialog box was not being hidden properly.</n>
  <f>6007</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Gtk2-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Gtk2-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

@@ -27,6 +27,6 @@ XML files.
   directory. This fix adds a new package requirement : File ; version &gt;= 1.0.3
 * Added profiling support to the XML_Indexing_Reader class</n>
  <f>9663</f>
- <g>https://pear.php.net/get/XML_Indexing-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/XML_Indexing-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

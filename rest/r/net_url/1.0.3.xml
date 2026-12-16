@@ -16,6 +16,6 @@
  <da>2002-06-19 23:26:00</da>
  <n>Now uses HTTP_HOST if available.</n>
  <f>2854</f>
- <g>https://pear.php.net/get/Net_URL-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_URL-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

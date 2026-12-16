@@ -18,6 +18,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
  <n>0.4.3-beta
 * Fix bug #16783 - handle bad MARC tags via warnings instead of bubbling an exception all the way up</n>
  <f>44587</f>
- <g>https://pear.php.net/get/File_MARC-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

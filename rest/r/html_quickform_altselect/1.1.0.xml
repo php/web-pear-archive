@@ -17,6 +17,6 @@
 - Implemented Request #14475: SelectOther as textarea instead of input text
 - Implemented Request #12941: Allow generation of list markup</n>
  <f>10552</f>
- <g>https://pear.php.net/get/HTML_QuickForm_altselect-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_altselect-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

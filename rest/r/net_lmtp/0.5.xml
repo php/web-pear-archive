@@ -16,6 +16,6 @@
  <da>2003-04-25 01:50:00</da>
  <n>- All methods are implemmented based on Net_SMTP</n>
  <f>5259</f>
- <g>https://pear.php.net/get/Net_LMTP-0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_LMTP-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

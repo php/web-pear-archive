@@ -34,6 +34,6 @@ row when using MDB2 and no primaryCol
 - Bug #19217 get unit tests working
 - Bug #19218 _localeSafeImplode() broken for NULL / empty strings</n>
  <f>48427</f>
- <g>https://pear.php.net/get/MDB_QueryTool-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/MDB_QueryTool-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

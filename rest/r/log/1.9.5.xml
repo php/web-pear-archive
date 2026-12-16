@@ -15,6 +15,6 @@
  <da>2006-04-30 18:02:12</da>
  <n>Correcting the sqlite dependency.  It is now optional. (Bug 7523)</n>
  <f>37663</f>
- <g>https://pear.php.net/get/Log-1.9.5.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.5</g>
  <x xlink:href="package.1.9.5.xml"/>
 </r>

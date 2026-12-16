@@ -28,6 +28,6 @@
  <da>2009-09-08 08:04:12</da>
  <n>Fix bug #16572: Image category shows &quot;Sub-categories: Array&quot; [doconnor]</n>
  <f>509433</f>
- <g>https://pear.php.net/get/pearweb-1.22.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.22.1</g>
  <x xlink:href="package.1.22.1.xml"/>
 </r>

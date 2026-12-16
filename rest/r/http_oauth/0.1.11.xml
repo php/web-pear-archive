@@ -15,6 +15,6 @@
  <da>2010-05-25 18:23:50</da>
  <n>* Fixed bug where the query string was getting into the url in the base signature string</n>
  <f>50761</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.11.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.11</g>
  <x xlink:href="package.0.1.11.xml"/>
 </r>

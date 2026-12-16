@@ -24,6 +24,6 @@ Features:
 * getEntryFor...() methods return PEAR_Error instead of false.
 * save() no longer checks to see if file is writable - fopen() will tell us if there's a problem.</n>
  <f>6064</f>
- <g>https://pear.php.net/get/File_Fstab-2.0.0beta1.tgz</g>
+ <g>https://pear.php.net/get/File_Fstab-2.0.0beta1</g>
  <x xlink:href="package.2.0.0beta1.xml"/>
 </r>

@@ -31,6 +31,6 @@ Features:
  <n>* maxYear in date element defaults to current year rather than 2010 (bug #18171)
 * autocomplete element now works under FF4+ (bug #18530)</n>
  <f>103483</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.13.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.13</g>
  <x xlink:href="package.3.2.13.xml"/>
 </r>

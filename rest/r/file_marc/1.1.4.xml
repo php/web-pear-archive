@@ -19,6 +19,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
   * Fix insertField() behaviour, which could truncate records (reported by Andreas Roussos)
   * Docs correction for Data_Field (thanks Daniel Walter)</n>
  <f>95564</f>
- <g>https://pear.php.net/get/File_MARC-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

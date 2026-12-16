@@ -63,6 +63,6 @@ Features:
   Fixes
   gettext based translationns using Translation2 now work</n>
  <f>122089</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

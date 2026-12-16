@@ -17,6 +17,6 @@
     - #13693 Added new option to Cache_Lite::remove() to check for non-existing cache files.
     - Added unit test file for Bug #13693</n>
  <f>29824</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.4.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.4</g>
  <x xlink:href="package.1.7.4.xml"/>
 </r>

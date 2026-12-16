@@ -28,6 +28,6 @@
 * Fix bugs with certain type of arrays with PHPArray (Bertrand Mansion)
 * PHPArray now returns values between single quotes (Jean-Marc Fontaine)</n>
  <f>16332</f>
- <g>https://pear.php.net/get/Config-1.7.tgz</g>
+ <g>https://pear.php.net/get/Config-1.7</g>
  <x xlink:href="package.1.7.xml"/>
 </r>

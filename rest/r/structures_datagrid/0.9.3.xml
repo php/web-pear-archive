@@ -23,6 +23,6 @@
  <n>QA release
 Bug #19251	Missing 'Structures/DataGrid/Exception.php'</n>
  <f>49565</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

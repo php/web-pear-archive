@@ -21,6 +21,6 @@
  <n>- Fix bug #11990: Close button on About dialog doesn't work
 - Fix bug #13976: Wrong check when comparing php-gtk extension version</n>
  <f>40226</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

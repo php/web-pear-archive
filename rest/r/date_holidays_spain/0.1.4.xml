@@ -16,6 +16,6 @@
  <n>* Added 3 character ISO3166 code.
 * Packet archive contains only package.xml (bug #20455).</n>
  <f>2943</f>
- <g>https://pear.php.net/get/Date_Holidays_Spain-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays_Spain-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

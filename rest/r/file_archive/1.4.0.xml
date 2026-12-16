@@ -35,6 +35,6 @@ See http://poocl.la-grotte.org for a tutorial
 	and array using File_Archive::readMulti. For writers, strings are interpreted using File_Archive::appender
 	function and array by creating a multi writer.</n>
  <f>51261</f>
- <g>https://pear.php.net/get/File_Archive-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

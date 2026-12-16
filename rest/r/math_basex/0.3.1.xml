@@ -16,6 +16,6 @@
  <n>QA Release
 Upgrade package.xml to verison 2.0 [saltybeagle]</n>
  <f>5210</f>
- <g>https://pear.php.net/get/Math_Basex-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Math_Basex-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

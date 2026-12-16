@@ -16,6 +16,6 @@
  <n>* Applied patch from steve_twitpic: support for users/lookup, geo/search, and geo/id (fixes #17694)
 * Updated the search endpoint</n>
  <f>60495</f>
- <g>https://pear.php.net/get/Services_Twitter-0.6.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.6.3</g>
  <x xlink:href="package.0.6.3.xml"/>
 </r>

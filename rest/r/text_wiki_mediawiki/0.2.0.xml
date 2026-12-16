@@ -20,6 +20,6 @@
 * Add parse for redirect rule
 * Fix bug #16455: proper parsing of bold and italic</n>
  <f>17022</f>
- <g>https://pear.php.net/get/Text_Wiki_Mediawiki-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki_Mediawiki-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

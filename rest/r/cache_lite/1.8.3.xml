@@ -19,6 +19,6 @@
 * PR #10: fix(Lite): make _memoryCacheAdd not clear whole cache if limit reached
 * PR #11: fix get_magic_quotes_runtime is deprecated</n>
  <f>34036</f>
- <g>https://pear.php.net/get/Cache_Lite-1.8.3.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.8.3</g>
  <x xlink:href="package.1.8.3.xml"/>
 </r>

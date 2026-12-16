@@ -26,6 +26,6 @@ for each column skipped in the table by the colspan (this makes the generated
 HTML code much smaller for large tables).
 (thanks to Derek Battams, derek at battams dot ca)</n>
  <f>14038</f>
- <g>https://pear.php.net/get/HTML_Table-1.7.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.7.3</g>
  <x xlink:href="package.1.7.3.xml"/>
 </r>

@@ -19,6 +19,6 @@ Services_Technorati provides an interface to all of the query types in Technorat
  <da>2005-05-01 19:52:38</da>
  <n>Removed debug code that had been left in (thanks to Greg Beaver)</n>
  <f>5422</f>
- <g>https://pear.php.net/get/Services_Technorati-0.6.2alpha.tgz</g>
+ <g>https://pear.php.net/get/Services_Technorati-0.6.2alpha</g>
  <x xlink:href="package.0.6.2alpha.xml"/>
 </r>

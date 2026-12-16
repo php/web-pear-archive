@@ -25,6 +25,6 @@
 - deprecated getPrefixLength() (technical identical to getNetmaskSpec)
 - deprecated removePrefixLength() (technical identical to removeNetmaskSpec)</n>
  <f>9225</f>
- <g>https://pear.php.net/get/Net_IPv6-1.2.0b.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.2.0b</g>
  <x xlink:href="package.1.2.0b.xml"/>
 </r>

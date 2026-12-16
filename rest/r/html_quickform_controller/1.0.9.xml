@@ -23,6 +23,6 @@ Cool features:
  <n>Jump Action now uses an absolute URI in Location header, as required by 
 RFC 2616 (bug #13087)</n>
  <f>18179</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.9.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.9</g>
  <x xlink:href="package.1.0.9.xml"/>
 </r>

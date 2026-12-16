@@ -47,6 +47,6 @@ DB is compatible with PHP 5 and PHP 7.</d>
  <da>2015-11-24 14:09:55</da>
  <n>* Fix mysqli freeResult() broken when fixing bug #5762 (f0b6b182a8f)</n>
  <f>132040</f>
- <g>https://pear.php.net/get/DB-1.9.2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.9.2</g>
  <x xlink:href="package.1.9.2.xml"/>
 </r>

@@ -22,6 +22,6 @@ bar but allow the user to have better control over the look and feel.</d>
  <da>2006-11-16 09:53:54</da>
  <n>Stable release. Update to package2.xml</n>
  <f>12831</f>
- <g>https://pear.php.net/get/Gtk_Styled-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk_Styled-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

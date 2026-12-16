@@ -28,6 +28,6 @@
  <da>2007-08-18 19:51:01</da>
  <n>- fix Bug #11808: yymore broken</n>
  <f>51347</f>
- <g>https://pear.php.net/get/PHP_LexerGenerator-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/PHP_LexerGenerator-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

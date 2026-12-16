@@ -16,6 +16,6 @@
  <n>- The unit tests now set the timezone. (Bug 17830)
 - The composite handler now opens child handlers lazily (on demand). (Bug 17785)</n>
  <f>46020</f>
- <g>https://pear.php.net/get/Log-1.12.3.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.3</g>
  <x xlink:href="package.1.12.3.xml"/>
 </r>

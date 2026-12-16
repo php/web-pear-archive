@@ -16,6 +16,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
  <da>2011-02-24 22:07:41</da>
  <n>Closed bugs: 11023 11177 11314 12562 13240 14958 16300 17256 17632 17732 18067 18114 18268 18269 18285</n>
  <f>49119</f>
- <g>https://pear.php.net/get/XML_RPC2-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

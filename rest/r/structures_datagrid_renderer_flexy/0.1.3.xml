@@ -17,6 +17,6 @@ couple of variables to a Flexy instance and adds paging functionality. This rend
  <n>- Bug #11332: Fixed getPaging method with required build method for Structures_DataGrid_Renderer_Pager
 - Bug #11333: Fixed possible package xml problem with installation.</n>
  <f>9495</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Flexy-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Flexy-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

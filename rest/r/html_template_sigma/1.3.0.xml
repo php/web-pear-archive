@@ -33,6 +33,6 @@ Features:
 * Updated code and tests to generate fewer errors under PHP5
 * The minimum PHP version is now 4.3.0, as file_get_contents() is used</n>
  <f>30185</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

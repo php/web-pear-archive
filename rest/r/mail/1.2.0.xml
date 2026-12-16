@@ -24,6 +24,6 @@ Make sure Net_SMTP is defined when calling getSMTPObject() directly (slusarz@cur
 Add addServiceExtensionParameter() to the SMTP driver (slusarz@curecanti.org, Bug #13764).
 Add a method to obtain the Net_SMTP object from the SMTP driver (slusarz@curecanti.org, Bug #13766).</n>
  <f>23214</f>
- <g>https://pear.php.net/get/Mail-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

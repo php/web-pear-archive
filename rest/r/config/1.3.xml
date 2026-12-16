@@ -27,6 +27,6 @@
 * PHPArray container automatically generates array name when not specified in options
 * XML Container can accept a name too that will generate the global root entity if needed</n>
  <f>14053</f>
- <g>https://pear.php.net/get/Config-1.3.tgz</g>
+ <g>https://pear.php.net/get/Config-1.3</g>
  <x xlink:href="package.1.3.xml"/>
 </r>

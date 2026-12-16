@@ -22,6 +22,6 @@ and Chessboard distance.
 Changed examples/vector_creation.php to show the use of the new distance
 metrics.</n>
  <f>7180</f>
- <g>https://pear.php.net/get/Math_Vector-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Vector-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

@@ -19,6 +19,6 @@ closeConnection() no longer calls exit() directly.
 Doc Bug #11884
 Bug #12743 Bug in Net_Server_Driver::readFromSocket</n>
  <f>17666</f>
- <g>https://pear.php.net/get/Net_Server-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

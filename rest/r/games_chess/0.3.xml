@@ -28,6 +28,6 @@ ways are found to use it.  When the API stabilizes, the stability will increase.
 - promotion was endless loop in example
 - promotion didn't change the pawn to the promoted piece</n>
  <f>49940</f>
- <g>https://pear.php.net/get/Games_Chess-0.3.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

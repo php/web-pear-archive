@@ -19,6 +19,6 @@ byte-order ip addresses).
  <da>2004-12-13 16:58:00</da>
  <n>Restore support for unix sockets (Bug #2961).</n>
  <f>4231</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

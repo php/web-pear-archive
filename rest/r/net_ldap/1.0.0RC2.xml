@@ -28,6 +28,6 @@
            people would expect attribute moving because of the overall API of Net_LDAP.
            Instead use the more failsafer copy() from Net_LDAP.</n>
  <f>45488</f>
- <g>https://pear.php.net/get/Net_LDAP-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

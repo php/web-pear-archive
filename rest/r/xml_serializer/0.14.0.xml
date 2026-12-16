@@ -30,6 +30,6 @@ Unserializer:
 Global:
 - new requires XML_Parser 1.2.2 and XML_Util 1.1.0</n>
  <f>15997</f>
- <g>https://pear.php.net/get/XML_Serializer-0.14.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.14.0</g>
  <x xlink:href="package.0.14.0.xml"/>
 </r>

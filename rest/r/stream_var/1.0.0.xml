@@ -18,6 +18,6 @@
 - fixed notice in dir_opendir,
 - bumped to version 1.0.0, according to version number guidelines</n>
  <f>4919</f>
- <g>https://pear.php.net/get/Stream_Var-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Stream_Var-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2008-08-31 15:42:14</da>
  <n>Removed the w3c on the fly validation as it was un-finalized and not useable.</n>
  <f>48514</f>
- <g>https://pear.php.net/get/PHP_Debug-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_Debug-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

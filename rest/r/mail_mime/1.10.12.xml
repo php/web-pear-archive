@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Prevent from &quot;PHP Deprecated: file_exists(): Passing null to parameter #1 ($filename) of type string&quot; [alec]
 * PHPDoc improvements [alec]</n>
  <f>41003</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.12.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.12</g>
  <x xlink:href="package.1.10.12.xml"/>
 </r>

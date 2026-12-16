@@ -62,6 +62,6 @@
 - removed setCurrentApplication()/getCurrentApplication() methods since they are
   no longer relevant *BC BREAK*</n>
  <f>64716</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.7.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.7</g>
  <x xlink:href="package.0.3.7.xml"/>
 </r>

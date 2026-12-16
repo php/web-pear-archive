@@ -68,6 +68,6 @@
 - Fixed bug #20051 : Undefined index: scope_opener / scope_closer
   -- Thanks to Anthon Pang for the patch</n>
  <f>404735</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC4.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC4</g>
  <x xlink:href="package.1.5.0RC4.xml"/>
 </r>

@@ -21,6 +21,6 @@
 - Check /sbin/, not only /usr/sbin/ for iwconfig and iwlist
 - Add support for changed output in latest iwconfig/iwlist</n>
  <f>8683</f>
- <g>https://pear.php.net/get/Net_Wifi-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Wifi-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

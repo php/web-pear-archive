@@ -17,6 +17,6 @@
 * Added 'callto' to the white list of protocols.
 * Added white list of &quot;namespaced&quot; attributes.</n>
  <f>7773</f>
- <g>https://pear.php.net/get/HTML_Safe-0.9.9beta.tgz</g>
+ <g>https://pear.php.net/get/HTML_Safe-0.9.9beta</g>
  <x xlink:href="package.0.9.9beta.xml"/>
 </r>

@@ -30,6 +30,6 @@ In addition, it shares the following with HTML_Common based classes:
 - drop support of package xml 1.0; Now we must have at least PEAR 1.4.3
 - License change from PHP 3.0 to PHP 3.01</n>
  <f>96052</f>
- <g>https://pear.php.net/get/HTML_CSS-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

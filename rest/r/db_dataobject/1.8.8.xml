@@ -40,6 +40,6 @@ Bug Fixes
     #11634 - Windows fails to rename files if they exist - affecting Generator  
             (try and fix it so unix is still atomic)</n>
  <f>64219</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.8.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.8</g>
  <x xlink:href="package.1.8.8.xml"/>
 </r>

@@ -30,6 +30,6 @@ Bug #15292 	Unit test failure -Fatal error: Call to undefined method Tree::setup
 Request #15957 	images dont &quot;work&quot; on dark(er) backgrounds
 Doc Bug #16718 	sample simple example fails</n>
  <f>55925</f>
- <g>https://pear.php.net/get/HTML_TreeMenu-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_TreeMenu-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

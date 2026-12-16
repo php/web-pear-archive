@@ -15,6 +15,6 @@
  <da>2010-06-24 22:32:13</da>
  <n>* Fixed url encoding issue.  &quot;+&quot; should be &quot;%20&quot;</n>
  <f>51018</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.16.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.16</g>
  <x xlink:href="package.0.1.16.xml"/>
 </r>

@@ -38,6 +38,6 @@ Major features:
 - unit tests are now correctly skipped if the database connection fails
 - XML_Query2XML now comes with 783 phpt unit tests</n>
  <f>234958</f>
- <g>https://pear.php.net/get/XML_Query2XML-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

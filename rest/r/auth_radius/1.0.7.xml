@@ -21,6 +21,6 @@ Bug #11541 Dependency problem - mbretter
 
 Req #13160 start() is inflexible - mbretter</n>
  <f>8447</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

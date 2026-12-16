@@ -20,6 +20,6 @@ Added the ability to define whether to use client side persistence.
 Added the ability to define whether a node is dynamic
 Added the ability to define whether a node is expanded</n>
  <f>12227</f>
- <g>https://pear.php.net/get/HTML_TreeMenu-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_TreeMenu-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

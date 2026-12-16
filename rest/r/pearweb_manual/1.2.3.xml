@@ -16,6 +16,6 @@
  <da>2015-12-08 17:35:01</da>
  <n>- Only list English manual, dropping .chm for downloads.</n>
  <f>23489</f>
- <g>https://pear.php.net/get/pearweb_manual-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb_manual-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

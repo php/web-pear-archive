@@ -28,6 +28,6 @@ PHP classes.
 
 * Fixed a bug in the case-folding handling.</n>
  <f>5752</f>
- <g>https://pear.php.net/get/XML_Transformer-0.4.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

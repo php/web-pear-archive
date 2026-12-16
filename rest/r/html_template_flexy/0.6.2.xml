@@ -46,6 +46,6 @@ Features:
   - foreach works on objects and arrays. : eg.
     flexy:foreach=&quot;someobject&quot;</n>
  <f>50006</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

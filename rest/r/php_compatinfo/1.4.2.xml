@@ -23,6 +23,6 @@ which shows which functions require which version and CLI output script</d>
 until 1.4.2
   see http://pear.laurent-laville.org/PHP_CompatInfo for more format to download.</n>
  <f>95908</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

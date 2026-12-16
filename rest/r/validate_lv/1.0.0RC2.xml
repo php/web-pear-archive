@@ -25,6 +25,6 @@ Provides methods to validate:
  <da>2007-09-08 08:52:49</da>
  <n>Fixed person id check date bug (Thanks Igor Istochnick)</n>
  <f>3637</f>
- <g>https://pear.php.net/get/Validate_LV-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Validate_LV-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

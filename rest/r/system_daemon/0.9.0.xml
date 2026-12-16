@@ -33,6 +33,6 @@ spawning standalone daemons, and for example includes:
  * Fixed bug: Unable to have unequal UID &amp; GID (thanks: Travis Austin)
  * Fixed bug: Daemon cannot be killed when not writing to log (#16500) (thanks: John Jackson)</n>
  <f>37389</f>
- <g>https://pear.php.net/get/System_Daemon-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

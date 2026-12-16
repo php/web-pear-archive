@@ -39,6 +39,6 @@ As of version 1.2.0, PEAR_PackageFileManager is fully unit tested.
 - new feature, &quot;addhiddenfiles&quot; option.  This allows addition of
   files that begin with . like .bashrc</n>
  <f>38536</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

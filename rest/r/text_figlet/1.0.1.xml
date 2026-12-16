@@ -16,6 +16,6 @@
  <n>Coding standards improvements
 Bug #15028 - PHP 5 code used in PHP 4 package</n>
  <f>23508</f>
- <g>https://pear.php.net/get/Text_Figlet-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Figlet-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

@@ -103,6 +103,6 @@ BC for the same reason. Check php.net/pdo for information on the pdo API.
 - phpdoc fixes in regards to flipped fetchmode
 - remove renegate mysql code in sqlite driver</n>
  <f>166279</f>
- <g>https://pear.php.net/get/MDB2-2.0.0beta4.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0beta4</g>
  <x xlink:href="package.2.0.0beta4.xml"/>
 </r>

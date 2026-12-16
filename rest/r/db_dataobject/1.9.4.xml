@@ -35,6 +35,6 @@ New Features
 #16267 - Linking Multiple foreign keys - supports links.ini  id[] = table1:col1   id[] =...
 #17049 - generate links.ini for postgres - by madsliejensen</n>
  <f>70667</f>
- <g>https://pear.php.net/get/DB_DataObject-1.9.4.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.9.4</g>
  <x xlink:href="package.1.9.4.xml"/>
 </r>

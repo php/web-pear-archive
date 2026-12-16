@@ -17,6 +17,6 @@
  <da>2006-07-26 00:07:38</da>
  <n>Added _returnMode property to return response HTTP headers or body (Christian)</n>
  <f>6943</f>
- <g>https://pear.php.net/get/UDDI-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/UDDI-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

@@ -31,6 +31,6 @@ Bug #14869 skip tests when config is not available, not fail	justinpatrin
 Bug #15758 URLs with # at the end not considered a url	justinpatrin
 Bug #16222 External documentation is down	justinpatrin</n>
  <f>65747</f>
- <g>https://pear.php.net/get/Text_Wiki-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

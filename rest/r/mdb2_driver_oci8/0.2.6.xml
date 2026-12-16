@@ -41,6 +41,6 @@ open todo items:
 - fix issues with testcreateautoincrementtable (error on sequence creation)
 - ensure that all primary/unique/foreign key handling is only in the contraint methods</n>
  <f>22616</f>
- <g>https://pear.php.net/get/MDB2_Driver_oci8-0.2.6.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_oci8-0.2.6</g>
  <x xlink:href="package.0.2.6.xml"/>
 </r>

@@ -32,6 +32,6 @@
 The main purpouse of this command is for easily adding extensions to the PHP sources
 before compiling it.</n>
  <f>83093</f>
- <g>https://pear.php.net/get/PEAR-1.2b3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.2b3</g>
  <x xlink:href="package.1.2b3.xml"/>
 </r>

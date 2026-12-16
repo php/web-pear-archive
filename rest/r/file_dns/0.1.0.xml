@@ -17,6 +17,6 @@
 package 2.0
 Bug #17792 	Patch: Regex bug in isIp</n>
  <f>10024</f>
- <g>https://pear.php.net/get/File_DNS-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/File_DNS-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

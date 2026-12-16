@@ -18,6 +18,6 @@
 [-] improved handling of extention fields in DTA (should fix bug #4637)
 ( [+] Added   [-] Fixed   [*] Improved   [!] Note )</n>
  <f>12889</f>
- <g>https://pear.php.net/get/Payment_DTA-1.3.0a1.tgz</g>
+ <g>https://pear.php.net/get/Payment_DTA-1.3.0a1</g>
  <x xlink:href="package.1.3.0a1.xml"/>
 </r>

@@ -18,6 +18,6 @@
  <n>- New methods in Net_NNTP_Client: selectArticle(), selectNextArticle() and selectPreviousArticle().
 - New methods in Net_NNTP_Protocol_Client: cmdStat(), cmdNext() and cmdLast().</n>
  <f>20930</f>
- <g>https://pear.php.net/get/Net_NNTP-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

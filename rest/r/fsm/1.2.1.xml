@@ -16,6 +16,6 @@
  <da>2003-10-03 07:54:00</da>
  <n>Fixing another bug related to passing the payload by reference.</n>
  <f>3151</f>
- <g>https://pear.php.net/get/FSM-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/FSM-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

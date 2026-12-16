@@ -20,6 +20,6 @@
 * dis-allow uploading of package.xml 1.0-based packages in release-upload.php
 * up PEAR and Archive_Tar dependencies</n>
  <f>2493581</f>
- <g>https://pear.php.net/get/pearweb-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

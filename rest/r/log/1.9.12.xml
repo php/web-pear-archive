@@ -16,6 +16,6 @@
  <n>- The Firebug handler no longer generates Javascript errors in IE. (Bug 12607)
 - The users guide has been updated with information on writing custom handlers.</n>
  <f>40351</f>
- <g>https://pear.php.net/get/Log-1.9.12.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.12</g>
  <x xlink:href="package.1.9.12.xml"/>
 </r>

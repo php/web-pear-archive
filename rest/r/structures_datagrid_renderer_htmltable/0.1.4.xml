@@ -18,6 +18,6 @@
 - new classASC and classDESC options, for appending CSS class names to TH
   elements according to sort order</n>
  <f>6379</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_HTMLTable-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_HTMLTable-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

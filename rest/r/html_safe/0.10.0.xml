@@ -17,6 +17,6 @@
 * Allowed tags with setAllowTags() method.
 * AllowTags can be disabled using resetAllowTags()</n>
  <f>7033</f>
- <g>https://pear.php.net/get/HTML_Safe-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Safe-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>- Fix MIME boundary size calculation (#34)
 - Workaround E_DEPRECATED warning on Auth_SASL::factory() call (#29)</n>
  <f>14855</f>
- <g>https://pear.php.net/get/Net_SMTP-1.7.3.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.7.3</g>
  <x xlink:href="package.1.7.3.xml"/>
 </r>

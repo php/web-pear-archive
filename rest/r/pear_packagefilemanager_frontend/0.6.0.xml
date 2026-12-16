@@ -41,6 +41,6 @@ list of dependencies (packages, extensions), and specific files roles.
 - introduces new types (group-package, group-subpackage, group-extension)
   to manage group dependencies</n>
  <f>17504</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

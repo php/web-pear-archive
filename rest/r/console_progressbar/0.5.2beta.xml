@@ -20,6 +20,6 @@ Notes missing in last release:
 Prevented division by 0
 Added spaces when erase(true) is called</n>
  <f>6541</f>
- <g>https://pear.php.net/get/Console_ProgressBar-0.5.2beta.tgz</g>
+ <g>https://pear.php.net/get/Console_ProgressBar-0.5.2beta</g>
  <x xlink:href="package.0.5.2beta.xml"/>
 </r>

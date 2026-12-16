@@ -21,6 +21,6 @@
 - fixed bug #3953 (outdated inline docs for a private function)
 - updated some other inline docs for private functions</n>
  <f>4240</f>
- <g>https://pear.php.net/get/HTML_Common-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

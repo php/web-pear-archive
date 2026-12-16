@@ -20,6 +20,6 @@
  <n>* bugs
 - fix bug #15131: Parse errors in examples</n>
  <f>51122</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

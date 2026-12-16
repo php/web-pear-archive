@@ -29,6 +29,6 @@ events to listeners that do the response processing.
 * Better handling of secure cookies (thanks to Denis Malinovsky)
 * Added setMaxRedirects() method</n>
  <f>6235</f>
- <g>https://pear.php.net/get/HTTP_Client-0.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Client-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

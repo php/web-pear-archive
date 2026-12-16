@@ -16,6 +16,6 @@
  <n>QA release
 Bug #18059 	duplicate files in package</n>
  <f>6784</f>
- <g>https://pear.php.net/get/URI_Template-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/URI_Template-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

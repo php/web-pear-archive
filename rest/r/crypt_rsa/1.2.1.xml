@@ -22,6 +22,6 @@ Bug #7252 - undefined variable $in
 Bug #7254 - E_STRICT / only return variables by reference
 Bug #7253 - docblock corrections</n>
  <f>21903</f>
- <g>https://pear.php.net/get/Crypt_RSA-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_RSA-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

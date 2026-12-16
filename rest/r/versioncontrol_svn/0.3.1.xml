@@ -69,6 +69,6 @@ Significant refactoring is already underway for a PHP 5-only release of the
 package. If significant issues are found in this release, a few more 0.3.x 
 releases may be made.</n>
  <f>33483</f>
- <g>https://pear.php.net/get/VersionControl_SVN-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_SVN-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

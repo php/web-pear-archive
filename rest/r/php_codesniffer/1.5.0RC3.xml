@@ -74,6 +74,6 @@
 - Fixed bug #19969 : Sniffs with namespace not recognized in reports
 - Fixed bug #19997 : Class names incorrectly detected as constants</n>
  <f>399642</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC3</g>
  <x xlink:href="package.1.5.0RC3.xml"/>
 </r>

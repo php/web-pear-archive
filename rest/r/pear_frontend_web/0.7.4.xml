@@ -23,6 +23,6 @@ This frontend's most valuable features are:
  * Fix Bug #16087  Failed opening required 'PEAR/Remote.php' [saltybeagle]
  * Fix Bug #16089  Installed packages overview shows &quot;Array&quot; [saltybeagle]</n>
  <f>53321</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.4</g>
  <x xlink:href="package.0.7.4.xml"/>
 </r>

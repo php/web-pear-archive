@@ -34,6 +34,6 @@
     * added bogus test script and reserved-word documents
     * recast() now properly formats timestamp strings (thanks Mark Wiesemann)</n>
  <f>25865</f>
- <g>https://pear.php.net/get/DB_Table-0.21.2.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-0.21.2</g>
  <x xlink:href="package.0.21.2.xml"/>
 </r>

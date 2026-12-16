@@ -96,6 +96,6 @@
 - Fixed bug #2396 : Generic.WhiteSpace.ScopeIndent incorrect error when multi-line IF condition mixed with HTML
 - Fixed bug #2431 : Use function/const not tokenized as T_STRING when preceded by comment</n>
  <f>637443</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.4.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.4.1</g>
  <x xlink:href="package.3.4.1.xml"/>
 </r>

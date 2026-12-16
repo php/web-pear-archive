@@ -18,6 +18,6 @@ of communication.</d>
  <da>2010-05-30 04:44:12</da>
  <n>* Fixes #17446.  Removed dl() support for loading big integer extensions</n>
  <f>10853</f>
- <g>https://pear.php.net/get/Crypt_DiffieHellman-0.2.5.tgz</g>
+ <g>https://pear.php.net/get/Crypt_DiffieHellman-0.2.5</g>
  <x xlink:href="package.0.2.5.xml"/>
 </r>

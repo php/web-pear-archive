@@ -25,6 +25,6 @@ SQL-Statements and execute them.
 * fixed bug #4189: update() quoted the PK even if the &quot;raw&quot; option was set
 * fixed pass-by-reference error with PHP 5.1 (thanks to Dmitry Shirokov)</n>
  <f>38636</f>
- <g>https://pear.php.net/get/DB_QueryTool-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/DB_QueryTool-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

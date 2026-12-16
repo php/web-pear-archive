@@ -87,6 +87,6 @@ the prototypes into fully-featured forms, and you can take control at any stage 
 - Changed bullshit implementation: Existing form objects are no longer passed
   through the options array, but by using a new method useForm().</n>
  <f>16958</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

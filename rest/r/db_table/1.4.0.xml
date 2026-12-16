@@ -44,6 +44,6 @@
     checks will still be done before inserting/updating data into the database)
 - fixed wrong handling of errors in the constructor</n>
  <f>47887</f>
- <g>https://pear.php.net/get/DB_Table-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

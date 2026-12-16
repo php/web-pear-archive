@@ -21,6 +21,6 @@ Further consistency fixes
 Added prototype conversion script for Universal Feed Parser tests
 Fixed bug in main __call function that led to problems when the same attribute was accessed multiple times</n>
  <f>66271</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-0.3.0beta.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-0.3.0beta</g>
  <x xlink:href="package.0.3.0beta.xml"/>
 </r>

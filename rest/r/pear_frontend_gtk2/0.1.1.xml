@@ -23,6 +23,6 @@
 * Drag and Drop package files onto package list to install them
 * Force installation option</n>
  <f>39710</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

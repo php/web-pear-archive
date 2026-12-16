@@ -36,6 +36,6 @@
  <n>Bug #20295 was incorrectly fixed for Static elements, this led to removing
 their contents when DataSources did not contain values for them.</n>
  <f>179063</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.0.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.0.2</g>
  <x xlink:href="package.2.0.2.xml"/>
 </r>

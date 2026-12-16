@@ -55,6 +55,6 @@
 * implement Request #7844: download_dir and temp_dir configuration option
 * check pearinstaller dependency prior to validating package.xml 2.0</n>
  <f>284880</f>
- <g>https://pear.php.net/get/PEAR-1.4.10.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.10</g>
  <x xlink:href="package.1.4.10.xml"/>
 </r>

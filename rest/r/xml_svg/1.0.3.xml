@@ -18,6 +18,6 @@ SVN dir layout
 Bug #4961 	Package echoes text with htmlentities()
 Request #7959 	RadialGradient support</n>
  <f>5588</f>
- <g>https://pear.php.net/get/XML_SVG-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/XML_SVG-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

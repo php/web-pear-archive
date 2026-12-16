@@ -66,6 +66,6 @@
   #----- - support build_views=schema.views for building dataobjects from views with schemas
   #18767 - use argv0 for the usage line, and ensure that is is run from cli sapi</n>
  <f>78487</f>
- <g>https://pear.php.net/get/DB_DataObject-1.10.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.10.0</g>
  <x xlink:href="package.1.10.0.xml"/>
 </r>

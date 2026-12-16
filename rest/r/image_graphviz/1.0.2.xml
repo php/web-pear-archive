@@ -21,6 +21,6 @@
 * Improved temporary file creation by using
   System::mktemp() instead of tempnam().</n>
  <f>3648</f>
- <g>https://pear.php.net/get/Image_GraphViz-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Image_GraphViz-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

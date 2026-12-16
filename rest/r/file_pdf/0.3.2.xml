@@ -17,6 +17,6 @@
 * Pass $params to the class constructor to allow subclasses to receive and handle additional parameters (PEAR Request #12441).
 * Fix creating linked images (Horde Bug #5964).</n>
  <f>42145</f>
- <g>https://pear.php.net/get/File_PDF-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/File_PDF-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

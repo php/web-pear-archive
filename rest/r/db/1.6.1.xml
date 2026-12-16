@@ -82,6 +82,6 @@ Now uses sqlite_escape_string() to escape strings
 in escapeSimple() and quoteSmart().
 (danielc via Matt Eaton)</n>
  <f>89932</f>
- <g>https://pear.php.net/get/DB-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

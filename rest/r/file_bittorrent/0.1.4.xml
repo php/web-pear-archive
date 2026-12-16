@@ -17,6 +17,6 @@
  <da>2005-02-04 07:16:45</da>
  <n>Fixed an infinite loop when dictionaries where not closed properly. Added torrentinfo.php to examples.</n>
  <f>30746</f>
- <g>https://pear.php.net/get/File_Bittorrent-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

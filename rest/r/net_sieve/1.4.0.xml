@@ -17,6 +17,6 @@
 * Fixed E_DEPRECATED warning on Auth_SASL::factory() call
 * Enable later TLS versions</n>
  <f>15374</f>
- <g>https://pear.php.net/get/Net_Sieve-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

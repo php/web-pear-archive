@@ -19,6 +19,6 @@
 - Exception class now extends from PEAR_Exception
 - Fixed summary report so files without errors but with warnings are not shown when warnings are hidden</n>
  <f>60396</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

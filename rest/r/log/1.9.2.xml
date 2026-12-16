@@ -17,6 +17,6 @@
  <da>2005-10-25 12:44:04</da>
  <n>Fixing a syntax error in the SQL handler that occured when a custom SQL statement was not provided. (Bug 5777)</n>
  <f>37891</f>
- <g>https://pear.php.net/get/Log-1.9.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.2</g>
  <x xlink:href="package.1.9.2.xml"/>
 </r>

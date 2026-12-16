@@ -20,6 +20,6 @@
 * BugFix: Implement TLS1.3 on STARTTLS encryption (#74)
 * BugFix: using implode() instead of join() (#74)</n>
  <f>17475</f>
- <g>https://pear.php.net/get/Net_SMTP-1.11.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.11.0</g>
  <x xlink:href="package.1.11.0.xml"/>
 </r>

@@ -36,6 +36,6 @@ Other changes:
 * fixed screenname regex,
 * fixed and improved some tests.</n>
  <f>38432</f>
- <g>https://pear.php.net/get/Services_Twitter-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

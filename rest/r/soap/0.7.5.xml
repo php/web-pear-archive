@@ -22,6 +22,6 @@
 (many people reported this)
 * Left out old 0.7.3 version number in 0.7.4</n>
  <f>74913</f>
- <g>https://pear.php.net/get/SOAP-0.7.5.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.7.5</g>
  <x xlink:href="package.0.7.5.xml"/>
 </r>

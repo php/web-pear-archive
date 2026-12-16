@@ -20,6 +20,6 @@ Bug #19086 RSS block picks the wrong links for articles
 Bug #19089 constructor doesn't respect $suppressWarnings flags
 Bug #19091 Warnings when image element has no title, link, or url attribute</n>
  <f>264507</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

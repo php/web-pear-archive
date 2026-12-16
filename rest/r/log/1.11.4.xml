@@ -16,6 +16,6 @@
  <n>- The window handler now works when output buffering is enabled. (Bug 15379)
 - The window handler will now scroll to the bottom when clicked. (Kevin Wood)</n>
  <f>44275</f>
- <g>https://pear.php.net/get/Log-1.11.4.tgz</g>
+ <g>https://pear.php.net/get/Log-1.11.4</g>
  <x xlink:href="package.1.11.4.xml"/>
 </r>

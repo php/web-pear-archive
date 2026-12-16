@@ -17,6 +17,6 @@
  <da>2005-03-22 21:48:17</da>
  <n>Fixed serious bug in release 0.8.0 causing text to not be encrypted properly.</n>
  <f>9619</f>
- <g>https://pear.php.net/get/Crypt_Blowfish-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_Blowfish-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

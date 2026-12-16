@@ -37,6 +37,6 @@
 - Fixed bug #2878 : PSR12.Files.FileHeader conflicts with Generic.Files.LineEndings
 - Fixed bug #2895 : PSR2.Methods.FunctionCallSignature.MultipleArguments false positive with arrow function argument</n>
  <f>699841</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.5.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.5</g>
  <x xlink:href="package.3.5.5.xml"/>
 </r>

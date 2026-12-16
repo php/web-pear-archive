@@ -25,6 +25,6 @@ It currently supports the BIFF5 format (Excel 5.0), so functionality appeared in
 Bug fixes:
  - Fixed bug #415, typo in BIFF8 code (papercrane at reversefold dot com)</n>
  <f>55895</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.7.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.7</g>
  <x xlink:href="package.0.7.xml"/>
 </r>

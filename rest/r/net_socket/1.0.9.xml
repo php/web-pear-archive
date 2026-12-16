@@ -25,6 +25,6 @@
 - Silence unsilenced fwrite call
 - Update PHPDoc</n>
  <f>5173</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.9.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.9</g>
  <x xlink:href="package.1.0.9.xml"/>
 </r>

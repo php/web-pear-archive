@@ -18,6 +18,6 @@
     o Changed constructor to allow base url and locale to be set for use when quering the server.
     o Added methods setBaseUrl, getBaseUrl, setLocale, and getLocale.</n>
  <f>8086</f>
- <g>https://pear.php.net/get/Services_Amazon-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

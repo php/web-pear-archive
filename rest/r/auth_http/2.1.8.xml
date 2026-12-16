@@ -17,6 +17,6 @@ realm-based .htaccess authentication.</d>
  <da>2012-01-28 16:21:05</da>
  <n>Updated the version of PHP licence from 2.0.2 to 3.0.1.</n>
  <f>8626</f>
- <g>https://pear.php.net/get/Auth_HTTP-2.1.8.tgz</g>
+ <g>https://pear.php.net/get/Auth_HTTP-2.1.8</g>
  <x xlink:href="package.2.1.8.xml"/>
 </r>

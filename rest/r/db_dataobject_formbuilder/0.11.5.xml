@@ -17,6 +17,6 @@
 -Fixed date format 'A' type not working due to copy/paste error
 -Fixed possible problem in _date2Array when posting empty values</n>
  <f>44335</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.11.5.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.11.5</g>
  <x xlink:href="package.0.11.5.xml"/>
 </r>

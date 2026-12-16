@@ -121,6 +121,6 @@ segfaults with the simplest of files.  Generation still works great in PHP4
  [ 893470 ] __clone called directly in PackagePageElements.inc
  [ 895656 ] initialized private variables not recognized as private</n>
  <f>2668287</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.3.0RC2.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.3.0RC2</g>
  <x xlink:href="package.1.3.0RC2.xml"/>
 </r>

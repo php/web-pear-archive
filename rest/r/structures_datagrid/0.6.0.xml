@@ -43,6 +43,6 @@ Many Bugfixes included as well:
   Bug #2499: Converted all ampersands to &amp;
   Bug #2501: Implemented a sorting icon indicatior for HTMLTable renderer</n>
  <f>24030</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

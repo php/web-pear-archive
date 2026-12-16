@@ -22,6 +22,6 @@ Internal API has been refactored.
 
 Fixed Bug #21148: Throw bad-passphrase exception instead of key-not-found exception on decryption</n>
  <f>345256</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.0b2.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.0b2</g>
  <x xlink:href="package.1.6.0b2.xml"/>
 </r>

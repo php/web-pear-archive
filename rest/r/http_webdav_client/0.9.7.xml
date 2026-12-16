@@ -20,6 +20,6 @@ resources like a regular file system from within PHP.
   needs to be fixed there (see Bug #1045 for progress)
 - fixed package dependency bug (HTTP_Request instead of HTTP)</n>
  <f>7504</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Client-0.9.7.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Client-0.9.7</g>
  <x xlink:href="package.0.9.7.xml"/>
 </r>

@@ -22,6 +22,6 @@ uncommon parts of the spec may still be unsupported.
  <da>2003-09-11 19:19:00</da>
  <n>Initial release as XML_DTD (previously was DTD)</n>
  <f>8596</f>
- <g>https://pear.php.net/get/XML_DTD-0.4.tgz</g>
+ <g>https://pear.php.net/get/XML_DTD-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

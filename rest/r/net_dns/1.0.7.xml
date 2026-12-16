@@ -22,6 +22,6 @@ Bug #17767 	Patch: Avoid deprecated socket_set_blocking
 Bug #17995 fixed issue with serial
 Bug #17893 fixed issue with wrong serial (negative)</n>
  <f>32647</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

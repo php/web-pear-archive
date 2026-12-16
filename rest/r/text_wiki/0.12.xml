@@ -21,6 +21,6 @@
 * re-ordered rules in Wiki.php to deal with implicit line breaks (in particular newline, break, tighten)
 * modified some rules to deal more gracefully with implicit line breaks (list, deflist, heading, blockquote)</n>
  <f>27684</f>
- <g>https://pear.php.net/get/Text_Wiki-0.12.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.12</g>
  <x xlink:href="package.0.12.xml"/>
 </r>

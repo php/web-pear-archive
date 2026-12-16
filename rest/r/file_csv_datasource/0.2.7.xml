@@ -29,6 +29,6 @@ $ sudo pear install --force file_csv_datasource</d>
  <da>2009-03-09 15:32:15</da>
  <n>release candidate</n>
  <f>21962</f>
- <g>https://pear.php.net/get/File_CSV_DataSource-0.2.7.tgz</g>
+ <g>https://pear.php.net/get/File_CSV_DataSource-0.2.7</g>
  <x xlink:href="package.0.2.7.xml"/>
 </r>

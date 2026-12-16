@@ -24,6 +24,6 @@ Fixed notice errors (Bug #1545)
 Added more functionality to working with the Pager object (Bug #1501)
 Fixed Pager class instantiation to work with PHP5 (Bug #1371)</n>
  <f>11319</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

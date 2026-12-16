@@ -74,6 +74,6 @@
 * unregisterActionId() and unregisterTimeId() now accept arrays of IDs [garrettw]
 * Updated HTML documentation [garrettw]</n>
  <f>163494</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

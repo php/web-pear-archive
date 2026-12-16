@@ -41,6 +41,6 @@ Only runs on *NIX systems, because Windows lacks of the pcntl ext.
 	   Added a complex usage example (examples/browser_pool.php).
 	   Some minor changes into example scripts to accomplish php5 syntax rules.</n>
  <f>12796</f>
- <g>https://pear.php.net/get/PHP_Fork-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Fork-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

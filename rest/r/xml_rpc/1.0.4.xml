@@ -17,6 +17,6 @@ for PHP.  It has support for HTTP transport, proxies and authentication.
  <da>2002-10-10 00:55:00</da>
  <n>* added HTTP proxy authorization support (thanks to Arnaud Limbourg)</n>
  <f>11991</f>
- <g>https://pear.php.net/get/XML_RPC-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

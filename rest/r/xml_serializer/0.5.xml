@@ -20,6 +20,6 @@ If you use the XML_Unserialzer on standard XML files, it will try to guess how i
  <n>Unserializer is now able to unserialize XML files w/o type hints by automatically transforming multiple occurences of the same tag to an indexed array
 This is now similar to ext/simpleXML in PHP5 that means it can be used to parse any XML file, try it with your favorite RSS feed</n>
  <f>7096</f>
- <g>https://pear.php.net/get/XML_Serializer-0.5.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

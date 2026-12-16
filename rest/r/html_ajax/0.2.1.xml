@@ -26,6 +26,6 @@ There is also a couple small features added
 	A basic debug class has been added, allowing you to write PHP errors to a file
 	HTML_AJAX.replace now works async</n>
  <f>37899</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

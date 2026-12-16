@@ -252,6 +252,6 @@ also avaible from a separate package).
 - Adjusted tests to ensure they work under both PHP 4 and PHP 5.
 - Each test creates and drops all needed tables, even when tests fail.</n>
  <f>89651</f>
- <g>https://pear.php.net/get/DB-1.6.0RC1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.0RC1</g>
  <x xlink:href="package.1.6.0RC1.xml"/>
 </r>

@@ -26,6 +26,6 @@ ways are found to use it.  When the API stabilizes, the stability will increase.
 
 - Castling is now possible by moving the king to the destination square</n>
  <f>52831</f>
- <g>https://pear.php.net/get/Games_Chess-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

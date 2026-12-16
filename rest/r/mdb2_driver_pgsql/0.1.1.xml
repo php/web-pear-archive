@@ -46,6 +46,6 @@ column primary key on this field.
 open todo items:
 - implement native prepared queries</n>
  <f>18208</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

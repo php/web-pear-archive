@@ -20,6 +20,6 @@ This is porting Perl modules WWW::OpenSearch.
 * {get,set}UserAgent: new method.
 * add prefix (name of package) to constants.</n>
  <f>4006</f>
- <g>https://pear.php.net/get/Services_OpenSearch-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Services_OpenSearch-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>Bugs Fixed:
  * Fix Bug #17226: Non RFC-compliant quoted-printable encoding of structured headers [alec]</n>
  <f>30666</f>
- <g>https://pear.php.net/get/Mail_Mime-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

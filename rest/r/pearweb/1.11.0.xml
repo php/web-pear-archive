@@ -25,6 +25,6 @@
 * Implement Feature #10362: fade roadmap versions already released in bug edit [cellog]
 Also, fix fatal error in some cases if user is not pear.dev karma user</n>
  <f>905851</f>
- <g>https://pear.php.net/get/pearweb-1.11.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.11.0</g>
  <x xlink:href="package.1.11.0.xml"/>
 </r>

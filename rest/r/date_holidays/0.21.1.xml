@@ -19,6 +19,6 @@
 * Fix Bug #16021: PHP 4 regression
 * Add Date_Holidays_Italy as a group item.</n>
  <f>37811</f>
- <g>https://pear.php.net/get/Date_Holidays-0.21.1.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.21.1</g>
  <x xlink:href="package.0.21.1.xml"/>
 </r>

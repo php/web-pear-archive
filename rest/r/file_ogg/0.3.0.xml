@@ -24,6 +24,6 @@ NOT provide codecs for these formats.</d>
 * Added overall length calculation for multiplexed streams
 * Fixed a page splitting bug</n>
  <f>15333</f>
- <g>https://pear.php.net/get/File_Ogg-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_Ogg-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

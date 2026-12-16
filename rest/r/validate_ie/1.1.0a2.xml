@@ -24,6 +24,6 @@
  <da>2014-04-08 22:18:57</da>
  <n>* Bug #20237. PPS number not validating correctly for new 9 char length numbers</n>
  <f>7581</f>
- <g>https://pear.php.net/get/Validate_IE-1.1.0a2.tgz</g>
+ <g>https://pear.php.net/get/Validate_IE-1.1.0a2</g>
  <x xlink:href="package.1.1.0a2.xml"/>
 </r>

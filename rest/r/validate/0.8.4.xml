@@ -24,6 +24,6 @@ Bug #17555 Use correct pattern delim
 Bug #17755 Encoding to UTF-8 in Validate.php
 Bug #17756 Avoiding ereg</n>
  <f>20809</f>
- <g>https://pear.php.net/get/Validate-0.8.4.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.4</g>
  <x xlink:href="package.0.8.4.xml"/>
 </r>

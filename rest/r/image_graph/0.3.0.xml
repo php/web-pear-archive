@@ -47,6 +47,6 @@ Image_Graph is compatible with both PHP4 and PHP5 and can be used with both GD1 
 * Updated header comment blocks to conform to new standards as specified by RFC
 * Performance optimizations</n>
  <f>145705</f>
- <g>https://pear.php.net/get/Image_Graph-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

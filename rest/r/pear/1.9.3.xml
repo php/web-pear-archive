@@ -48,6 +48,6 @@
 * Fixed a bug with extensions not providing their config.m4 and co in the root directory of
   their pecl package but rather in a sub directory, such as xhprof. [dufuz]</n>
  <f>295774</f>
- <g>https://pear.php.net/get/PEAR-1.9.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.9.3</g>
  <x xlink:href="package.1.9.3.xml"/>
 </r>

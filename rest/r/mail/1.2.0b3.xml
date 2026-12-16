@@ -15,6 +15,6 @@
  <da>2010-02-08 08:04:07</da>
  <n>QA Release. Bug #16200 - Security hole allow to read/write Arbitrary File</n>
  <f>22189</f>
- <g>https://pear.php.net/get/Mail-1.2.0b3.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.2.0b3</g>
  <x xlink:href="package.1.2.0b3.xml"/>
 </r>

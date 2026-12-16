@@ -19,6 +19,6 @@
 Changes :
 - fix magic_q issue (Thanks to Moshe Doron)</n>
  <f>19226</f>
- <g>https://pear.php.net/get/Cache_Lite-1.0.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

@@ -23,6 +23,6 @@
  <da>2003-05-15 10:43:00</da>
  <n>Validate::number(); '- 124' number format fixed</n>
  <f>10018</f>
- <g>https://pear.php.net/get/Validate-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

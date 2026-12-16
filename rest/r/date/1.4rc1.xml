@@ -37,6 +37,6 @@ to convert date strings between Gregorian and Human calendar formats.
 - bugfix for bug 271: Date_Calc weeksInMonth() returns wrong number
 - add tests to release package</n>
  <f>38936</f>
- <g>https://pear.php.net/get/Date-1.4rc1.tgz</g>
+ <g>https://pear.php.net/get/Date-1.4rc1</g>
  <x xlink:href="package.1.4rc1.xml"/>
 </r>

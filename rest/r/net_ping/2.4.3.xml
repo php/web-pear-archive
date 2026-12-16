@@ -20,6 +20,6 @@
 * Fix Bug #12153: Wrong result on Debian etch [cconstantine]
 * Fix Bug #12659: OS Detection incorrect [cconstantine]</n>
  <f>9634</f>
- <g>https://pear.php.net/get/Net_Ping-2.4.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Ping-2.4.3</g>
  <x xlink:href="package.2.4.3.xml"/>
 </r>

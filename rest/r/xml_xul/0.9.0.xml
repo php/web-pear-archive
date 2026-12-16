@@ -23,6 +23,6 @@ Drop PEAR dep
 Swap to XML_Util2
 Swap to XML_Parser2</n>
  <f>26970</f>
- <g>https://pear.php.net/get/XML_XUL-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

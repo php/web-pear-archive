@@ -25,6 +25,6 @@ Fix Bug #21077: Increase Crypt_GPG_Engine::CHUNK_SIZE for better performance
 Fix Bug #21081: Performance bottleneck in pipes handling.
 Feature #21079: Added Crypt_GPG::exportPrivateKey() method.</n>
  <f>345962</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

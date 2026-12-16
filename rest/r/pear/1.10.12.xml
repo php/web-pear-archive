@@ -38,6 +38,6 @@
  <da>2020-04-19 14:21:46</da>
  <n>* adjust dependencies based on new releases</n>
  <f>293220</f>
- <g>https://pear.php.net/get/PEAR-1.10.12.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.12</g>
  <x xlink:href="package.1.10.12.xml"/>
 </r>

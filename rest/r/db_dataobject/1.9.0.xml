@@ -37,6 +37,6 @@ Notes:
 #-------  links_DATABASENAME does not support multiple paths
 #-------  staticAutoloadTable (depreciated) and staticGet (depreciated) do not support this feature</n>
  <f>67762</f>
- <g>https://pear.php.net/get/DB_DataObject-1.9.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.9.0</g>
  <x xlink:href="package.1.9.0.xml"/>
 </r>

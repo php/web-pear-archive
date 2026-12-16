@@ -25,6 +25,6 @@ which shows which functions require which version and CLI output script</d>
 - req #13138 : separate constants and tokens in results
 - req #13147 : CLI: add filter file extension option on parsing directory</n>
  <f>99949</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.7.0a1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.7.0a1</g>
  <x xlink:href="package.1.7.0a1.xml"/>
 </r>

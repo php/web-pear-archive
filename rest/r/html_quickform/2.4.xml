@@ -41,6 +41,6 @@ Features:
 * Fixes in file upload validation rules.
 * Added a few new examples for filters, rules, file uploads usage.</n>
  <f>30182</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.4</g>
  <x xlink:href="package.2.4.xml"/>
 </r>

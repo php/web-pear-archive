@@ -18,6 +18,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
  <n>Get rid of baseinstalldir.
 No code changes.</n>
  <f>36055</f>
- <g>https://pear.php.net/get/Pager-2.4.9.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.9</g>
  <x xlink:href="package.2.4.9.xml"/>
 </r>

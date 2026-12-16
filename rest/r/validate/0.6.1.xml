@@ -23,6 +23,6 @@
  <n>- Bug #5390 XML Package Error
 - uri was enchanced to fully comply with RFC2396 (Bertrand) (forgotten in last release changelog)</n>
  <f>11116</f>
- <g>https://pear.php.net/get/Validate-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

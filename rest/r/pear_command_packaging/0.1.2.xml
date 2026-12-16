@@ -26,6 +26,6 @@
  <da>2006-06-28 10:11:54</da>
  <n>- Fix critical bug which sometimes inhibited the use of some PEAR internal commands upon installation of PEAR_Command_Packaging</n>
  <f>9044</f>
- <g>https://pear.php.net/get/PEAR_Command_Packaging-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Command_Packaging-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

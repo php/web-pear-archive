@@ -28,6 +28,6 @@ Bugs Fixes
           auto typecasting of strings containing numbers
   #------ incorrect serialization of null</n>
  <f>3915</f>
- <g>https://pear.php.net/get/XML_Wddx-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Wddx-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

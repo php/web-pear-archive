@@ -21,6 +21,6 @@
 * implemented Request:2917 (allow dot in interwiki regex parser)
 * implemented Request:3162 (allow for additional punctuation in interwiki regex parser)</n>
  <f>43086</f>
- <g>https://pear.php.net/get/Text_Wiki-0.24.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.24.0</g>
  <x xlink:href="package.0.24.0.xml"/>
 </r>

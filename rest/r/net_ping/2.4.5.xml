@@ -16,6 +16,6 @@
  <n>QA Release:
 * Prevent command injection [saltybeagle]</n>
  <f>9600</f>
- <g>https://pear.php.net/get/Net_Ping-2.4.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Ping-2.4.5</g>
  <x xlink:href="package.2.4.5.xml"/>
 </r>

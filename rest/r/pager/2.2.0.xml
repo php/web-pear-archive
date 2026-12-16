@@ -21,6 +21,6 @@ Two modes available: &quot;Jumping&quot; and &quot;Sliding&quot; window style.
 - Fixed Bug #589 (common.php raise a notice if the querystring has no '=' character)
 - Use '&amp;amp;amp;' instead of '&amp;' in urls for better XHTML conformance</n>
  <f>14832</f>
- <g>https://pear.php.net/get/Pager-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

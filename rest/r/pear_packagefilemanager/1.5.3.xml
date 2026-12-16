@@ -54,6 +54,6 @@ All bugs and news are already available on latest beta of version 1.6.0
 - fixed Bug #5243 : importOptions() won't work with 2nd arg filled
 - fixed Bug #4604 : validatePackageInfo implementation error</n>
  <f>59005</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

@@ -18,6 +18,6 @@
 * Image markup now always renders with an &quot;alt&quot; tag (per Stephane Le Solliec)
 * Image markup &quot;link&quot; attribute now accepts URLs in addition to WikiPageNames</n>
  <f>29986</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19.3</g>
  <x xlink:href="package.0.19.3.xml"/>
 </r>

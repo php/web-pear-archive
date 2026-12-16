@@ -47,6 +47,6 @@ Currently, the following decorators are provided:
 - Fixed UNIQUE INDEX in Translation2_Admin::addLang(), one of the two columns
   got lost in a previous revision</n>
  <f>52921</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta9.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta9</g>
  <x xlink:href="package.2.0.0beta9.xml"/>
 </r>

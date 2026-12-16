@@ -28,6 +28,6 @@ font size for a given text box.</d>
  * Fixed request #3356
  * Moved to package.xml v.2</n>
  <f>60924</f>
- <g>https://pear.php.net/get/Image_Text-0.6.0beta.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.6.0beta</g>
  <x xlink:href="package.0.6.0beta.xml"/>
 </r>

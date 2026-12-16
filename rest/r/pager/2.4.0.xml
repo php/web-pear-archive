@@ -30,6 +30,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - added build() to refresh the links and the paged data after a new call to setOptions()
 - added 'attributes' option to set extra attributes for the &lt;a&gt; tag (request #7452)</n>
  <f>30939</f>
- <g>https://pear.php.net/get/Pager-2.4.0.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.0</g>
  <x xlink:href="package.2.4.0.xml"/>
 </r>

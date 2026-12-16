@@ -21,6 +21,6 @@
 - added automatic quote handling (quote are used when they are needed)
 - new option 'enclosure' (default is a double quotation mark: &quot;)</n>
  <f>2962</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

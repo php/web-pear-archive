@@ -26,6 +26,6 @@ Server support for document/literal servers
 Interop tests are moved to SOAP_Interop module, available
 via CVS only.  Interop now supports Round 3 Group D tests.</n>
  <f>53165</f>
- <g>https://pear.php.net/get/SOAP-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

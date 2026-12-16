@@ -17,6 +17,6 @@
 If you use PEAR_Exception in your package and use nothing from the PEAR package
 then it's better to depend on just PEAR_Exception.</n>
  <f>5202</f>
- <g>https://pear.php.net/get/PEAR_Exception-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Exception-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

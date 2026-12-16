@@ -23,6 +23,6 @@
 - Fixed bug #16453 : function declaration long line splitted error
 - Fixed bug #16482 : phpcs-svn-pre-commit ignores extensions parameter</n>
  <f>286502</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

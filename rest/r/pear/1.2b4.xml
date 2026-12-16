@@ -33,6 +33,6 @@
 The main purpouse of this command is for easily adding extensions to the PHP sources
 before compiling it.</n>
  <f>83170</f>
- <g>https://pear.php.net/get/PEAR-1.2b4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.2b4</g>
  <x xlink:href="package.1.2b4.xml"/>
 </r>

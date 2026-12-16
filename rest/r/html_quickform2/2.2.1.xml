@@ -40,6 +40,6 @@
   constants instead of directly using 'language', 'id_force_append_index'
   and 'nonce' strings</n>
  <f>177649</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.2.1</g>
  <x xlink:href="package.2.2.1.xml"/>
 </r>

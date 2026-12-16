@@ -95,6 +95,6 @@ spawning standalone daemons, and for example includes:
         [r96] http://trac.phpjs.org/projects/system_daemon/ticket/8
         [r94] Added version mapping</n>
  <f>38628</f>
- <g>https://pear.php.net/get/System_Daemon-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

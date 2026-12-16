@@ -29,6 +29,6 @@ This is the last beta release, before going to stable. This package has more tha
 
 + New phpBB filter, courtesy of Jim Wigginton</n>
  <f>50489</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.14.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.14</g>
  <x xlink:href="package.0.1.14.xml"/>
 </r>

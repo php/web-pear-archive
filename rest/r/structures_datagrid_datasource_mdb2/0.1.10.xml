@@ -17,6 +17,6 @@ SQL query.</d>
  <n>- Security fix: users could manipulate the generated sorting queries
   (thanks to Sascha Grossenbacher)</n>
  <f>4723</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_MDB2-0.1.10.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_MDB2-0.1.10</g>
  <x xlink:href="package.0.1.10.xml"/>
 </r>

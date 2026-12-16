@@ -15,6 +15,6 @@
  <da>2024-01-21 18:59:16</da>
  <n>- Add support for converting the strftime() '%x' and '%X' format characters</n>
  <f>45558</f>
- <g>https://pear.php.net/get/Log-1.14.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.14.2</g>
  <x xlink:href="package.1.14.2.xml"/>
 </r>

@@ -51,6 +51,6 @@ Currently, the following decorators are provided:
   the object instantiation (bug #2508)
 - some minor fixes</n>
  <f>50354</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta7.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta7</g>
  <x xlink:href="package.2.0.0beta7.xml"/>
 </r>

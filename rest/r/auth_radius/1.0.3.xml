@@ -20,6 +20,6 @@ If you are using MS-CHAP you need also the mhash and mcrypt extension.
  <n>* Changed the examples for version 1.0.0 of Crypt_CHAP
 * Added a new class for sending interim accounting updates</n>
  <f>8204</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

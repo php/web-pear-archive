@@ -20,6 +20,6 @@ language negotiation or HTTP redirection.
 * Fixed Bug #2332 - optional unconditional compliance to RFC 2616 for redirect()
 + Made the $url parameter in absoluteURI() optional, so that the actual URI will be returned if omitted</n>
  <f>4574</f>
- <g>https://pear.php.net/get/HTTP-1.3.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP-1.3.3</g>
  <x xlink:href="package.1.3.3.xml"/>
 </r>

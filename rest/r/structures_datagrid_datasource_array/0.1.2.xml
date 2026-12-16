@@ -17,6 +17,6 @@ base package for some other DataSource drivers like CSV or XML.</d>
  <n>- Bug #9914: removed the (wrong) assumption that always an array index 0 exists
   (thanks to Rob, rjbarbour at gmail dot com)</n>
  <f>2938</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

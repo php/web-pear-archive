@@ -37,6 +37,6 @@
   error is returned instead of the documented Net_LDAP2_Error which causes the unit test to plot out very much
   debug information.</n>
  <f>81580</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC4</g>
  <x xlink:href="package.2.0.0RC4.xml"/>
 </r>

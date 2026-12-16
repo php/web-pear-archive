@@ -32,6 +32,6 @@
 * Fixed an undefined reference
 * SubForm.php now outputs a type attribute in all &lt;script&gt; output</n>
  <f>62721</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC5.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC5</g>
  <x xlink:href="package.1.0.0RC5.xml"/>
 </r>

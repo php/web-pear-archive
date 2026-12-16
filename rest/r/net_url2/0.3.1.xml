@@ -18,6 +18,6 @@
 * Fixed Bug #16651: Port may be an empty string
 * Fixed Bug #16653: Don't make OPTION_SEPARATOR_(IN|OUT)PUT default to arg_separator.(in|out)put</n>
  <f>8488</f>
- <g>https://pear.php.net/get/Net_URL2-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

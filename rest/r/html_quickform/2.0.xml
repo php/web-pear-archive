@@ -54,6 +54,6 @@
 		* Added renderElement() method which will return the html for one element.
 		* Added removeElement() method which removes the element from the elements list. Both methods accept parameters.</n>
  <f>24266</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.0</g>
  <x xlink:href="package.2.0.xml"/>
 </r>

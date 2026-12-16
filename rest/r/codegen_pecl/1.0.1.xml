@@ -36,6 +36,6 @@ PECL extension.
 - pkg-config support in --with options
 - started support for arg_info and pass/return by reference (work in progress)</n>
  <f>73337</f>
- <g>https://pear.php.net/get/CodeGen_PECL-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_PECL-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

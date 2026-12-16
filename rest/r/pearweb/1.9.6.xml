@@ -17,6 +17,6 @@
 * Fix Bug #10294: problems with &quot;voting-only&quot;-account [cellog]
 * Fix Bug #10301: no easy way to edit old bugs submitted [cellog]</n>
  <f>895695</f>
- <g>https://pear.php.net/get/pearweb-1.9.6.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.9.6</g>
  <x xlink:href="package.1.9.6.xml"/>
 </r>

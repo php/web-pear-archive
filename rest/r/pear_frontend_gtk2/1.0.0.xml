@@ -21,6 +21,6 @@
  <n>* Fix bug #9353: crash when selecting channel pear.php.net
 * Going stable</n>
  <f>39861</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

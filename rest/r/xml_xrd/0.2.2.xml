@@ -27,6 +27,6 @@ the Yadis communications protocol.</d>
  <da>2012-02-21 19:27:49</da>
  <n>All exceptions are catchable with XML_XRD_Exception now</n>
  <f>13400</f>
- <g>https://pear.php.net/get/XML_XRD-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/XML_XRD-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

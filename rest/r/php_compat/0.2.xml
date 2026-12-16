@@ -33,6 +33,6 @@ Made a number of bugfixes.
 Added replica PHP error messages.
 Still in beta until any last bugs are found and removed.</n>
  <f>3306</f>
- <g>https://pear.php.net/get/PHP_Compat-0.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

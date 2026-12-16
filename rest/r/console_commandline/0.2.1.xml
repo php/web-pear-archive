@@ -25,6 +25,6 @@ Main features:
  <da>2008-01-09 04:04:19</da>
  <n>fixed bug #12859: xmlschema.rng gets searched at the wrong folder</n>
  <f>22334</f>
- <g>https://pear.php.net/get/Console_CommandLine-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

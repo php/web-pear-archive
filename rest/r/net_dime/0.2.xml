@@ -20,6 +20,6 @@ http://search.ietf.org/internet-drafts/draft-nielsen-dime-02.txt
 This needs to be integrated with streams, if there is anything needed to do that.
 More testing needs to be done, but it encodes/decodes it's own messages.</n>
  <f>6425</f>
- <g>https://pear.php.net/get/Net_DIME-0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_DIME-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

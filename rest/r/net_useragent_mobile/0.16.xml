@@ -23,6 +23,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Added support for EZweb's W11K, W11H, A5503SA, A5404S, A5403CA, TS40, TT32
   in getModel() method.</n>
  <f>22545</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.16.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.16</g>
  <x xlink:href="package.0.16.xml"/>
 </r>

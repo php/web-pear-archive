@@ -20,6 +20,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <n>* Fix Bug #21058: Long symlinks are not supported [mrook]
  * Fix Bug #23782: Prevent phar:// files from being extracted [mrook]</n>
  <f>20886</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

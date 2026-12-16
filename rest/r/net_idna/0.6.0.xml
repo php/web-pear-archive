@@ -16,6 +16,6 @@
  <da>2005-08-04 01:55:30</da>
  <n>Several fixes, fixed problems with unicode codepoints.</n>
  <f>42151</f>
- <g>https://pear.php.net/get/Net_IDNA-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Net_IDNA-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

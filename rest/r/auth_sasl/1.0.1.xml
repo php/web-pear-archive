@@ -21,6 +21,6 @@ o Login (Pseudo mechanism)
  <da>2003-09-11 18:54:00</da>
  <n>* Added authcid/authzid separation in PLAIN and DIGEST-MD5.</n>
  <f>5293</f>
- <g>https://pear.php.net/get/Auth_SASL-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Auth_SASL-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

@@ -42,6 +42,6 @@ The next release will have two BC breaks:
 - Use of filters will be easier, no registration needed.
 - Groups with no name will not be supported anymore, even if name is not used.</n>
  <f>39197</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.10.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.10</g>
  <x xlink:href="package.2.10.xml"/>
 </r>

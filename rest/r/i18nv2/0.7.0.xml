@@ -25,6 +25,6 @@ NOTE: Contributions are very welcome!
 + Added I18Nv2::countryOf($locale)
 + Added I18Nv2::splitLocale($locale)</n>
  <f>141287</f>
- <g>https://pear.php.net/get/I18Nv2-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

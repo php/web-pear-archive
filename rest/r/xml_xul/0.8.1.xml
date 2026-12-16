@@ -20,6 +20,6 @@ XML_XUL provides a API similar to DOM to create XUL applications. There is a PHP
 fixed bug #1255,
 improved cloneElement() to allow cloning of complete subtrees</n>
  <f>24730</f>
- <g>https://pear.php.net/get/XML_XUL-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

@@ -22,6 +22,6 @@
 + Added -h option on php_beautifier for usage message
 + New package2.xml</n>
  <f>47183</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.12.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.12</g>
  <x xlink:href="package.0.1.12.xml"/>
 </r>

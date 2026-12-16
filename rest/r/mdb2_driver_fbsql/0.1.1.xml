@@ -39,6 +39,6 @@ modules. However this driver should be considered unmaintained and likely broken
 - return 0 for manipulation queries when disable_query is enabled
 - tweaked handling of notnull and default in field reverse engineering</n>
  <f>14717</f>
- <g>https://pear.php.net/get/MDB2_Driver_fbsql-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_fbsql-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <da>2006-07-28 14:40:19</da>
  <n>This release introduces RTF and HTML formatter. And the source code is cleaned of some possible error sources. Now most of the things from ToDo are implemented and most of the left over work is bug tracking.</n>
  <f>12137</f>
- <g>https://pear.php.net/get/Structures_BibTex-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_BibTex-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

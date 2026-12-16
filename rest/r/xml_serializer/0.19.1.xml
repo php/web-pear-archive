@@ -23,6 +23,6 @@ Since version 0.8.0 the package is able to treat XML documents similar to the si
 - Doc #8650 :  Missing Information in the Manual [ashnazg]
 - Doc #13896:  Bad info in the RSS feed tutorial [ashnazg]</n>
  <f>34795</f>
- <g>https://pear.php.net/get/XML_Serializer-0.19.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.19.1</g>
  <x xlink:href="package.0.19.1.xml"/>
 </r>

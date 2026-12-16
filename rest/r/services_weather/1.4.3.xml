@@ -22,6 +22,6 @@
     o Changed available forecast days to 5 as per change in the xoap offering (boigelot)
     o Fixed Bug #13845: Weather.com service requires link request in all xoap requests (mscannel)</n>
  <f>53077</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

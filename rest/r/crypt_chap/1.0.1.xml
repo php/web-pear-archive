@@ -20,6 +20,6 @@ For MS-CHAP the mhash and mcrypt extensions must be loaded.</d>
  <da>2007-03-14 02:56:41</da>
  <n>* fix some warnings (test-script)</n>
  <f>5537</f>
- <g>https://pear.php.net/get/Crypt_CHAP-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CHAP-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

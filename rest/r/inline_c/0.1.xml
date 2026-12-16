@@ -19,6 +19,6 @@ cached to speed future loads.
  <n>works for me
 needs locking and concurrency protection</n>
  <f>4349</f>
- <g>https://pear.php.net/get/Inline_C-0.1.tgz</g>
+ <g>https://pear.php.net/get/Inline_C-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

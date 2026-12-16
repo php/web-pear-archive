@@ -44,6 +44,6 @@ language code if required (i.e. a compiled index.tpl which is saved for english 
 - made it work properly on windows
 - add some examples (which work well with autoBraces off)</n>
  <f>52426</f>
- <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

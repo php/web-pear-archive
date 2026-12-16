@@ -80,6 +80,6 @@ to use it too!)
   bug #3946 - Using flexy:raw (to put stuff like &quot;checked&quot; in) now produces a warning when used
              with dynamic elements (use flexy:ignore=&quot;yes&quot;) to stop them being dynamic.</n>
  <f>117650</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

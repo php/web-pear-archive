@@ -17,6 +17,6 @@
 - Added a 'reopen' configuration parameter to the syslog handler. (Request 18185)
 - The backtrace depth is now configurable via setBacktraceDepth(). (Request 18423)</n>
  <f>46868</f>
- <g>https://pear.php.net/get/Log-1.12.6.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.6</g>
  <x xlink:href="package.1.12.6.xml"/>
 </r>

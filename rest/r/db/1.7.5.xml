@@ -58,6 +58,6 @@ mysql:
 sqlite:
 * Map error message for multi-column unique constraints.</n>
  <f>124767</f>
- <g>https://pear.php.net/get/DB-1.7.5.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.5</g>
  <x xlink:href="package.1.7.5.xml"/>
 </r>

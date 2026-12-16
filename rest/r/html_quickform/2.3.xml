@@ -38,6 +38,6 @@ Features:
 * Added setPersistantFreeze accessor method in element.php.
 * Fixed problems with password field values.</n>
  <f>27420</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.3</g>
  <x xlink:href="package.2.3.xml"/>
 </r>

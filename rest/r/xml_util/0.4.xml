@@ -19,6 +19,6 @@ added support for CData sections in createTag* methods,
 fixed bug #23,
 fixed bug in splitQualifiedName()</n>
  <f>5779</f>
- <g>https://pear.php.net/get/XML_Util-0.4.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

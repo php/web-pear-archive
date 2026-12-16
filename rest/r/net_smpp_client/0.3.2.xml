@@ -23,6 +23,6 @@ Net_SMPP. It can be used to send SMS messages, among other things.
  <da>2005-08-16 17:24:21</da>
  <n>- Initial PEAR release.</n>
  <f>4766</f>
- <g>https://pear.php.net/get/Net_SMPP_Client-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMPP_Client-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

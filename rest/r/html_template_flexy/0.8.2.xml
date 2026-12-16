@@ -69,6 +69,6 @@ Bugs / Fixes:
     normal html tags now. (and only the opening &amp;lt; is written using php.
   * closers for namepaced tags are now output (big oops bug..)</n>
  <f>67054</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

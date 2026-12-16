@@ -17,6 +17,6 @@ control codes. $console = new Console_Color2(); print $console-&gt;convert(&quot
  <da>2012-03-14 23:14:43</da>
  <n>Fix undefined index E_NOTICEs [Tarcisio Gruppi]</n>
  <f>5226</f>
- <g>https://pear.php.net/get/Console_Color2-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Console_Color2-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

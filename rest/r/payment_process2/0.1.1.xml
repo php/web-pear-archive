@@ -15,6 +15,6 @@
  <da>2009-03-16 01:05:26</da>
  <n>Bugfix - factory methods fail to load classes</n>
  <f>47875</f>
- <g>https://pear.php.net/get/Payment_Process2-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process2-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

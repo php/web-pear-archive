@@ -32,6 +32,6 @@ a new class.
 - Moved &quot;true&quot; and &quot;false&quot; to &quot;reserved&quot; section in C++ highlighter
 - Contents of C/C++ preprocessor directives are now highlighted</n>
  <f>55894</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.4.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.4</g>
  <x xlink:href="package.0.6.4.xml"/>
 </r>

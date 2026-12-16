@@ -23,6 +23,6 @@ It relies on the DOMXML extension of PHP.</d>
 * Fixed Bug #5576 XML_sql2xml package.xml uses file name=&quot;./doc/blah.whatever&quot; which is invalid [dufuz]
 * Fixed Bug #1687 function addArray() generates incorrectly designed XML document [ifeghali]</n>
  <f>18588</f>
- <g>https://pear.php.net/get/XML_sql2xml-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/XML_sql2xml-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

@@ -18,6 +18,6 @@
 - #11260 Fixed improper use of internal property resulting in memory cache not beeing saved
 - #12750 Fxied internal cleaning routine</n>
  <f>29421</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.3.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.3</g>
  <x xlink:href="package.1.7.3.xml"/>
 </r>

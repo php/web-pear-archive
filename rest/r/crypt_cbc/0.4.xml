@@ -16,6 +16,6 @@
  <da>2003-03-13 21:01:00</da>
  <n>Fix deinit problems.</n>
  <f>2938</f>
- <g>https://pear.php.net/get/Crypt_CBC-0.4.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CBC-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

@@ -38,6 +38,6 @@ the login data:
 * Fixed Bug #9479: Typo in Auth_Container_KADM5::_checkServer causes
   failure. Thanks to Matt T. Proud (khanreaper at nerp dot net).</n>
  <f>54619</f>
- <g>https://pear.php.net/get/Auth-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

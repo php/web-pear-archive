@@ -21,6 +21,6 @@
 Adding UPC-E image
 Bug #19390 UPC-A image is not quite right</n>
  <f>15922</f>
- <g>https://pear.php.net/get/Image_Barcode2-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode2-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

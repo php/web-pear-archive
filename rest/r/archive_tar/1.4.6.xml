@@ -19,6 +19,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <da>2019-04-08 09:11:43</da>
  <n>* Improve path traversal detection for forward and backward slashes</n>
  <f>21101</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.6.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.6</g>
  <x xlink:href="package.1.4.6.xml"/>
 </r>

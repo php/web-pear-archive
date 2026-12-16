@@ -19,6 +19,6 @@ hash structure. Different modes for the HTML output are supported.</d>
 * Use proper header comment blocks, improved generated API documentation
 * getCurrentUrl() also tries to use getenv() (bug #10242)</n>
  <f>14295</f>
- <g>https://pear.php.net/get/HTML_Menu-2.1.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Menu-2.1.4</g>
  <x xlink:href="package.2.1.4.xml"/>
 </r>

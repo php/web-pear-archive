@@ -16,6 +16,6 @@
  <n>* Add option to set table border character.
 * Extend constructor to set table borders, padding, and charset on instantiation.</n>
  <f>8535</f>
- <g>https://pear.php.net/get/Console_Table-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

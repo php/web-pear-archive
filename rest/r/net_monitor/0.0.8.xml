@@ -16,6 +16,6 @@
  <da>2005-01-08 15:36:42</da>
  <n>Fixes a warning message about pass-by-reference at call-time for the Net_SMTP call in the SMTP alert as well as a few other minor bugs.</n>
  <f>19426</f>
- <g>https://pear.php.net/get/Net_Monitor-0.0.8.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.0.8</g>
  <x xlink:href="package.0.0.8.xml"/>
 </r>

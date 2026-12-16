@@ -25,6 +25,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - fixed Net_DNS2::setServers() so it overrides any existing values, rather than just adding to them. Also made it remove any duplicate nameserver entries.
 - added the query response_time to the Net_DNS2_Packet_Response object.</n>
  <f>80228</f>
- <g>https://pear.php.net/get/Net_DNS2-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>- Fixed bug #12807: incorrect holidays computation [kguest]
 - Added new drivers and filters for Netherlands (contributed by Jos van der Woude) and Norway (contributed by Vegard Fiksdal)</n>
  <f>67842</f>
- <g>https://pear.php.net/get/Date_Holidays-0.17.2.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.17.2</g>
  <x xlink:href="package.0.17.2.xml"/>
 </r>

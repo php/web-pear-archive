@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Fix Bug #21255: Boundary gets added twice when using setContentType() [alec]
 * PHP 7.2 compatibility fixes [alec]</n>
  <f>36501</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.2</g>
  <x xlink:href="package.1.10.2.xml"/>
 </r>

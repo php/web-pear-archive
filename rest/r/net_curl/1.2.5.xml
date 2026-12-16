@@ -18,6 +18,6 @@
 - Cleaned up code to (mostly) comply with phpcs
 - Converted package.xml to version 2.0</n>
  <f>7896</f>
- <g>https://pear.php.net/get/Net_Curl-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Curl-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

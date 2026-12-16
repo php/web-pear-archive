@@ -38,6 +38,6 @@ Bugfixes:
     same instance of Socket Adapter (bug #17826)
   * Response::getBody() no longer tries to decode empty strings (bug #18169)</n>
  <f>65227</f>
- <g>https://pear.php.net/get/HTTP_Request2-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

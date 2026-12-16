@@ -17,6 +17,6 @@
 * fix #9796: xmlrpc function package.info raised DB error syntax
 * update go-pear for PEAR 1.5.0 release</n>
  <f>2490749</f>
- <g>https://pear.php.net/get/pearweb-1.1.7.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.1.7</g>
  <x xlink:href="package.1.1.7.xml"/>
 </r>

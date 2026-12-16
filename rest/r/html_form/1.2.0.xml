@@ -26,6 +26,6 @@ This package has been superceded by HTML_QuickForm.
   defaults must match data type of entries.
   Bug 3870.</n>
  <f>14134</f>
- <g>https://pear.php.net/get/HTML_Form-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Form-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

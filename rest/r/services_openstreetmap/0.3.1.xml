@@ -15,6 +15,6 @@
  <da>2013-12-18 15:13:24</da>
  <n>Bug #20150: Bounds checking for lat/lon values are reversed.</n>
  <f>900135</f>
- <g>https://pear.php.net/get/Services_OpenStreetMap-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Services_OpenStreetMap-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

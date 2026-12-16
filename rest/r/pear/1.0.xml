@@ -21,6 +21,6 @@
  <n>* set default cache_ttl to 1 hour
 * added &quot;clear-cache&quot; command</n>
  <f>74736</f>
- <g>https://pear.php.net/get/PEAR-1.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

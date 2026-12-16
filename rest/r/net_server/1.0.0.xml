@@ -26,6 +26,6 @@ Many bugs have been fixed:
         delivered as one.
 - Adding onIdle handler</n>
  <f>17210</f>
- <g>https://pear.php.net/get/Net_Server-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

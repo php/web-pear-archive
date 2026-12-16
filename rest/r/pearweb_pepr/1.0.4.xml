@@ -19,6 +19,6 @@
 - Small refactoring while debugging [till]
 - Fix Bug #16578 Unable to use https URL in &quot;Links&quot; section [saltybeagle]</n>
  <f>27404</f>
- <g>https://pear.php.net/get/pearweb_pepr-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/pearweb_pepr-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

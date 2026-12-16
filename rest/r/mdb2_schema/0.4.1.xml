@@ -23,6 +23,6 @@ PEAR::MDB and Metabase.
   (bug was introduced in last release)
 - fixed install roles for test files</n>
  <f>39798</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

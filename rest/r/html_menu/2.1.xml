@@ -25,6 +25,6 @@ hash structure. Different modes for the HTML output are supported.
   'url' and 'title' then renderers will try to assign them to the placeholders
   with the same names in the template (Thanks to Didier Galland for the idea)</n>
  <f>13030</f>
- <g>https://pear.php.net/get/HTML_Menu-2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Menu-2.1</g>
  <x xlink:href="package.2.1.xml"/>
 </r>

@@ -28,6 +28,6 @@
  <da>2020-09-11 16:51:33</da>
  <n>- Address some vulnerabilities such as sanitising input.</n>
  <f>567612</f>
- <g>https://pear.php.net/get/pearweb-1.30.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.30.0</g>
  <x xlink:href="package.1.30.0.xml"/>
 </r>

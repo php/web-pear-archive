@@ -33,6 +33,6 @@
 
 Note: This release does *not* break BC. However the font-options have changed because of the API-break in Image_Text!</n>
  <f>35948</f>
- <g>https://pear.php.net/get/Image_Graph-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

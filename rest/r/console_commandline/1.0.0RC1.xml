@@ -32,6 +32,6 @@ Main features:
   user (and will not be echo on stdin on UNIX systems),
 - added more tests.</n>
  <f>24096</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

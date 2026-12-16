@@ -19,6 +19,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
   * Enable MARCXML to handle bad tags, to match MARC
   * Handle corner case where only one indicator might have been provided</n>
  <f>46159</f>
- <g>https://pear.php.net/get/File_MARC-0.4.4.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.4.4</g>
  <x xlink:href="package.0.4.4.xml"/>
 </r>

@@ -21,6 +21,6 @@
 * The output of the Author can now be set via the authorstring
 This should be the final release before the stable 1.0 release.</n>
  <f>10239</f>
- <g>https://pear.php.net/get/Structures_BibTex-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_BibTex-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

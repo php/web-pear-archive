@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Make sure to not set Content-Transfer-Encoding on multipart messages [alec]
 * Added support for calendar invitations with attachments/html/images [jacalben]</n>
  <f>38547</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.5.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.5</g>
  <x xlink:href="package.1.10.5.xml"/>
 </r>

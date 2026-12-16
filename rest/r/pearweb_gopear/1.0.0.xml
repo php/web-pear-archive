@@ -17,6 +17,6 @@ It is hosted by pear.php.net and can be downloaded from: http://pear.php.net/go-
  <da>2007-06-25 15:33:33</da>
  <n>Same as 0.6.0 but with stability stable now (pearweb restrictions)</n>
  <f>22918</f>
- <g>https://pear.php.net/get/pearweb_gopear-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_gopear-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

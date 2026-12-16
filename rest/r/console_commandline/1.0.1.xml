@@ -28,6 +28,6 @@ Main features:
 - fixed bug #14435 (own -h short option doesn't remove help short option) and did the same for &quot;version&quot; option;
 - fixed bug #14436 (Typo in error message) and some fixed other typos.</n>
  <f>28867</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

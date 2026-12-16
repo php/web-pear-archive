@@ -18,6 +18,6 @@
 * The 'interwiki' rule now supports described links in the format [Main:HomePage Show this text].  Thanks to Jacob Brunson at BYU for the suggestion.
 * The insertRule() method would add new rules as an array in themselves, instead of as a key and an array of values; this has been fixed.  Thanks to Brian Tol for the bug report.</n>
  <f>37580</f>
- <g>https://pear.php.net/get/Text_Wiki-0.10.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.10.3</g>
  <x xlink:href="package.0.10.3.xml"/>
 </r>

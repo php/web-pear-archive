@@ -28,6 +28,6 @@ It features:
 * Fixed Bug #3194 - problems with &quot;uncached&quot; downloads in IE6
 + Applied throttling mechanism to the &quot;send data&quot; functionality</n>
  <f>10445</f>
- <g>https://pear.php.net/get/HTTP_Download-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

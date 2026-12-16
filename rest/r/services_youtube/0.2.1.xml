@@ -20,6 +20,6 @@
 - Fixed Bug#9917, and added the test Bug9917.php
 - Added more Unit Tests for xmlrpc driver.</n>
  <f>153792</f>
- <g>https://pear.php.net/get/Services_YouTube-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_YouTube-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

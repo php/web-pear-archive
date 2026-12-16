@@ -24,6 +24,6 @@
  <da>2007-03-27 17:39:10</da>
  <n>- Fixed Bug #7607 - isbn13 now works properly in isbn() function. (Pitor)</n>
  <f>5652</f>
- <g>https://pear.php.net/get/Validate_ISPN-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_ISPN-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

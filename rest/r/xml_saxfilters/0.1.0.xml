@@ -63,6 +63,6 @@ http://www.phppatterns.com/index.php/article/articleview/48/1/2/
  <n>To use the HTMLSaxParser provided by XML_SaxFilters you need to install
 PEAR::XML_HTMLSax.</n>
  <f>17647</f>
- <g>https://pear.php.net/get/XML_SaxFilters-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_SaxFilters-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

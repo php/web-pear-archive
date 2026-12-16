@@ -28,6 +28,6 @@ Features:
 * Check for SIGMA_OK instead of PEAR::isError() where possible
 * Fixed unit tests packaging. Should work OK in PEAR installation</n>
  <f>25765</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

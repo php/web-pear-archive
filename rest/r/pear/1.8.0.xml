@@ -117,6 +117,6 @@ Alpha1 Release Notes:
 
   Move codebase from the PHP License to New BSD 2 clause license</n>
  <f>290883</f>
- <g>https://pear.php.net/get/PEAR-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

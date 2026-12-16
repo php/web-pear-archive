@@ -16,6 +16,6 @@
  <da>2003-08-02 20:34:00</da>
  <n>bugfix: removed bug in createTagFromArray</n>
  <f>28814</f>
- <g>https://pear.php.net/get/XML_Util-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

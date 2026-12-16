@@ -23,6 +23,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
   * Tweak composer.json to support Composer 2.0
   * Silence PEAR style errors and warnings in File/MARCBASE.php</n>
  <f>97805</f>
- <g>https://pear.php.net/get/File_MARC-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

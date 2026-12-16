@@ -29,6 +29,6 @@
 * Changed setCaseFolding() to accept a second parameter to set
   the case to which XML attributes and elements are folded.</n>
  <f>5526</f>
- <g>https://pear.php.net/get/XML_Transformer-0.3.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

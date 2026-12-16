@@ -26,6 +26,6 @@ added 'overrideOptions' option that can be used to restore the default options f
 added 'keyAttribute' option to XML_Unserializer,
 added Todo list</n>
  <f>8627</f>
- <g>https://pear.php.net/get/XML_Serializer-0.6.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.6</g>
  <x xlink:href="package.0.6.xml"/>
 </r>

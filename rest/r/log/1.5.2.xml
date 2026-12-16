@@ -16,6 +16,6 @@
  <da>2002-11-28 14:47:00</da>
  <n>- Altered the singleton's &quot;signature&quot; construction to be shorter and more array-friendly.</n>
  <f>10217</f>
- <g>https://pear.php.net/get/Log-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

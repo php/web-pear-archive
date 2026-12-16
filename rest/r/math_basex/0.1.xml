@@ -19,6 +19,6 @@
     	provide int8 (64-bit) integers, try converting your numbers to a double.
     	Doubles are also 8-bytes. This way you can use int8 integers.</n>
  <f>2930</f>
- <g>https://pear.php.net/get/Math_Basex-0.1.tgz</g>
+ <g>https://pear.php.net/get/Math_Basex-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

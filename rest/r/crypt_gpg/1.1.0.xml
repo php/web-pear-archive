@@ -27,6 +27,6 @@ This package requires PHP version 5.2.1 or greater.</d>
  * Fixed Bug #17174, handling verification of bad signatures.
  * Added fluent interface for UserId, Key, SubKey and Signature    objects.</n>
  <f>324423</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

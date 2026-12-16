@@ -49,6 +49,6 @@ its now easy to change skin with a simple stylesheet (see examples/generator/gen
 - removed dupplicates entries in package xml 1.0
 - The Definitive Guide is up-to-date with FAQ, Appendixes new examples, and the guide for Progress Generator</n>
  <f>373790</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

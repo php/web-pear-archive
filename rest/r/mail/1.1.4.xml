@@ -21,6 +21,6 @@
 - Stricter &quot;local part&quot; parsing for Mail_RFC822 (in accordance with Section 6.2.4 of RFC 822) (Bug 1869).
 - The various send() implementations now properly escalate the PEAR_Error object returned by Mail::prepareHeaders() in the event of an invalid header.</n>
  <f>14548</f>
- <g>https://pear.php.net/get/Mail-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

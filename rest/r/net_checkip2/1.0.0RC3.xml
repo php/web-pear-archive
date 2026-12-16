@@ -37,6 +37,6 @@ Changelog:
 * introduced isZeroconf() - determine if the IP is from the zeroconf pool
 * added AllTests and new test suite</n>
  <f>5239</f>
- <g>https://pear.php.net/get/Net_CheckIP2-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Net_CheckIP2-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

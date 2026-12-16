@@ -47,6 +47,6 @@ with the style database.table)
 the package and run &quot;pear run-tests tests&quot;).
 - Fix numRows() in Oracle driver, that was failing when using &quot;DISTINCT&quot; in query. (Bug #17989)</n>
  <f>59332</f>
- <g>https://pear.php.net/get/DB-1.3.tgz</g>
+ <g>https://pear.php.net/get/DB-1.3</g>
  <x xlink:href="package.1.3.xml"/>
 </r>

@@ -26,6 +26,6 @@ size for a given text box.</d>
 * Bug #17621 Vera.ttf is not a valid font file.
 * Request #19789 Please Provides LICENSE file</n>
  <f>102049</f>
- <g>https://pear.php.net/get/Image_Text-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

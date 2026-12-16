@@ -16,6 +16,6 @@
  <n>* Fix Bug #18005: Whois Server: not defined. [kguest]
 * Fix Bug #18699: Net_Whois does not return results for .de domains. [kguest]</n>
  <f>5972</f>
- <g>https://pear.php.net/get/Net_Whois-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Whois-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

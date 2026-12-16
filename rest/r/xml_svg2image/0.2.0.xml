@@ -18,6 +18,6 @@ the batik files from http://xml.apache.org/batik</d>
  <n>QA release
 Various CS fixes</n>
  <f>7702</f>
- <g>https://pear.php.net/get/XML_svg2image-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_svg2image-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

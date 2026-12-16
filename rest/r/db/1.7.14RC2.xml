@@ -87,6 +87,6 @@ pgsql:
 sqlite:
 * Added support for another error message in the SQLite driver.  Bug 12105, patch by Adam Ashley.</n>
  <f>133426</f>
- <g>https://pear.php.net/get/DB-1.7.14RC2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.14RC2</g>
  <x xlink:href="package.1.7.14RC2.xml"/>
 </r>

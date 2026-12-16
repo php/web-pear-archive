@@ -24,6 +24,6 @@ Implement fix for bug #2486: Notice in parseArgs
 More detailed help message. Shows optional/required arguments.
 New example file.</n>
  <f>14411</f>
- <g>https://pear.php.net/get/Console_Getargs-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Getargs-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

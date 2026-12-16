@@ -18,6 +18,6 @@
 - Rename Git::initialRepository() to Git::initRepository(). For backward compatibility reason, Git::initialRepository() is now alias of Git::initRepository() (http://github.com/ebihara/VersionControl_Git/issues/closed#issue/5)
 - Removed fixtures.tar.gz from packaged version (http://github.com/ebihara/VersionControl_Git/issues/closed#issue/6, http://github.com/ebihara/VersionControl_Git/issues/closed#issue/7)</n>
  <f>13698</f>
- <g>https://pear.php.net/get/VersionControl_Git-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_Git-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

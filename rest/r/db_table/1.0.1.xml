@@ -17,6 +17,6 @@
  <n>* Applied feature request 3825 &quot;Change $elemname in error messages to $col['qf_label']&quot; -- thanks,  rotmer at gmail dot com
 * Fixed bug 3892 &quot;Error in DB_Table_QuickForm-&gt;addElements&quot; when adding radio elements -- thanks, Mark Wieseman.</n>
  <f>27544</f>
- <g>https://pear.php.net/get/DB_Table-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

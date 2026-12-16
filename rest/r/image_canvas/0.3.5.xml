@@ -19,6 +19,6 @@ Doc Bug #19253	incorrect-fsf-address
 
 Bug #16992	dotted lines do not show up in SVG</n>
  <f>54486</f>
- <g>https://pear.php.net/get/Image_Canvas-0.3.5.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.3.5</g>
  <x xlink:href="package.0.3.5.xml"/>
 </r>

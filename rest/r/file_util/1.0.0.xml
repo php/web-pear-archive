@@ -31,6 +31,6 @@ Features:
     boolean $useBiBytes If the &quot;BiBytes&quot; names should be
                         used [applies only to !$bOldStyle]</n>
  <f>7657</f>
- <g>https://pear.php.net/get/File_Util-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/File_Util-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

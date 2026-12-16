@@ -21,6 +21,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - added 'onclick' option (request #11241)
 - fixed bug #11697: Pager_Jumping::build() lose first and last page string concatenation</n>
  <f>32735</f>
- <g>https://pear.php.net/get/Pager-2.4.4.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.4</g>
  <x xlink:href="package.2.4.4.xml"/>
 </r>

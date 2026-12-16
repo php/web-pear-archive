@@ -19,6 +19,6 @@
  <n>- Marking stable
 - Fixing bug #10732: date of generation should be date of data generation</n>
  <f>15995</f>
- <g>https://pear.php.net/get/QA_Peardoc_Coverage-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/QA_Peardoc_Coverage-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

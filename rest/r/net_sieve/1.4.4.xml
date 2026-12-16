@@ -15,6 +15,6 @@
  <da>2018-09-09 03:19:54</da>
  <n>* Fix PHP 7.3: Declaration of case-insensitive constants is deprecated</n>
  <f>16326</f>
- <g>https://pear.php.net/get/Net_Sieve-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

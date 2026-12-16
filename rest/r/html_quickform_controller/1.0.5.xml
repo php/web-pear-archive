@@ -36,6 +36,6 @@ Cool features:
 * Redone tabbed.php example to use a common base class instead of
   braindead copy-paste technique (see also request #5234)</n>
  <f>16413</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

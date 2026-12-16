@@ -36,6 +36,6 @@ list of dependencies (packages, extensions), and specific files roles.
 * news
 - introduces ChangeLog and NEWS files for history and quality assurance</n>
  <f>16581</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

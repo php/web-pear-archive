@@ -35,6 +35,6 @@ the Selenium RC Server.  (The Selenium Server is a Java application.)</d>
 - Fixed doCommand returning string.
 - See: http://www.phpunit.de/ticket/290</n>
  <f>25533</f>
- <g>https://pear.php.net/get/Testing_Selenium-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Testing_Selenium-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

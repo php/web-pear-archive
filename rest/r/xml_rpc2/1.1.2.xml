@@ -21,6 +21,6 @@ Bug #19036	remove error_reporting (for PEAR QA team)
 
 Bug #18925	Test fails with latest HTTP_Request2</n>
  <f>67331</f>
- <g>https://pear.php.net/get/XML_RPC2-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

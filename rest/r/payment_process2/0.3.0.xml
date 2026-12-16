@@ -16,6 +16,6 @@
  <n>Added an ANZ payment driver (Mastercard Interface Gateway / MIGS)
 Added a MockCreditCard for testing</n>
  <f>54507</f>
- <g>https://pear.php.net/get/Payment_Process2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

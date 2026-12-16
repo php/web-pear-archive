@@ -17,6 +17,6 @@
  <n>Fixed some bugs in the 'win' handler.
 Updated the Log_observer::factory() method for consistency with Log::factory().</n>
  <f>24960</f>
- <g>https://pear.php.net/get/Log-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

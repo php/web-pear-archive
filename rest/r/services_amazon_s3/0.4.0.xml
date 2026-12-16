@@ -25,6 +25,6 @@ Features:
  <da>2012-08-15 14:59:25</da>
  <n>Request #17131 Ability to fetch the logging information per bucket.</n>
  <f>31999</f>
- <g>https://pear.php.net/get/Services_Amazon_S3-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_S3-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

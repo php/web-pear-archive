@@ -16,6 +16,6 @@
  <da>2003-09-07 15:12:00</da>
  <n>fixing bug #25151 (reported by schst)</n>
  <f>5884</f>
- <g>https://pear.php.net/get/UDDI-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/UDDI-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

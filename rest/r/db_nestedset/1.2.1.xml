@@ -45,6 +45,6 @@ o Some minor E_ALL fixes (The package shouldn't produce notices/warnings with
   E_ALL set)
 o Added TigraMenu.php to the package which was missing in the last release</n>
  <f>23397</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>[-] wrong format in DTAZV date fields (thanks to Maek Gill, #18452)
 ( [+] Added   [-] Fixed   [*] Improved   [!] Note )</n>
  <f>47038</f>
- <g>https://pear.php.net/get/Payment_DTA-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Payment_DTA-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

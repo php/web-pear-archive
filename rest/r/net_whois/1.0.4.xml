@@ -28,6 +28,6 @@
  * Fix Bug #17615: looping bug with domains on the &quot;whois.tucows.com&quot; whois server. [kguest]
  * Implement Feature #17449: Please, consider realising under PHP 3.01 license [kguest]</n>
  <f>5822</f>
- <g>https://pear.php.net/get/Net_Whois-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Whois-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

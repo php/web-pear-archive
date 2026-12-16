@@ -38,6 +38,6 @@ Features include
 
 Split from plugins and PFM1 for easier maintenance</n>
  <f>38800</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.0alpha1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.0alpha1</g>
  <x xlink:href="package.1.0.0alpha1.xml"/>
 </r>

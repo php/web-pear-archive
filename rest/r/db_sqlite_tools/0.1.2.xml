@@ -19,6 +19,6 @@
     encrypted data from an Sqlite database
     -Fixed a minor E_STRICT bug on the XML Parser</n>
  <f>18892</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

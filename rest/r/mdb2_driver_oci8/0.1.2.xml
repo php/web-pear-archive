@@ -46,6 +46,6 @@ open todo items:
 - handle autoincremement fields in alterTable() and dropTable()
 - using LOBs have a tendency to crash apache (even with the uptodate PECL oci8 ext)</n>
  <f>18683</f>
- <g>https://pear.php.net/get/MDB2_Driver_oci8-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_oci8-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

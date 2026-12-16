@@ -28,6 +28,6 @@ Allow output data to a file, to the standart output(print), or return
 * Cleanup errors
 * phpdoc fixes and cleanup, supports of phpdocumentor</n>
  <f>8430</f>
- <g>https://pear.php.net/get/HTML_Javascript-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Javascript-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

@@ -231,6 +231,6 @@ tests:
   expected conditions are met.  Also tweaked it
   to make it work under fbsql.</n>
  <f>127730</f>
- <g>https://pear.php.net/get/DB-1.7.0RC1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.0RC1</g>
  <x xlink:href="package.1.7.0RC1.xml"/>
 </r>

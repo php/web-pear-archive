@@ -23,6 +23,6 @@
 - Weatherdotcom.php
     o Fixed Bug #9471 Undefined variable ($searchReturn)</n>
  <f>52768</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

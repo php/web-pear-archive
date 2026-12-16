@@ -55,6 +55,6 @@ DB is compatible with both PHP 4 and PHP 5.
   (bug 3663, bug 3666 and bug 3680).
   Fixes bug 3705.</n>
  <f>126569</f>
- <g>https://pear.php.net/get/DB-1.7.3.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.3</g>
  <x xlink:href="package.1.7.3.xml"/>
 </r>

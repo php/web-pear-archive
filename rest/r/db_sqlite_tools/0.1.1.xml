@@ -18,6 +18,6 @@ It extends the existing functionality by providing a comprehensive solution for 
  <da>2004-09-08 12:00:40</da>
  <n>Fixes XML export bug</n>
  <f>14323</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

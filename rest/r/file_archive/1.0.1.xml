@@ -21,6 +21,6 @@ You can write to file(s), send mails with files attached, or create tar, gz, zip
   added. They allow to specify the type of an archive. This is usefull is the extension
   of the file doesn't reflect its real type.</n>
  <f>35213</f>
- <g>https://pear.php.net/get/File_Archive-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

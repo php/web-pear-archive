@@ -18,6 +18,6 @@
 + fixed bug #18151: Deprecation warnings because of &quot;return of new by reference&quot; (Christian)
 + many CS fixes (neufeind)</n>
  <f>13155</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

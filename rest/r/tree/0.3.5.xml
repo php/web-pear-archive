@@ -39,6 +39,6 @@ This package has the following drivers:
  <da>2011-12-10 00:56:42</da>
  <n>* Fixed Bug 19119 Only variable references should be returned by reference.</n>
  <f>75618</f>
- <g>https://pear.php.net/get/Tree-0.3.5.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.3.5</g>
  <x xlink:href="package.0.3.5.xml"/>
 </r>

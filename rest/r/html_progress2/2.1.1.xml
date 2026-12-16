@@ -40,6 +40,6 @@ and reduced div tags count used to build a progress bar (only 10 rather than 20 
 - add &quot;alt&quot; attribute to img html-tag to be more xhtml compliant
 - JS function &quot;hideProgress&quot; lose its second parameter (no more needed)</n>
  <f>368598</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.1.1</g>
  <x xlink:href="package.2.1.1.xml"/>
 </r>

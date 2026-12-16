@@ -19,6 +19,6 @@ There is unfortunately no way to support both PHP4 and PHP5 in the same code bas
 
 Given the fact that the Log package is now largely in maintenance mode, existing PHP4 users shouldn't feel adandoned.  If necessary, important fixes, etc. can be merged back into the 1.11.* release line, which will retain PHP4 compatibility.</n>
  <f>44386</f>
- <g>https://pear.php.net/get/Log-1.12.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.0RC1</g>
  <x xlink:href="package.1.12.0RC1.xml"/>
 </r>

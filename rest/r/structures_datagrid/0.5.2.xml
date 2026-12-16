@@ -26,6 +26,6 @@ Moved require statement for the Pager class for more optimization (Bug #2027)
 Fixed undefined offset warning, again :) (Bug #1545)
 Numerous documentation cleanups</n>
  <f>12405</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

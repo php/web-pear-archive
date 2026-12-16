@@ -82,6 +82,6 @@ examples
   - fixed php5 issues in example4
   - all examples now have a unique database name by default</n>
  <f>63965</f>
- <g>https://pear.php.net/get/LiveUser-0.15.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.15.0</g>
  <x xlink:href="package.0.15.0.xml"/>
 </r>

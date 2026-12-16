@@ -24,6 +24,6 @@ Bug #16459 Doc bug: xsl vs. Xsl
 Removed old examples (digg no longer renders RDFa, added a bestbuy/good relations example)
 Updated tests to run with PHP 5.3.3 happily, current PHPUnit</n>
  <f>49695</f>
- <g>https://pear.php.net/get/XML_GRDDL-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_GRDDL-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

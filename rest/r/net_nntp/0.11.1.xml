@@ -18,6 +18,6 @@
 - Rename a few constants due to renamed classes (BC preserved).
 - Update class phpdoc blocks.</n>
  <f>24363</f>
- <g>https://pear.php.net/get/Net_NNTP-0.11.1.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-0.11.1</g>
  <x xlink:href="package.0.11.1.xml"/>
 </r>

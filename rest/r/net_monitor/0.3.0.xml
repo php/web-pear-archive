@@ -19,6 +19,6 @@
 19978 requires pear(Net/Growl.php)	doconnor
 BC Break - PHP4 support removed</n>
  <f>21817</f>
- <g>https://pear.php.net/get/Net_Monitor-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

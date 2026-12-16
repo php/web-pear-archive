@@ -24,6 +24,6 @@
 - better and more error reporting
 - setRenderer() sets now also the content-type</n>
  <f>6786</f>
- <g>https://pear.php.net/get/XML_fo2pdf-0.97.tgz</g>
+ <g>https://pear.php.net/get/XML_fo2pdf-0.97</g>
  <x xlink:href="package.0.97.xml"/>
 </r>

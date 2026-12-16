@@ -19,6 +19,6 @@ prepare/execute statements.
  <da>2003-09-30 11:28:00</da>
  <n>* allow connect to other port than 389</n>
  <f>19260</f>
- <g>https://pear.php.net/get/DB_ldap2-0.4.tgz</g>
+ <g>https://pear.php.net/get/DB_ldap2-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

@@ -17,6 +17,6 @@
 * Try to autoload Console_Color2 first (Jurgen Rutten, PR #11).
 * Fix Composer definition syntax (Rob Loach, PR #9).</n>
  <f>11332</f>
- <g>https://pear.php.net/get/Console_Table-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

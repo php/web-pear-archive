@@ -40,6 +40,6 @@ the login data:
   functions where setting options into the wrong object parameter. Thanks to
   Köles Mihály for fix.</n>
  <f>54428</f>
- <g>https://pear.php.net/get/Auth-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

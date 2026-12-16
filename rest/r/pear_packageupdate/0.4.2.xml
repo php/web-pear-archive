@@ -19,6 +19,6 @@
  <da>2006-04-20 16:44:31</da>
  <n>Fixes for bug #7442: avoid warning messages when driver is unloadable</n>
  <f>8802</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

@@ -20,6 +20,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
  <n>- changed license to BSD
 - fixed bug #4897 (multibyte chars not handled correctly)</n>
  <f>26639</f>
- <g>https://pear.php.net/get/Pager-2.3.4.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.4</g>
  <x xlink:href="package.2.3.4.xml"/>
 </r>

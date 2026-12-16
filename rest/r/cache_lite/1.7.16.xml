@@ -16,6 +16,6 @@
  <da>2014-05-10 10:45:38</da>
  <n>- Update tests to work with PHPUnit4.</n>
  <f>32997</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.16.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.16</g>
  <x xlink:href="package.1.7.16.xml"/>
 </r>

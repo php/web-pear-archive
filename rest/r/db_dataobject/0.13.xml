@@ -21,6 +21,6 @@
  <da>2003-01-23 10:45:00</da>
  <n>- bug fix release - debug_ignore_updates worked in reverse.. (Alexander Mazurov)</n>
  <f>19168</f>
- <g>https://pear.php.net/get/DB_DataObject-0.13.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.13</g>
  <x xlink:href="package.0.13.xml"/>
 </r>

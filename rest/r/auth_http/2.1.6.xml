@@ -19,6 +19,6 @@ realm-based .htaccess authentication.</d>
      - Fixed backward compatibility with PHP 4.x
      - Added PHP_AUTH_DIGEST support.</n>
  <f>9327</f>
- <g>https://pear.php.net/get/Auth_HTTP-2.1.6.tgz</g>
+ <g>https://pear.php.net/get/Auth_HTTP-2.1.6</g>
  <x xlink:href="package.2.1.6.xml"/>
 </r>

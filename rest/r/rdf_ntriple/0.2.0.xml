@@ -21,6 +21,6 @@ Bug #17788 Avoid ereg
 Package 2.0
 Dir structure in SVN</n>
  <f>2033</f>
- <g>https://pear.php.net/get/RDF_NTriple-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/RDF_NTriple-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -19,6 +19,6 @@ between applications.
  <n>Fixed packaging again, install Cache.php in BaseDir and rest in Cache
 please do not change the baseinstalldir again :) (pajoye)</n>
  <f>28806</f>
- <g>https://pear.php.net/get/Cache-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Cache-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

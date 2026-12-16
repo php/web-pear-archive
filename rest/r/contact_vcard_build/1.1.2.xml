@@ -20,6 +20,6 @@
 * addressed bug #15348 (added unit-test)
 * release with package.xml 2.0</n>
  <f>16951</f>
- <g>https://pear.php.net/get/Contact_Vcard_Build-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Contact_Vcard_Build-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

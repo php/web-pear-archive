@@ -18,6 +18,6 @@ Bug #10781 tmpDir not being set correctly by construtor - cconstantine
 
 Bug #14836 Wrong category ? - cweiske</n>
  <f>6105</f>
- <g>https://pear.php.net/get/System_Command-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/System_Command-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

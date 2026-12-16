@@ -19,6 +19,6 @@ hash structure. Different modes for the HTML output are supported.</d>
 * Drop PHP4 support
 * Compatibility with PHP 7.1</n>
  <f>14224</f>
- <g>https://pear.php.net/get/HTML_Menu-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Menu-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

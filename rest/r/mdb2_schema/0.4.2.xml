@@ -30,6 +30,6 @@ PEAR::MDB and Metabase.
 open todo items:
 - better handling for NULL values in the xml schema format</n>
  <f>40393</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

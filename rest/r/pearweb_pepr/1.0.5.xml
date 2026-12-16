@@ -17,6 +17,6 @@
  <n>Security fixes
 Bugfix - pepr conditional votes</n>
  <f>27471</f>
- <g>https://pear.php.net/get/pearweb_pepr-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/pearweb_pepr-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

@@ -68,6 +68,6 @@
   -- Squiz.ControlStructures.ControlSignature no longer enforces a single newline after open brace
   -- Squiz.WhiteSpace.ControlStructureSpacing can be used to checl spacing at the start/end of control structures</n>
  <f>478075</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.4.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.4.0</g>
  <x xlink:href="package.2.4.0.xml"/>
 </r>

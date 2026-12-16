@@ -17,6 +17,6 @@
  <n>* Added static DBA:drop()
 * Fixed error handling to work with PHP 5's change in get_class()</n>
  <f>12578</f>
- <g>https://pear.php.net/get/DBA-1.1.tgz</g>
+ <g>https://pear.php.net/get/DBA-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

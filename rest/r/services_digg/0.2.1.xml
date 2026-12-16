@@ -17,6 +17,6 @@
 * Fixed a major bug in Services_Digg_Stories::getTopicTop()
 * Fixed various tests now that the endpoints are live.</n>
  <f>16108</f>
- <g>https://pear.php.net/get/Services_Digg-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

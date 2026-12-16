@@ -19,6 +19,6 @@
 - Bug fix [#4572]: Verify cli before access to STDOUT on Batch.php
 - Bug fix [#4573]: Removed default indent, to maintain coding standars of PEAR.</n>
  <f>39262</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

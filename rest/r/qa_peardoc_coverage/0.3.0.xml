@@ -24,6 +24,6 @@
 - AllTests.php file for automatic unit tests
 - package.xml xpath problems solved</n>
  <f>13762</f>
- <g>https://pear.php.net/get/QA_Peardoc_Coverage-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/QA_Peardoc_Coverage-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

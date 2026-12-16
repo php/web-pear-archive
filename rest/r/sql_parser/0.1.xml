@@ -16,6 +16,6 @@
  <da>2002-09-30 03:55:00</da>
  <n>Initial release as a stand-alone package. Lots of documentation is needed (e.g. grammar notes), but it is already pretty robust and easy to extend. The lexer could use some optimization for speed too.</n>
  <f>12940</f>
- <g>https://pear.php.net/get/SQL_Parser-0.1.tgz</g>
+ <g>https://pear.php.net/get/SQL_Parser-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

@@ -23,6 +23,6 @@
 * Render rules for Wikilink and Freelink are much more configurable: put new-link text before or after the page name, or use only CSS to control the look of new-links
 * fixed bug 2316: swapped processing order for Center and Newline</n>
  <f>39759</f>
- <g>https://pear.php.net/get/Text_Wiki-0.22.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.22.0</g>
  <x xlink:href="package.0.22.0.xml"/>
 </r>

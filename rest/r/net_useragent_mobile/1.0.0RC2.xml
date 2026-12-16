@@ -37,6 +37,6 @@ Defect Fixes
 - Fixed a defect that caused &quot;Strict standards&quot; errors to be raised. (Bug #15776)
 - Fixed a defect that caused a broken error object to be returned even though the specified error mode is not PEAR_ERROR_RETURN. (Net_UserAgent_Mobile)</n>
  <f>43424</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

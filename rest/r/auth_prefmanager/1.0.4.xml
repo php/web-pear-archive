@@ -22,6 +22,6 @@ to obtain the user's id - including your own code.
  <n>Fixed a bug which occured when setting the name column to something other than pref_id, where preferences would never be
 found. Contributed by Niklas Norstrom.</n>
  <f>4575</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

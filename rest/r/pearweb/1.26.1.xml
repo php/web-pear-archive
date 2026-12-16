@@ -28,6 +28,6 @@
  <da>2015-02-20 21:40:30</da>
  <n>Fix #20098: Broken bug notifications catched as spam</n>
  <f>566334</f>
- <g>https://pear.php.net/get/pearweb-1.26.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.26.1</g>
  <x xlink:href="package.1.26.1.xml"/>
 </r>

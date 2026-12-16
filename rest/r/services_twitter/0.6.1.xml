@@ -15,6 +15,6 @@
  <da>2010-06-05 19:41:36</da>
  <n>* Fixed #17345.  Use internal errors for libxml to surpress warnings</n>
  <f>60111</f>
- <g>https://pear.php.net/get/Services_Twitter-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

@@ -18,6 +18,6 @@ implemented MD5 and SHA1.</d>
  <da>2007-09-30 09:16:58</da>
  <n>* Fixed base directory path bug in package.xml</n>
  <f>7339</f>
- <g>https://pear.php.net/get/Crypt_HMAC2-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_HMAC2-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

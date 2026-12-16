@@ -16,6 +16,6 @@
  <da>2004-04-13 01:19:39</da>
  <n>Renaming some methods to be compatible with the PEAR coding standards.  Backwards-compatible wrappers have been provided.</n>
  <f>9106</f>
- <g>https://pear.php.net/get/Net_SMTP-1.2.6.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.2.6</g>
  <x xlink:href="package.1.2.6.xml"/>
 </r>

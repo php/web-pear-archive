@@ -24,6 +24,6 @@ deflate encodings, redirects, monitoring the request progress with Observers...<
   response was received from, possibly after redirects (request #18412)
 * Curl Adapter didn't send body for PUT requests sometimes (bug #18421)</n>
  <f>95266</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.0.0beta3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.0.0beta3</g>
  <x xlink:href="package.2.0.0beta3.xml"/>
 </r>

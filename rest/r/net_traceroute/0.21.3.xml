@@ -17,6 +17,6 @@
 #17973: move error-redirection to end of command-line (on Linux)
 #16445: handle arguments without a value (example: numeric) correctly</n>
  <f>6754</f>
- <g>https://pear.php.net/get/Net_Traceroute-0.21.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Traceroute-0.21.3</g>
  <x xlink:href="package.0.21.3.xml"/>
 </r>

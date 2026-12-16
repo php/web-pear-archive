@@ -52,6 +52,6 @@ package.
   therefore the call in Auth_Frontend_Html always called the default
   implementation and not the container implementation.</n>
  <f>37230</f>
- <g>https://pear.php.net/get/Auth-1.3.0r4.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.3.0r4</g>
  <x xlink:href="package.1.3.0r4.xml"/>
 </r>

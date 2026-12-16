@@ -18,6 +18,6 @@ Implemented a Mock SpamCheck driver for ease of unit testing
 Upgraded to work with PHPUnit 3
 PHPCS improvements</n>
  <f>20003</f>
- <g>https://pear.php.net/get/Services_Trackback-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Trackback-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

@@ -28,6 +28,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
 - New return reference automatically so using &amp; in this context is deprecated
 - Fixed typos in unit tests</n>
  <f>16342</f>
- <g>https://pear.php.net/get/Var_Dump-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

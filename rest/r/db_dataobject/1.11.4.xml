@@ -30,6 +30,6 @@
       - Fix some static errors that are now fatal unfortunatly...
       - fix building of autojoin when using distinct columns</n>
  <f>82406</f>
- <g>https://pear.php.net/get/DB_DataObject-1.11.4.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.11.4</g>
  <x xlink:href="package.1.11.4.xml"/>
 </r>

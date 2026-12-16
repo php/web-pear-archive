@@ -17,6 +17,6 @@
  <da>2006-03-11 09:52:44</da>
  <n>* Fix #4360 (Returning, which blacklist was hit). New Methods: getDetails($host), getListingBl($host), getListingRecord($host)</n>
  <f>4688</f>
- <g>https://pear.php.net/get/Net_DNSBL-1.1.0beta2.tgz</g>
+ <g>https://pear.php.net/get/Net_DNSBL-1.1.0beta2</g>
  <x xlink:href="package.1.1.0beta2.xml"/>
 </r>

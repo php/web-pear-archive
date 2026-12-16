@@ -17,6 +17,6 @@
 - Fix an undefined value resulting from a bad merge. (#23)
 - Add TLSv1.1 and TLSv1.2 support for STARTTLS connections. (#22)</n>
  <f>14815</f>
- <g>https://pear.php.net/get/Net_SMTP-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

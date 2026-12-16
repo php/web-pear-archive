@@ -50,6 +50,6 @@ VersionControl_SVN is tested against Subversion 1.6 and 1.7.</d>
  * Implement Feature #19910: preProcessSwitches() never sets 'xml' to false [mrook]
  * Implement Feature #20411: Add parser for propget &amp; proplist xml output [mrook]</n>
  <f>31356</f>
- <g>https://pear.php.net/get/VersionControl_SVN-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_SVN-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

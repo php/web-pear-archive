@@ -17,6 +17,6 @@
  <da>2017-03-01 09:11:07</da>
  <n>* Bug #21190: Proxy file missing from go-pear.phar</n>
  <f>1190604</f>
- <g>https://pear.php.net/get/pearweb_phars-1.10.4.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.10.4</g>
  <x xlink:href="package.1.10.4.xml"/>
 </r>

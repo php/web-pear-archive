@@ -21,6 +21,6 @@
 - added support for multiple #if conditions
 - added tag alias support</n>
  <f>36061</f>
- <g>https://pear.php.net/get/CodeGen-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/CodeGen-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

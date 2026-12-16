@@ -25,6 +25,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 * Mobile/NonMobile.php
 - Added makeDisplay() method as a temporary measure since the script would die when the method is called. (Bug #3368)</n>
  <f>27873</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.22.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.22.0</g>
  <x xlink:href="package.0.22.0.xml"/>
 </r>

@@ -23,6 +23,6 @@
 
 Many of the functions that were included with the earlier developer releases, such as the table manager and SQL parser, have been split into separate packages to be released soon.</n>
  <f>11533</f>
- <g>https://pear.php.net/get/DBA-0.9.4.tgz</g>
+ <g>https://pear.php.net/get/DBA-0.9.4</g>
  <x xlink:href="package.0.9.4.xml"/>
 </r>

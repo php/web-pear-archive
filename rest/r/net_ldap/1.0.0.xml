@@ -34,6 +34,6 @@ Changes to Release candidate 4:
   - Completely implemented Net_LDAP_Filter perl interface
   - Improved several doc comments and fixed some spelling errors</n>
  <f>52986</f>
- <g>https://pear.php.net/get/Net_LDAP-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

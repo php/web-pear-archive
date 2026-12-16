@@ -17,6 +17,6 @@
 Request #12917 Enum empty option specified through enumOptions array.
 Bug #13466 Make driver names __autoload friendly</n>
  <f>69226</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

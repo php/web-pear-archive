@@ -42,6 +42,6 @@ Add --INI-- section with error_reporting = 2047 to
 test files ensuring they pass under recent versions of
 PHP 5.  (danielc)</n>
  <f>92451</f>
- <g>https://pear.php.net/get/DB-1.6.7.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.7</g>
  <x xlink:href="package.1.6.7.xml"/>
 </r>

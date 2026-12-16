@@ -26,6 +26,6 @@
 * New schema caching facility
 * PHPCS fixes, some comment changes and general code cleanup</n>
  <f>84871</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC6.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC6</g>
  <x xlink:href="package.2.0.0RC6.xml"/>
 </r>

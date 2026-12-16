@@ -17,6 +17,6 @@ HTTP-related stuff like date formatting or language negotiation.
  <da>2003-08-05 21:23:00</da>
  <n>Fix bug #22085</n>
  <f>3455</f>
- <g>https://pear.php.net/get/HTTP-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

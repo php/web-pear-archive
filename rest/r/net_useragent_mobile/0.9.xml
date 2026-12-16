@@ -22,6 +22,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <n>- Added display information about DoCoMo's 'SO505i'.
 - DoCoMo.php: Fixed the logic error which entered at the time of 505i support.</n>
  <f>36557</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.9.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

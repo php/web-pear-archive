@@ -21,6 +21,6 @@ between applications.
 - added (optional) filelocking to file container (by dave winer)
 - fixes in errorchecking and garbage collection in db container</n>
  <f>32242</f>
- <g>https://pear.php.net/get/Cache-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/Cache-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

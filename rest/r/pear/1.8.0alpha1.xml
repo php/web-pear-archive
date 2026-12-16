@@ -102,6 +102,6 @@ SOAP support also removed as it was only proof of concept.
 
 Move codebase from the PHP License to New BSD 2 clause license</n>
  <f>300166</f>
- <g>https://pear.php.net/get/PEAR-1.8.0alpha1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.8.0alpha1</g>
  <x xlink:href="package.1.8.0alpha1.xml"/>
 </r>

@@ -36,6 +36,6 @@ Other resources to consider:
  * QF2 development wiki: http://quickform.mamasam.com/wiki/home
  * PHPUnit package from channel pear.phpunit.de is needed to run tests</n>
  <f>34260</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

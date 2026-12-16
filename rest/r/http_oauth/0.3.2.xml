@@ -17,6 +17,6 @@
  * Fixed PEAR #20426. Authorization header values parsed incorrectly
  * Added composer support.</n>
  <f>56461</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

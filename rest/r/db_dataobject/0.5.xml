@@ -24,6 +24,6 @@
 - added __clone() support to pre- php5 classes
 - added multiple linked table support</n>
  <f>14993</f>
- <g>https://pear.php.net/get/DB_DataObject-0.5.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

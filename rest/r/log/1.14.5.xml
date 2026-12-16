@@ -17,6 +17,6 @@
 - Remove executable bits from source files
 - Exclude README.rst symlink from Composer archives</n>
  <f>45559</f>
- <g>https://pear.php.net/get/Log-1.14.5.tgz</g>
+ <g>https://pear.php.net/get/Log-1.14.5</g>
  <x xlink:href="package.1.14.5.xml"/>
 </r>

@@ -46,6 +46,6 @@
   * PR #72:  Correctly authenticate at proxy server
 * PR #78:  array or Countable error in 7.2</n>
  <f>291529</f>
- <g>https://pear.php.net/get/PEAR-1.10.6.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.6</g>
  <x xlink:href="package.1.10.6.xml"/>
 </r>

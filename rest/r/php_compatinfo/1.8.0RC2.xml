@@ -41,6 +41,6 @@ which shows which functions require which version and CLI output script</d>
   . Extra information given by debug mode (verbose level 4) is available both
     for a single file or a directory</n>
  <f>147155</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0RC2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0RC2</g>
  <x xlink:href="package.1.8.0RC2.xml"/>
 </r>

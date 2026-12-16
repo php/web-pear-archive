@@ -16,6 +16,6 @@
  <n>- Fix for bug #9654: In MODE_INTERNAL, modPow doesn't work occasionally
 - Other bug fixes</n>
  <f>20200</f>
- <g>https://pear.php.net/get/Math_BigInteger-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Math_BigInteger-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

@@ -19,6 +19,6 @@ well as some speed improvements.</d>
  <n>- method to retrieve last error
 - fix return values in getFile</n>
  <f>9157</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.3.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.3.3</g>
  <x xlink:href="package.1.3.3.xml"/>
 </r>

@@ -23,6 +23,6 @@
 - The strings management routines separated into another file
 This version has been tested on PHP 4.2.3 and DB Engines: MySQL, PostgreSQL, MSSQL, Oracle.</n>
  <f>8984</f>
- <g>https://pear.php.net/get/Translation-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Translation-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

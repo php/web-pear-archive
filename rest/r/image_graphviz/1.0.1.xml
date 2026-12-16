@@ -22,6 +22,6 @@
 + The new addCluster() method can be used to give a label to a
   group of nodes and let GraphViz treat it as a node cluster.</n>
  <f>3539</f>
- <g>https://pear.php.net/get/Image_GraphViz-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Image_GraphViz-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

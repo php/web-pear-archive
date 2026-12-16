@@ -23,6 +23,6 @@ This package is to be used with PackageFileManager v1 and v2 and can't be used o
  <n>* Fix Bug #16111: CVS plugin does not identify CVS directories [cweiske]
 * Fix Bug #16287: Problem with SVN plugin ? [cweiske]</n>
  <f>18440</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Plugins-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Plugins-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

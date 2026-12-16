@@ -31,6 +31,6 @@ the prototypes into fully-featured forms, and you can take control at any stage 
 - Optional call to DB_DataObject::validate() on processing form data (suggested by Ron McClain)
 - Possibility to optionally use existing form objects (suggested by Alexey Borzoff)</n>
  <f>9858</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

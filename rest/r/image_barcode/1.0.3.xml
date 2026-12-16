@@ -20,6 +20,6 @@
  <da>2005-05-30 00:33:45</da>
  <n>- Added Code128 barcode rendering (thanks to Jeffrey K. Brown)</n>
  <f>12371</f>
- <g>https://pear.php.net/get/Image_Barcode-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

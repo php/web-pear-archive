@@ -22,6 +22,6 @@
 * Default dependency option is &quot;onlyreqdep&quot; now
 * Version in About dialog is taken from package info</n>
  <f>34509</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.0.6.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.0.6</g>
  <x xlink:href="package.0.0.6.xml"/>
 </r>

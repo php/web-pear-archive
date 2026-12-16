@@ -19,6 +19,6 @@ between applications.
  <n>- Removed Cache_DB as it apparently never really worked.
 - Added trifile container. See http://atomized.org/PEAR/Cache_trifile.html for more information. (By Ian Eure)</n>
  <f>30690</f>
- <g>https://pear.php.net/get/Cache-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/Cache-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

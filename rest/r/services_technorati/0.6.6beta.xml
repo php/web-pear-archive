@@ -21,6 +21,6 @@ Changed license to LGPL
 Fixed bug in return value of _checkOptions()
 Fixed typo in topTags method</n>
  <f>6153</f>
- <g>https://pear.php.net/get/Services_Technorati-0.6.6beta.tgz</g>
+ <g>https://pear.php.net/get/Services_Technorati-0.6.6beta</g>
  <x xlink:href="package.0.6.6beta.xml"/>
 </r>

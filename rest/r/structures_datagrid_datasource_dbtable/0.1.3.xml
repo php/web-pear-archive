@@ -16,6 +16,6 @@
  <n>- added multiple field sorting support
   (this also fixes bug #8244 about broken sorting)</n>
  <f>2756</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBTable-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBTable-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

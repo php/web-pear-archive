@@ -22,6 +22,6 @@ This package requires the c-client extension.  To download the latest version of
 The complete CHANGELOG for this release is available at:
 http://www.smilingsouls.net/Mail_IMAP?content=Mail_IMAP/CHANGELOG</n>
  <f>21150</f>
- <g>https://pear.php.net/get/Mail_IMAPv2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAPv2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

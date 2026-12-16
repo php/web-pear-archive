@@ -17,6 +17,6 @@
  <da>2006-05-31 00:00:00</da>
  <n>* Fixed bug #7100: Install fails with xdebug.2.0.0rc1-dev.</n>
  <f>44069</f>
- <g>https://pear.php.net/get/PHPUnit2-2.3.6.tgz</g>
+ <g>https://pear.php.net/get/PHPUnit2-2.3.6</g>
  <x xlink:href="package.2.3.6.xml"/>
 </r>

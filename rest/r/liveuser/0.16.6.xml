@@ -43,6 +43,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
 - cosmetic fixes to the examples in demodata.php
 - (re-)added example5 (more or less the same as example4)</n>
  <f>70560</f>
- <g>https://pear.php.net/get/LiveUser-0.16.6.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.6</g>
  <x xlink:href="package.0.16.6.xml"/>
 </r>

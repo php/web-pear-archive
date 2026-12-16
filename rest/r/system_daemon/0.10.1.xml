@@ -39,6 +39,6 @@ spawning standalone daemons, and for example includes:
  * More robust _die handling
  * Better feedback on identity change</n>
  <f>30466</f>
- <g>https://pear.php.net/get/System_Daemon-0.10.1.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.10.1</g>
  <x xlink:href="package.0.10.1.xml"/>
 </r>

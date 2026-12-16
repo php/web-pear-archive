@@ -28,6 +28,6 @@ Directory layout
 - Removed dependencies on XML_Serializer and XML_XPath
 - Added optional dependencies on DOM and DOM XML (one of these is required)</n>
  <f>5227</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_XML-0.2.1dev1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_XML-0.2.1dev1</g>
  <x xlink:href="package.0.2.1dev1.xml"/>
 </r>

@@ -34,6 +34,6 @@
 - Fixed bug #1233 : Can't set config data inside ruleset.xml file
 - Fixed bug #1241 : CodeSniffer.conf not working with 3.x PHAR file</n>
  <f>513704</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0RC3</g>
  <x xlink:href="package.3.0.0RC3.xml"/>
 </r>

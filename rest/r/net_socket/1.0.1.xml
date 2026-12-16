@@ -19,6 +19,6 @@ byte-order ip addresses).
  <da>2002-05-22 22:21:00</da>
  <n>Touch up error handling.</n>
  <f>3513</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

@@ -47,6 +47,6 @@ DB is compatible with PHP 5.</d>
  <da>2014-11-20 20:30:39</da>
  <n>* Fix bug #19785 (Ensure calling quote() is safe)</n>
  <f>131648</f>
- <g>https://pear.php.net/get/DB-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

@@ -24,6 +24,6 @@
 * Refuse ] , [ and ' in path part of the url, should be urlencoded
 * Fixed enumeration type [list=A] (as html type: a,A,i or I)</n>
  <f>14329</f>
- <g>https://pear.php.net/get/Text_Wiki_BBCode-0.0.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki_BBCode-0.0.2</g>
  <x xlink:href="package.0.0.2.xml"/>
 </r>

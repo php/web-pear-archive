@@ -19,6 +19,6 @@ was causing some phars to fail.
 This is *not* fixed in PHP 5.2, and won't be.  This only affects CRCs.  The workaround
 found is to sprintf(&quot;%u&quot;, crc32($data))</n>
  <f>35443</f>
- <g>https://pear.php.net/get/PHP_Archive-0.9.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.9.2</g>
  <x xlink:href="package.0.9.2.xml"/>
 </r>

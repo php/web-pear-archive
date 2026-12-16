@@ -20,6 +20,6 @@
  <da>2005-04-12 07:36:54</da>
  <n>- Changed PHP_Compat dependency to optional.</n>
  <f>7441</f>
- <g>https://pear.php.net/get/Image_Barcode-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

@@ -18,6 +18,6 @@
  <n>* Remove debugging code
 * Update phpdoc</n>
  <f>69454</f>
- <g>https://pear.php.net/get/SOAP-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

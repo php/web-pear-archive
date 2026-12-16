@@ -22,6 +22,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
  <n>* Initial stable release
 * Fixed regression on -A option</n>
  <f>41479</f>
- <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

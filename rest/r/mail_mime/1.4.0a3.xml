@@ -16,6 +16,6 @@
  <n>* Fix Bug #10298: Mail_mime, double Quotes and Specialchars in from and to Adress [cipri]
 * Fix Bug #10306: Strings with Double Quotes get encoded wrongly [cipri]</n>
  <f>20555</f>
- <g>https://pear.php.net/get/Mail_Mime-1.4.0a3.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.4.0a3</g>
  <x xlink:href="package.1.4.0a3.xml"/>
 </r>

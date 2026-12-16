@@ -16,6 +16,6 @@
  <da>2003-04-07 05:54:00</da>
  <n>In the Log_observer class, operate directly on the reference to the Log instance (instead of on a copy of the object).</n>
  <f>11079</f>
- <g>https://pear.php.net/get/Log-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

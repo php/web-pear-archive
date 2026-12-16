@@ -24,6 +24,6 @@
  <da>2013-01-01 02:33:02</da>
  <n>* Validate the first component of license plates that consist of three digits.</n>
  <f>7309</f>
- <g>https://pear.php.net/get/Validate_IE-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Validate_IE-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

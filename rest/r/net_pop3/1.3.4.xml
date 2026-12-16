@@ -21,6 +21,6 @@ including UIDL listings, APOP authentication,DIGEST-MD5 and CRAM-MD5 using optio
 * Fixed Bug #2523 : Unable to login to Qmail servers. thanks to johann dot hoehn at ecommerce dot com
 * Fixed Bug #2646 :APOP attempted when not supported. thanks to osdave at nospam_davepar dot com</n>
  <f>9731</f>
- <g>https://pear.php.net/get/Net_POP3-1.3.4.tgz</g>
+ <g>https://pear.php.net/get/Net_POP3-1.3.4</g>
  <x xlink:href="package.1.3.4.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <da>2008-05-19 11:28:08</da>
  <n>Upgrade phars to PEAR 1.7.2</n>
  <f>1194352</f>
- <g>https://pear.php.net/get/pearweb_phars-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

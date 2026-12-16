@@ -21,6 +21,6 @@ Since version 0.8.0 the package is able to treat XML documents similar to the si
  <da>2010-10-25 22:40:39</da>
  <n>Bug #17994 	Installed into wrong path</n>
  <f>35634</f>
- <g>https://pear.php.net/get/XML_Serializer-0.20.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.20.2</g>
  <x xlink:href="package.0.20.2.xml"/>
 </r>

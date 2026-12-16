@@ -44,6 +44,6 @@
 - typo fix in outputRightsConstants() (bug #3897)
 - removed calls to make remove filter on delete of relationship tables (bug #3874)</n>
  <f>45568</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

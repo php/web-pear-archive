@@ -66,6 +66,6 @@ Added support for packages which modify the function tables at runtime
 * Implement Feature #9659: The userdata parameter isn't correctly send to the recursive call [arpad]
 * Implement Feature #10177: add most recent UPLOAD ERR constants [arpad]</n>
  <f>60125</f>
- <g>https://pear.php.net/get/PHP_Compat-1.6.0a1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.6.0a1</g>
  <x xlink:href="package.1.6.0a1.xml"/>
 </r>

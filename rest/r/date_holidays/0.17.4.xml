@@ -15,6 +15,6 @@
  <da>2008-01-14 19:38:00</da>
  <n>* Fix Bug #12835: Boxing Day not celebrated in Ireland - it's St Stephen's Day [kguest]</n>
  <f>67862</f>
- <g>https://pear.php.net/get/Date_Holidays-0.17.4.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.17.4</g>
  <x xlink:href="package.0.17.4.xml"/>
 </r>

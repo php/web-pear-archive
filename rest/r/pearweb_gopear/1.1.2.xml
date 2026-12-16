@@ -21,6 +21,6 @@ You can download go-pear from http://pear.php.net/go-pear
  * PEAR servers switched from viewcvs to viewvc
  * fix proxy bug, see #14365 (jwerner)</n>
  <f>24531</f>
- <g>https://pear.php.net/get/pearweb_gopear-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb_gopear-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

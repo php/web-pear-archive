@@ -16,6 +16,6 @@
  <da>2005-03-28 12:30:14</da>
  <n>- Bug #3967 fixed (typo in Net_NNTP_Header::decodeString())</n>
  <f>21083</f>
- <g>https://pear.php.net/get/Net_NNTP-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

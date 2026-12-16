@@ -24,6 +24,6 @@
 * Fix warnings in foreach loop when attributes are not set
 * Added phpdoc comments</n>
  <f>14192</f>
- <g>https://pear.php.net/get/Config-1.4.tgz</g>
+ <g>https://pear.php.net/get/Config-1.4</g>
  <x xlink:href="package.1.4.xml"/>
 </r>

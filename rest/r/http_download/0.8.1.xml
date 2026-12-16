@@ -17,6 +17,6 @@
  <n>* Internet Explorer depends on a Pragma header
   (While it worked fine for me, many people reported this problem)</n>
  <f>6551</f>
- <g>https://pear.php.net/get/HTTP_Download-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

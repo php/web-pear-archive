@@ -17,6 +17,6 @@
  <n>* Added simple support for Digest authentication.
 * Fixed phpdoc package and category definitions</n>
  <f>3020</f>
- <g>https://pear.php.net/get/File_HtAccess-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/File_HtAccess-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

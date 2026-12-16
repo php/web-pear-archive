@@ -22,6 +22,6 @@ Nulls can be rejected, ignored or handled as zero values.
  <n>Fixed problem in element selection for the calculation
 of the median. Thanks to Jeff Hoover for finding this bug.</n>
  <f>6602</f>
- <g>https://pear.php.net/get/Math_Stats-0.8.4.tgz</g>
+ <g>https://pear.php.net/get/Math_Stats-0.8.4</g>
  <x xlink:href="package.0.8.4.xml"/>
 </r>

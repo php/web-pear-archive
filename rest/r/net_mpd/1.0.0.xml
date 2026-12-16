@@ -17,6 +17,6 @@
  <da>2007-01-18 12:00:30</da>
  <n>Removed unecissary try/catch blocks. Moving to stable.</n>
  <f>8292</f>
- <g>https://pear.php.net/get/Net_MPD-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_MPD-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

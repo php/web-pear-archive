@@ -35,6 +35,6 @@
 		The LDAP-Rename command now uses this functions to deal with DN escaping issues.
 		Please note that ldap_explode_dn_escaped() is not available from Net_LDAP_Util anymore; it got superseeded by Net_LDAP_Util::ldap_explode_dn().</n>
  <f>44844</f>
- <g>https://pear.php.net/get/Net_LDAP-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

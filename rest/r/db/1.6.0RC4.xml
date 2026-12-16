@@ -66,6 +66,6 @@ This has been gradually implemented during all of the
 15quote test now works correctly for boolean types.
 (danielc)</n>
  <f>87788</f>
- <g>https://pear.php.net/get/DB-1.6.0RC4.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.0RC4</g>
  <x xlink:href="package.1.6.0RC4.xml"/>
 </r>

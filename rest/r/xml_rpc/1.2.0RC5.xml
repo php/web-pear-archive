@@ -17,6 +17,6 @@ It has support for HTTP transport, proxies and authentication.
  <da>2005-01-24 02:36:04</da>
  <n>- If $port is 443 but a protocol isn't specified in $server, assume ssl:// is the protocol.</n>
  <f>18506</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC5.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC5</g>
  <x xlink:href="package.1.2.0RC5.xml"/>
 </r>

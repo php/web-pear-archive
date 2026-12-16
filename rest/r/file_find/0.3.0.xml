@@ -20,6 +20,6 @@ directory searching, as well as a slew of other cool features. 
 * search() can now optionally match only against filename only (req #712)
 * fixes problems with directories named 0 (bug #2773)</n>
  <f>4342</f>
- <g>https://pear.php.net/get/File_Find-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_Find-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>+ fixed bug #19852: remove usage of die() in Figlet driver (cweiske)
 + fixed bug #19853: fatal error when non-existing driver is used (cweiske)</n>
  <f>14332</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.4.6.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.4.6</g>
  <x xlink:href="package.0.4.6.xml"/>
 </r>

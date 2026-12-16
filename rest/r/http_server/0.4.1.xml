@@ -20,6 +20,6 @@ Bug #2762 Request.php::_parsePath() E_ALL warning
 Bug #3116 HTTP response message does not contain CRLF
 Fixed SVN layout</n>
  <f>6999</f>
- <g>https://pear.php.net/get/HTTP_Server-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Server-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

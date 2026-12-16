@@ -20,6 +20,6 @@
 and can be used independently of the combobox, e.g. to
 use it in a GtkComboBox generated with Glade.</n>
  <f>6242</f>
- <g>https://pear.php.net/get/Gtk2_IndexedComboBox-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_IndexedComboBox-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

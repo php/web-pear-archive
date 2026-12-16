@@ -25,6 +25,6 @@ http://talks.php.net/show/UDF_Gen
 changes since 0.9.6:
 - packaging fixes</n>
  <f>28343</f>
- <g>https://pear.php.net/get/CodeGen_MySQL_UDF-0.9.7dev.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_MySQL_UDF-0.9.7dev</g>
  <x xlink:href="package.0.9.7dev.xml"/>
 </r>

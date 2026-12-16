@@ -20,6 +20,6 @@
  <n>Add Wi-FI WPA and WPA2 detection with Group Cipher, Pairwise Ciphers
 and Authentication Suites.</n>
  <f>13165</f>
- <g>https://pear.php.net/get/Net_Wifi-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Wifi-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

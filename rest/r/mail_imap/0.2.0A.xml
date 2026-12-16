@@ -32,6 +32,6 @@ found for that MIME type.  PIDs can then be supplied to getBody with
 $action = MAIL_IMAP_LITERAL_DECODE to retrieve specific parts.
 Not much testing on this release so please report bugs!</n>
  <f>15046</f>
- <g>https://pear.php.net/get/Mail_IMAP-0.2.0A.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAP-0.2.0A</g>
  <x xlink:href="package.0.2.0A.xml"/>
 </r>

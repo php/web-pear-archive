@@ -25,6 +25,6 @@ Bug #17279 Validate::email() with 'fullTLDValidation' =&gt; 'true' always return
 Bug #17947 testdate test fails if date.timezone not set
 Bug #17948 multicard test fails</n>
  <f>21668</f>
- <g>https://pear.php.net/get/Validate-0.8.5.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.5</g>
  <x xlink:href="package.0.8.5.xml"/>
 </r>

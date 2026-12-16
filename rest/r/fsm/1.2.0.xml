@@ -16,6 +16,6 @@
  <da>2003-09-30 17:37:00</da>
  <n>Fixing the call-time pass-by-reference issues with Zend Engine 2.</n>
  <f>3103</f>
- <g>https://pear.php.net/get/FSM-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/FSM-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

@@ -25,6 +25,6 @@
   #20149  - correct free for linked objects / more detailed error reporting on update error
           - fix building of autojoin when using distinct columns</n>
  <f>81873</f>
- <g>https://pear.php.net/get/DB_DataObject-1.11.3.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.11.3</g>
  <x xlink:href="package.1.11.3.xml"/>
 </r>

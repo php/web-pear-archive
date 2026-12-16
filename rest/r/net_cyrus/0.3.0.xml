@@ -17,6 +17,6 @@
  <n>* Fixed bug #1705 (yes, I copy an paste documentation from createUser!)
 * Fixed bug #1710 (missed return)</n>
  <f>5034</f>
- <g>https://pear.php.net/get/Net_Cyrus-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Cyrus-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

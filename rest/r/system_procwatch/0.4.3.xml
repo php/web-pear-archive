@@ -21,6 +21,6 @@ A simple 'ps' fake for WinNT can be found at http://dev.iworks.at/ps/ps.zip</d>
 Fixed package.xml
 SVN layout</n>
  <f>13061</f>
- <g>https://pear.php.net/get/System_ProcWatch-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/System_ProcWatch-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

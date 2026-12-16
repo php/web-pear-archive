@@ -19,6 +19,6 @@
 - Fixed bug #6729 : Veteran's Day wrong (schst)
 - minor refactorings (luckec)</n>
  <f>53925</f>
- <g>https://pear.php.net/get/Date_Holidays-0.15.2.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.15.2</g>
  <x xlink:href="package.0.15.2.xml"/>
 </r>

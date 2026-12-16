@@ -35,6 +35,6 @@
   -- Thanks to Brad Kent for the patch
 - Fixed bug #20386 : Squiz.Commenting.ClassComment.SpacingBefore thrown if first block comment</n>
  <f>412025</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.5.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.5</g>
  <x xlink:href="package.1.5.5.xml"/>
 </r>

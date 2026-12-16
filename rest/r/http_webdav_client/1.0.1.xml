@@ -25,6 +25,6 @@ Bug #14088 	fopen mode 'w' should truncate file
 Request #14089 	support of &quot;header&quot; stream context option
 Bug #17791 	Patch: Avoid deprecated ereg and split</n>
  <f>8514</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Client-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Client-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

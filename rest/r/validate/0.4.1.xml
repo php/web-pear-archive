@@ -26,6 +26,6 @@
  <n>- fixed issue when validating IBANs via a static call
 - added missing test validate_UK.php to package.xml</n>
  <f>37615</f>
- <g>https://pear.php.net/get/Validate-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

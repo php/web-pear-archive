@@ -20,6 +20,6 @@
  <da>2008-07-24 14:12:22</da>
  <n>- Fix #14150, notices due to use of =&amp; new.</n>
  <f>6631</f>
- <g>https://pear.php.net/get/MIME_Type-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/MIME_Type-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

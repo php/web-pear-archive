@@ -16,6 +16,6 @@
  <da>2004-11-29 11:07:06</da>
  <n>Fix for bug #2787 getMedia method typo</n>
  <f>5913</f>
- <g>https://pear.php.net/get/XML_NITF-1.0.1RC1.tgz</g>
+ <g>https://pear.php.net/get/XML_NITF-1.0.1RC1</g>
  <x xlink:href="package.1.0.1RC1.xml"/>
 </r>

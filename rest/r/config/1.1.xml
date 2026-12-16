@@ -20,6 +20,6 @@ This package is not intended for reading configuration data only, but for editin
  <n>Fix bug in toArray().
 Thanks to Mark Polsen for noticing it.</n>
  <f>9447</f>
- <g>https://pear.php.net/get/Config-1.1.tgz</g>
+ <g>https://pear.php.net/get/Config-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

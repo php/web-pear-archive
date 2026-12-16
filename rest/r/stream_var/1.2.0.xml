@@ -23,6 +23,6 @@
 * Bug #20993: Note about glob() not working [cweiske]
 * Add unit tests [cweiske]</n>
  <f>6602</f>
- <g>https://pear.php.net/get/Stream_Var-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Stream_Var-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

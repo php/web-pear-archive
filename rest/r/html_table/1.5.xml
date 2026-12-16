@@ -23,6 +23,6 @@
  <n>* Added support for line endings and tabs set in HTML_Common (Klaus Guenther)
 * Requires HTML_Common 1.2 or higher</n>
  <f>6276</f>
- <g>https://pear.php.net/get/HTML_Table-1.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.5</g>
  <x xlink:href="package.1.5.xml"/>
 </r>

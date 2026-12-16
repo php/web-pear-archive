@@ -17,6 +17,6 @@
  <da>2007-03-05 11:57:58</da>
  <n>Update installation phars to PEAR 1.5.1</n>
  <f>1157639</f>
- <g>https://pear.php.net/get/pearweb_phars-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

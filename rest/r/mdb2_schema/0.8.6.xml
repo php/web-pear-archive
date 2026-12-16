@@ -55,6 +55,6 @@ open todo items:
 - PKs as constraints, not indices
 - Creation of constraints only after all tables have been created/updated to avoid invalid references.</n>
  <f>79516</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.8.6.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.8.6</g>
  <x xlink:href="package.0.8.6.xml"/>
 </r>

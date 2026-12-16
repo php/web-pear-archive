@@ -24,6 +24,6 @@ Add possibility to add custom arguments to gpg commands.
 Add option to choose compression algorithm.
 Compatibility with phpunit &gt;= 6.0.</n>
  <f>346390</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.4.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.4</g>
  <x xlink:href="package.1.6.4.xml"/>
 </r>

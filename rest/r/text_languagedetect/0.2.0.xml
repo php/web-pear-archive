@@ -22,6 +22,6 @@
 * Fix: mb_convert_encoding() now used correctly
 * Fix: basic case-folding for Cyrillic alphabet implemented</n>
  <f>119677</f>
- <g>https://pear.php.net/get/Text_LanguageDetect-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Text_LanguageDetect-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

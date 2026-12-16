@@ -27,6 +27,6 @@
 - tel renamed to phoneNumber to confirm to the Validate standard
 - faster regexp for the postal code</n>
  <f>5588</f>
- <g>https://pear.php.net/get/Validate_UK-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Validate_UK-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

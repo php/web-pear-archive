@@ -19,6 +19,6 @@
  <da>2007-09-17 06:36:22</da>
  <n>more stabelizing fixes towars release quality</n>
  <f>11723</f>
- <g>https://pear.php.net/get/CodeGen_MySQL-0.9.1dev.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_MySQL-0.9.1dev</g>
  <x xlink:href="package.0.9.1dev.xml"/>
 </r>

@@ -28,6 +28,6 @@ Xhtml renderer:
 Xhtml and Latex renderers:
 * Render enumeration type a, A, i, or I in lists</n>
  <f>62992</f>
- <g>https://pear.php.net/get/Text_Wiki-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

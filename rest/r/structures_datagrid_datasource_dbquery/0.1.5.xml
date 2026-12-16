@@ -17,6 +17,6 @@ SQL query.</d>
  <n>- Bug #9871: regex fix for correctly removing the LIMIT statement 
   (thanks Michael Mauch, michael dot mauch at gmx dot de)</n>
  <f>4561</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

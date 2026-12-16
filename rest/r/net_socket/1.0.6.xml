@@ -21,6 +21,6 @@ byte-order ip addresses).
 - Chunk socket writes on Windows by default, or if explicitly specified (Bug #980)
 - Don't run any $addr with a '/' in it through gethostbyname() (Bug #3372)</n>
  <f>4623</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

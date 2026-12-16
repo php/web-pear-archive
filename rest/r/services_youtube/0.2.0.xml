@@ -16,6 +16,6 @@
  <n>- Added errorHandlerCallback in Services_YouTube_Exception class.
 - Added set_error_hander in sendRequest method.</n>
  <f>153100</f>
- <g>https://pear.php.net/get/Services_YouTube-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_YouTube-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

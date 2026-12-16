@@ -58,6 +58,6 @@ FINAL NOTE:
 + Added I18Nv2_AreaCode class (CommonList of international area codes)
 + Added I18Nv2_Charset class (common and not so common charsets and aliases)</n>
  <f>156132</f>
- <g>https://pear.php.net/get/I18Nv2-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

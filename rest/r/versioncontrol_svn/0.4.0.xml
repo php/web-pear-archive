@@ -58,6 +58,6 @@ VersionControl_SVN is tested against Subversion 1.6.3</d>
  * Implement Feature #18028: Better support for --ignore-externals option [mrook]
  * Implement Feature #18623: Add xml output switch [mrook]</n>
  <f>40187</f>
- <g>https://pear.php.net/get/VersionControl_SVN-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_SVN-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

@@ -18,6 +18,6 @@
  <n>-Replaced Xtea with ArcFour for the encryption routines
         -fixed db connection exception</n>
  <f>17706</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

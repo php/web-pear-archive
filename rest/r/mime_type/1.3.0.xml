@@ -23,6 +23,6 @@
 - Fix bug #17969: Fall back to next method after file command error
 - Single detection methods may be disabled</n>
  <f>12591</f>
- <g>https://pear.php.net/get/MIME_Type-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/MIME_Type-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

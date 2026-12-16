@@ -19,6 +19,6 @@
  <da>2006-04-13 17:06:11</da>
  <n>Fix in prefDialog() for state comparisons. Was comparing most states to alpha.</n>
  <f>5951</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Gtk2-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Gtk2-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

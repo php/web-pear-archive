@@ -15,6 +15,6 @@
  <da>2014-05-19 09:00:35</da>
  <n>* Fix bug #19236: Wrong parameters for Exception</n>
  <f>14731</f>
- <g>https://pear.php.net/get/Services_Yadis-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

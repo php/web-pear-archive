@@ -21,6 +21,6 @@ NOT provide codecs for these formats.</d>
 * Provide access to stream offset time
 * Optimised memory usage, should now be able to process arbitrarily large files</n>
  <f>15961</f>
- <g>https://pear.php.net/get/File_Ogg-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/File_Ogg-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

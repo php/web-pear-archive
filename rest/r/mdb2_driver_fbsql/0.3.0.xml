@@ -141,6 +141,6 @@ note:
 open todo items:
 - ensure that all primary/unique/foreign key handling is only in the constraint methods</n>
  <f>22697</f>
- <g>https://pear.php.net/get/MDB2_Driver_fbsql-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_fbsql-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

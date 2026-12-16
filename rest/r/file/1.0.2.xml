@@ -18,6 +18,6 @@
  <da>2002-05-26 16:13:00</da>
  <n>Revert to mode specification instead of using _checkAppend() function</n>
  <f>8559</f>
- <g>https://pear.php.net/get/File-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/File-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

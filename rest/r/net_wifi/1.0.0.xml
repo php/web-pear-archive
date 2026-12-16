@@ -26,6 +26,6 @@
 - Switch to LGPL license
 - PHPUnit3 + AllTests.php for better automatic testing</n>
  <f>10181</f>
- <g>https://pear.php.net/get/Net_Wifi-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Wifi-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

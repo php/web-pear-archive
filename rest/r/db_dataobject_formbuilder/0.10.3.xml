@@ -21,6 +21,6 @@ Re-added support for requiredRuleMessage (bug 2719) Thanks to pavel dot kunc at 
 
 If you are upgrading from a pre-0.10.0 version, read the 0.10.0 release notes!</n>
  <f>29893</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.10.3.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.10.3</g>
  <x xlink:href="package.0.10.3.xml"/>
 </r>

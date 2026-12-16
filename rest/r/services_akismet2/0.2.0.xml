@@ -24,6 +24,6 @@ This package is derived from the miPHP Akismet class written by Bret Kuhns for u
 * API doc cleanups.
 * Update unit tests to use mock HTTP objects.</n>
  <f>10411</f>
- <g>https://pear.php.net/get/Services_Akismet2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Akismet2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -18,6 +18,6 @@
  <da>2009-07-13 10:12:14</da>
  <n>Fixed RSS feed reader to use content:encoded</n>
  <f>58074</f>
- <g>https://pear.php.net/get/pearweb_index-1.21.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_index-1.21.1</g>
  <x xlink:href="package.1.21.1.xml"/>
 </r>

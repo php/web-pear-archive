@@ -24,6 +24,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
 - fixed bug #170 (RDF examples produce incorrect code)
 - added new options to XML_Serializer: attributesArray and contentName to match XML_Unserializer</n>
  <f>12849</f>
- <g>https://pear.php.net/get/XML_Serializer-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

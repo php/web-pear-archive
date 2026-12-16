@@ -26,6 +26,6 @@ Furthermore its now possible to split the parser from the handler object, so you
 XML_Parser_Simple:
 - added new class XML_Parser_Simple that provides a stack for the elements so the user only needs to implement one method to handle the tag and cdata.</n>
  <f>10125</f>
- <g>https://pear.php.net/get/XML_Parser-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

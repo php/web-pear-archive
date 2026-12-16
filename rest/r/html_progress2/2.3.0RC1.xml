@@ -40,6 +40,6 @@ or PEAR bug tracker) all problem/bug found.
 - file upload support with HTML_AJAX and multiple backend
 (PHP5 and APC,  PHP5 and uploadprogress extension, PHP 4 patch)</n>
  <f>486488</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.3.0RC1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.3.0RC1</g>
  <x xlink:href="package.2.3.0RC1.xml"/>
 </r>

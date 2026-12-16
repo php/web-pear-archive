@@ -25,6 +25,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
 Unserializer:
 - added encoding option (thanks to mc[at]glouglou[dot]net)</n>
  <f>13770</f>
- <g>https://pear.php.net/get/XML_Serializer-0.12.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.12.0</g>
  <x xlink:href="package.0.12.0.xml"/>
 </r>

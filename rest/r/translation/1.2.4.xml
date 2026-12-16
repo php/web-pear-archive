@@ -17,6 +17,6 @@
  <n>The version 1.2.4 is bugfix:
 - when trying to use the custom table or column name for avalable languages - the class did not used the specified variables</n>
  <f>9597</f>
- <g>https://pear.php.net/get/Translation-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/Translation-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

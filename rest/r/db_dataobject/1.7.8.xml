@@ -28,6 +28,6 @@
 #3783 - count('distinct') builds the query distinct [primary_key], should help in some situations
         using joinAdd + group By etc.</n>
  <f>49678</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.8.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.8</g>
  <x xlink:href="package.1.7.8.xml"/>
 </r>

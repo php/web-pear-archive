@@ -17,6 +17,6 @@
 * Added lists and trends support from http://blog.cheki.net/archives/1618
 * Added generatePackage.php for easy package.xml management</n>
  <f>60010</f>
- <g>https://pear.php.net/get/Services_Twitter-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

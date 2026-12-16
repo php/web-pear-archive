@@ -76,6 +76,6 @@ Made adjustments so mysql and mysqli pass
 transactions and foreign key tests.
 (danielc)</n>
  <f>91802</f>
- <g>https://pear.php.net/get/DB-1.6.3.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.3</g>
  <x xlink:href="package.1.6.3.xml"/>
 </r>

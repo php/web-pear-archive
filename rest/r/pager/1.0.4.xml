@@ -21,6 +21,6 @@ to it.
  <n>Changed getCurrentPage() to getCurrentPageID() and
 added getNextPageID() and getPreviousPageID()</n>
  <f>3789</f>
- <g>https://pear.php.net/get/Pager-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Pager-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

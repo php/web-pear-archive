@@ -24,6 +24,6 @@ Restructed packet
 PHP 5.3 errors fixed (Bug #15892)
 QA Release</n>
  <f>42418</f>
- <g>https://pear.php.net/get/Net_IDNA-0.7.3.tgz</g>
+ <g>https://pear.php.net/get/Net_IDNA-0.7.3</g>
  <x xlink:href="package.0.7.3.xml"/>
 </r>

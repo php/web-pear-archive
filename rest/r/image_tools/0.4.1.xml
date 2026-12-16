@@ -17,6 +17,6 @@ Available extensions are Border, Marquee, Mask, Swap and Thumbnail.</d>
  <n>* Fixed bug #9431: Image_Tools::factory() $this variable conflict
 * Switched the license to BSD License</n>
  <f>16296</f>
- <g>https://pear.php.net/get/Image_Tools-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Tools-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

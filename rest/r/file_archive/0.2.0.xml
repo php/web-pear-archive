@@ -21,6 +21,6 @@ You can write to file(s), send mails with files attached, or create tar, gz or z
 + Change the toArchive function to detect the compression format using the extension of the file
   (Warning: this is not backward compatible since the order of the arguments have changed)</n>
  <f>33001</f>
- <g>https://pear.php.net/get/File_Archive-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

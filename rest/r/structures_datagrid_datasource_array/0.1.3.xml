@@ -23,6 +23,6 @@ base package for some other DataSource drivers like CSV or XML.</d>
 The new option and the bug fix also affect the following DataSource drivers:
 CSV, DB (not DBQuery!), Excel, RSS, XML</n>
  <f>3622</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

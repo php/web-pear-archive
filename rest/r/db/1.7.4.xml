@@ -50,6 +50,6 @@ DB is compatible with both PHP 4 and PHP 5.
  <n>mssql:
 * Fix tableInfo() so flags are returned.  Bug 3691.</n>
  <f>126502</f>
- <g>https://pear.php.net/get/DB-1.7.4.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.4</g>
  <x xlink:href="package.1.7.4.xml"/>
 </r>

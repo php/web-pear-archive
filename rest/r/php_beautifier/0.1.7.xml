@@ -20,6 +20,6 @@ first file and not the rest of the files.
 - Bug fix [#4931]: Switch again! empty case before a  default statement breaks the indentation
 -</n>
  <f>40477</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.7.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.7</g>
  <x xlink:href="package.0.1.7.xml"/>
 </r>

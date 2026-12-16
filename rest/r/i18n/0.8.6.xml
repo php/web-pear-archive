@@ -26,6 +26,6 @@ Localizing Numbers, DateTime and currency is also implemented.
 * fixed July misspelling
 + da_DK by Tommy Ipsen</n>
  <f>33383</f>
- <g>https://pear.php.net/get/I18N-0.8.6.tgz</g>
+ <g>https://pear.php.net/get/I18N-0.8.6</g>
  <x xlink:href="package.0.8.6.xml"/>
 </r>

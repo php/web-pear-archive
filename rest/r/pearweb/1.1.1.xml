@@ -23,6 +23,6 @@
 * fix Bug #9134: Bugtracker suggests PECL bugs
 * fix Bug #9205: URL needs to be escaped in &quot;quick fix&quot; text</n>
  <f>2475515</f>
- <g>https://pear.php.net/get/pearweb-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

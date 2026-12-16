@@ -16,6 +16,6 @@
  <da>2004-07-11 13:05:09</da>
  <n>* Skipped 0.19 and 0.20 version numbers, internal releases only</n>
  <f>25472</f>
- <g>https://pear.php.net/get/DB_Table-0.21.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-0.21</g>
  <x xlink:href="package.0.21.xml"/>
 </r>

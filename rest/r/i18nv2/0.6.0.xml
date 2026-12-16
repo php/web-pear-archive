@@ -30,6 +30,6 @@ Just browse the CVS sources at http://cvs.php.net/cvs.php/pear/I18Nv2 and see if
 * Fixed a typo in I18Nv2_DecoratedList_HtmlSelect (parse error)
 * Fixed key case handling in I18Nv2_Country and I18Nv2_Language</n>
  <f>140919</f>
- <g>https://pear.php.net/get/I18Nv2-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

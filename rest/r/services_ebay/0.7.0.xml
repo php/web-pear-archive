@@ -24,6 +24,6 @@ Other changes:
 - added Services_Ebay_API_Exception,
 - added Services_Ebay_Model_Item::Add()</n>
  <f>34440</f>
- <g>https://pear.php.net/get/Services_Ebay-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Ebay-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

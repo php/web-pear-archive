@@ -27,6 +27,6 @@ Fixed more PinEntry issues on composer installations.
 
 Additionally this release adds possibility to use external debug handler.</n>
  <f>344152</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

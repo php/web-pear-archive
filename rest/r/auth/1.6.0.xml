@@ -47,6 +47,6 @@ the login data:
 * Fixed Doc Bug #12156: Correction to doc page for Auth::setSessionName() by
   Adam Harvey (aharvey)</n>
  <f>55849</f>
- <g>https://pear.php.net/get/Auth-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

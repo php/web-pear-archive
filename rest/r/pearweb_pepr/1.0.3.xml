@@ -19,6 +19,6 @@
 - Fix bug #16410: Rejected PEPr proposals should not steal names [clockwerx]
 - Dropped restrictions around &quot;the same user must be the re-proposer&quot; [clockwerx]</n>
  <f>27969</f>
- <g>https://pear.php.net/get/pearweb_pepr-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb_pepr-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

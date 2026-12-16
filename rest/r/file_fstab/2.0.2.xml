@@ -23,6 +23,6 @@ Features:
  <n>- Fix error constants. (Bug #4414)
 - Update to use new header comment blocks.</n>
  <f>6406</f>
- <g>https://pear.php.net/get/File_Fstab-2.0.2.tgz</g>
+ <g>https://pear.php.net/get/File_Fstab-2.0.2</g>
  <x xlink:href="package.2.0.2.xml"/>
 </r>

@@ -111,6 +111,6 @@ ibase_rollback() doesn't accept it.  (danielc)
 - sqlite:
 Set $dsn property when connecting.  (danielc)</n>
  <f>89660</f>
- <g>https://pear.php.net/get/DB-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

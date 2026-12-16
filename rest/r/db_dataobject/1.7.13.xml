@@ -23,6 +23,6 @@
  <n>Minor Bugfix release
 #3943 - postgres booleans broke again due to last fix for mysqli.</n>
  <f>49474</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.13.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.13</g>
  <x xlink:href="package.1.7.13.xml"/>
 </r>

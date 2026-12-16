@@ -17,6 +17,6 @@
  <da>2006-02-02 06:59:10</da>
  <n>* Fix generated proxy code (rsky0711 at gmail dot com, Bug 6505).</n>
  <f>70544</f>
- <g>https://pear.php.net/get/SOAP-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

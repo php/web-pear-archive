@@ -29,6 +29,6 @@ the prototypes into fully-featured forms, and you can take control at any stage 
 - Fixed a bug in getSelectOptions() that occured if the linked field was NULL
 - Fixed a bug with tables containing integer fields but having no entry in the links.ini (thanks to Fabien Franzen for reporting it)</n>
  <f>8057</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

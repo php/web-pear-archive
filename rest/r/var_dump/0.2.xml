@@ -21,6 +21,6 @@
 - added an hybrid display mode which produces a Text output formated for Html display (between 'pre' tags)
 - added a missing '// }}}' around _generateFontTags().</n>
  <f>6830</f>
- <g>https://pear.php.net/get/Var_Dump-0.2.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

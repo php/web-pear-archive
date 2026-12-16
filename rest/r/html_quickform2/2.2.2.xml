@@ -36,6 +36,6 @@
  <n>* Incorrect option name used in HTML_QuickForm2_Element_Script::__toString()
   Thanks to Julian Striegl (striegljulian at gmail dot com) for reporting</n>
  <f>177684</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.2.2</g>
  <x xlink:href="package.2.2.2.xml"/>
 </r>

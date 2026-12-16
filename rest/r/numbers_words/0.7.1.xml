@@ -37,6 +37,6 @@ The following languages are supported:
  <da>2004-05-25 03:12:39</da>
  <n>Small bug fix (use toWords instead of towords) for PHP version 5.</n>
  <f>33545</f>
- <g>https://pear.php.net/get/Numbers_Words-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

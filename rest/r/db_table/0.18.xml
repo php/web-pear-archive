@@ -19,6 +19,6 @@
 * DB_Table_QuickForm now has better default support for unrecognized rules (thanks Moritz Heidkamp)
 * Fixed 'static' element in DB_Table_QuickForm, now correctly displays label and value</n>
  <f>19150</f>
- <g>https://pear.php.net/get/DB_Table-0.18.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-0.18</g>
  <x xlink:href="package.0.18.xml"/>
 </r>

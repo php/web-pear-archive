@@ -20,6 +20,6 @@ loaded. Bz2 compression is also supported with the bz2 extension loaded.</d>
 * Drop support for PHP 4
 * Add visibility declarations to methods and properties</n>
  <f>20018</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

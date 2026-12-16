@@ -20,6 +20,6 @@
  * Fix bug 11370: img don't like '='
  * Fix bug 11400: Lists start with an empty listitem</n>
  <f>15922</f>
- <g>https://pear.php.net/get/HTML_BBCodeParser-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_BBCodeParser-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

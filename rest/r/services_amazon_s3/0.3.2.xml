@@ -26,6 +26,6 @@ Features:
  <n>* Fixed Bug #18292 - Bad variable name httpOptions in Steam class.
  * Fixed Bug #17042 - eTag should not have quotation marks stripped.</n>
  <f>30572</f>
- <g>https://pear.php.net/get/Services_Amazon_S3-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_S3-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

@@ -23,6 +23,6 @@
 *Added patch from John Luxford to parse single quoted attributes
 *Modified State_Machine to be a simple variable store</n>
  <f>9519</f>
- <g>https://pear.php.net/get/XML_HTMLSax-0.9.0rc2.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax-0.9.0rc2</g>
  <x xlink:href="package.0.9.0rc2.xml"/>
 </r>

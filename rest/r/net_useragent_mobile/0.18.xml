@@ -23,6 +23,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Added support for EZweb's A5502K, A5405SA, A1402S.
 - Some fixes related to PHP5 issues.</n>
  <f>23101</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.18.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.18</g>
  <x xlink:href="package.0.18.xml"/>
 </r>

@@ -57,6 +57,6 @@ API changes:
 - MDB::assertExtension was dropped in favor of PEAR::loadExtension
 - MDB::loadFile was added to load additional files (from now on only MDB.php will be included directly)</n>
  <f>151969</f>
- <g>https://pear.php.net/get/MDB-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

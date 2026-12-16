@@ -17,6 +17,6 @@
  <da>2006-04-03 17:07:03</da>
  <n>- added method Date_Holidays::factoryISO3166() that allows to create drivers by a given ISO3166 code, this was request #6944 (luckec)</n>
  <f>54864</f>
- <g>https://pear.php.net/get/Date_Holidays-0.16.0.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.16.0</g>
  <x xlink:href="package.0.16.0.xml"/>
 </r>

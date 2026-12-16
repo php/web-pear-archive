@@ -16,6 +16,6 @@
  <da>2004-06-06 20:34:30</da>
  <n>* Fixed bug 1564 (&quot;insertRule() doesn't work when second argument is supplied&quot;)</n>
  <f>29619</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19.1</g>
  <x xlink:href="package.0.19.1.xml"/>
 </r>

@@ -16,6 +16,6 @@ short and long options.</d>
  <da>2010-12-11 21:23:41</da>
  <n>* Implement Request #13140: [PATCH] to skip unknown parameters. [patch by rquadling, improved on by dufuz]</n>
  <f>4408</f>
- <g>https://pear.php.net/get/Console_Getopt-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

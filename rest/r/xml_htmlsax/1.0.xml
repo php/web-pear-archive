@@ -23,6 +23,6 @@
 * XML_HTMLSax.php includes Attributes_Parser.php and State_Machine.php
   using require_once()</n>
  <f>9588</f>
- <g>https://pear.php.net/get/XML_HTMLSax-1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

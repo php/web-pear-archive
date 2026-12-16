@@ -33,6 +33,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 ### Net_UserAgent_Mobile_DoCoMoDisplayMap ###
 - Added support for SH903i, P903i.</n>
  <f>30778</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.29.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.29.0</g>
  <x xlink:href="package.0.29.0.xml"/>
 </r>

@@ -30,6 +30,6 @@ Implemented Features:
  * Implement Feature #12466: Build parameters validation [alec]
  * Implement Feature #17175: Content-Description support for attachments [alec]</n>
  <f>30498</f>
- <g>https://pear.php.net/get/Mail_Mime-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

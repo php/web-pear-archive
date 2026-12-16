@@ -30,6 +30,6 @@
 - simplified _execute() code
 - Warning: there are some stability issues</n>
  <f>15425</f>
- <g>https://pear.php.net/get/MDB2_Driver_oci8-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_oci8-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

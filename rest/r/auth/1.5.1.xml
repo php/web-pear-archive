@@ -36,6 +36,6 @@ the login data:
 * Fixed Bug #10125: Auth_Container_LDAP::fetchData only fetching attributes for
   first entry.</n>
  <f>54156</f>
- <g>https://pear.php.net/get/Auth-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

@@ -25,6 +25,6 @@ There are several advantages in using Testing_DocTest:
  <da>2013-01-17 10:03:12</da>
  <n>* implemented tmplCode flag and template commandline for framework integration</n>
  <f>20149</f>
- <g>https://pear.php.net/get/Testing_DocTest-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Testing_DocTest-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

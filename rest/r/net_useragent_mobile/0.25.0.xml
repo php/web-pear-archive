@@ -24,6 +24,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Added code to get the vendor code of 'V301SH', 'V301T', etc in Vodafone.php. (Bug #5124)
 - Fixed 'Undefined offset' error in Vodafone.php.</n>
  <f>29409</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.25.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.25.0</g>
  <x xlink:href="package.0.25.0.xml"/>
 </r>

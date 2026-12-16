@@ -17,6 +17,6 @@
  <n>* Fix bug #14681: Security issue due to seeding random number generator
 * Use package.xml v2</n>
  <f>29784</f>
- <g>https://pear.php.net/get/XML_Transformer-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

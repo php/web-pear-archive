@@ -26,6 +26,6 @@ to convert date strings between Gregorian and Human calendar formats.
   (aashley at optimiser dot com)
   See http://www.w3.org/TR/2004/PER-xmlschema-2-20040318/#dateTime</n>
  <f>42048</f>
- <g>https://pear.php.net/get/Date-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Date-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

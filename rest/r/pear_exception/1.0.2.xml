@@ -15,6 +15,6 @@
  <da>2021-03-21 11:47:25</da>
  <n>* PR #11:  Fixes PHP warning for 8.1+</n>
  <f>5458</f>
- <g>https://pear.php.net/get/PEAR_Exception-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Exception-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

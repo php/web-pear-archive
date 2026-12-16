@@ -29,6 +29,6 @@
 - Fixed bug #2665 : PSR12.Files.ImportStatement should not apply to traits
 - Fixed bug #2673 : PSR12.Traits.UseDeclaration does not allow comments or blank lines between use statements</n>
  <f>676422</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.2</g>
  <x xlink:href="package.3.5.2.xml"/>
 </r>

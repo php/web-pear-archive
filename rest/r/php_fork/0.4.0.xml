@@ -38,6 +38,6 @@ Only runs on *NIX systems, because Windows lacks of the pcntl ext.
  <n>Bumped PHP minimum to 5.0.0
 PR #3 Renamed constructors to __construct</n>
  <f>13119</f>
- <g>https://pear.php.net/get/PHP_Fork-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Fork-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

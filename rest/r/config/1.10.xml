@@ -29,6 +29,6 @@
 * Fix possible warning if text is empty in .ini commented (Dean Urmson)
 * Small speed optimizations</n>
  <f>17511</f>
- <g>https://pear.php.net/get/Config-1.10.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10</g>
  <x xlink:href="package.1.10.xml"/>
 </r>

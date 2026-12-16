@@ -26,6 +26,6 @@ Bug #14557	bz2 is optional, not required
 
 Request #6631	Host some tutorials on pearweb</n>
  <f>62598</f>
- <g>https://pear.php.net/get/File_Archive-1.5.5.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.5.5</g>
  <x xlink:href="package.1.5.5.xml"/>
 </r>

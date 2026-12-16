@@ -17,6 +17,6 @@ language negotiation or HTTP redirection.</d>
  <da>2013-10-07 21:54:45</da>
  <n>- Support RFC 5988 (Web Linking) via new parseLinks() method</n>
  <f>12870</f>
- <g>https://pear.php.net/get/HTTP2-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP2-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

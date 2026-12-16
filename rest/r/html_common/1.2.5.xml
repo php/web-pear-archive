@@ -19,6 +19,6 @@
  <n>Whitespace is no longer trimmed from quoted attribute values in 
 _parseAttribute() method (bug #15787)</n>
  <f>4585</f>
- <g>https://pear.php.net/get/HTML_Common-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

@@ -54,6 +54,6 @@ Bug #17794 Patch: avoiding split in es_MX file	ifeghali
 Bug #18501 incorrect declaration of toWords() in lang.fr.php	kouber
 Bug #19013 remove error_reporting (for PEAR QA team)	ifeghali</n>
  <f>56651</f>
- <g>https://pear.php.net/get/Numbers_Words-0.16.3.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.16.3</g>
  <x xlink:href="package.0.16.3.xml"/>
 </r>

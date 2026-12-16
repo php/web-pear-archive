@@ -15,6 +15,6 @@
  <da>2007-01-23 05:52:42</da>
  <n>* Fix parse error in Disco.php (Bug #9923).</n>
  <f>70965</f>
- <g>https://pear.php.net/get/SOAP-0.10.1.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.10.1</g>
  <x xlink:href="package.0.10.1.xml"/>
 </r>

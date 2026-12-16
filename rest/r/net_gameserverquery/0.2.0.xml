@@ -22,6 +22,6 @@ Supports simultaneous querying of servers, so many servers can be queried relati
 The class now fetches all data from game servers, including rules, status, players and ping.
 Many protocols have been implemented, but still alpha quality.</n>
  <f>15175</f>
- <g>https://pear.php.net/get/Net_GameServerQuery-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_GameServerQuery-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

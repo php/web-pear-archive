@@ -16,6 +16,6 @@
  <da>2004-07-25 15:27:11</da>
  <n>- fixed bug #1972 (script runs in endless loop)</n>
  <f>8990</f>
- <g>https://pear.php.net/get/Net_Server-0.11.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-0.11.5</g>
  <x xlink:href="package.0.11.5.xml"/>
 </r>

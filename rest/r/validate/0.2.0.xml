@@ -27,6 +27,6 @@
 - cpf (Cadastro de Pessoa Física)
 - cnpj (Cadastro Nacional de Pessoa Jurídica)</n>
  <f>11159</f>
- <g>https://pear.php.net/get/Validate-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

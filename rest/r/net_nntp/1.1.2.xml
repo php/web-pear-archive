@@ -16,6 +16,6 @@
  <da>2005-05-20 08:42:56</da>
  <n>- Three new Net_NNTP_Client methods: getArticle(), getHeader() and getBody() - stripped down versions from the v1.2 releases (no default return classes).</n>
  <f>13799</f>
- <g>https://pear.php.net/get/Net_NNTP-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

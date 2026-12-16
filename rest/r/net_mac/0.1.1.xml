@@ -15,6 +15,6 @@
  <da>2007-01-04 11:57:38</da>
  <n>* Updated inline documentation for coding standards as well as to fix a bug when inline documentation was generated with PhpDocumentor.</n>
  <f>4880</f>
- <g>https://pear.php.net/get/Net_MAC-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Net_MAC-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -29,6 +29,6 @@ PHP_UML:
  <da>2010-03-19 22:26:29</da>
  <n>* Bug fix release that prevents crashes when parsing incorrect PHP class names</n>
  <f>503404</f>
- <g>https://pear.php.net/get/PHP_UML-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

@@ -23,6 +23,6 @@ Improved error handling when attributes empty
 Fixed loading of sample files in regression tests
 Implemented hasKey method for basic checking of whether an element exists</n>
  <f>74300</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

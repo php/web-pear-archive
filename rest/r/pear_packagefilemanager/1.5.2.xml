@@ -35,6 +35,6 @@ PEAR_PackageFileManager is fully unit tested.
  <n>Bugfix release
 * fix notice if simpleoutput is used, and there are no subdirectories</n>
  <f>46832</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

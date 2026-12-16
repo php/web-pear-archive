@@ -20,6 +20,6 @@ Fixes:
 * Fixed _array2date() notices (bug #14079)
 * Made unit tests skip instead of fail when configuration isn't present</n>
  <f>68183</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

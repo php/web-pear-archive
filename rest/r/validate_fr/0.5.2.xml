@@ -23,6 +23,6 @@
  <da>2006-04-18 13:10:18</da>
  <n>- bug #7389, DOM/TOM and some regions are not recognized</n>
  <f>5617</f>
- <g>https://pear.php.net/get/Validate_FR-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Validate_FR-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

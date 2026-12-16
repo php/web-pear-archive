@@ -33,6 +33,6 @@ fix unclear error message in put()
 up required PEAR Installer dependency to 1.5.0RC1 because of bug
 fixed in that version</n>
  <f>8331</f>
- <g>https://pear.php.net/get/PEAR_RemoteInstaller-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_RemoteInstaller-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

@@ -17,6 +17,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
  <da>2009-08-18 18:14:02</da>
  <n>* Change license in empty-value-struct.php from PHP 3.0 to 3.01.</n>
  <f>32073</f>
- <g>https://pear.php.net/get/XML_RPC-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

@@ -17,6 +17,6 @@ PEAR::Spreadsheet_Excel_Writer.</d>
  <n>- added new option 'version' for setting the BIFF version of the generated
   Excel file</n>
  <f>4894</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XLS-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XLS-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

@@ -19,6 +19,6 @@
 -fixed hardcoded tmp dir (Herman Kuiper).
 -fixed pass by reference warning (Herman Kuiper).</n>
  <f>8353</f>
- <g>https://pear.php.net/get/OLE-0.4.tgz</g>
+ <g>https://pear.php.net/get/OLE-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

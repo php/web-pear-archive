@@ -16,6 +16,6 @@
  <da>2002-07-24 06:07:00</da>
  <n>Introducing a set of PEAR_LOG_* constants to combat the fact that the syslog LOG_* constants are not unique under Windows.</n>
  <f>7145</f>
- <g>https://pear.php.net/get/Log-1.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.2</g>
  <x xlink:href="package.1.2.xml"/>
 </r>

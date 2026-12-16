@@ -16,6 +16,6 @@
  <da>2002-10-06 05:09:00</da>
  <n>Fix: match() and define() support multi-part words. -- Thanks Xing Li.</n>
  <f>4852</f>
- <g>https://pear.php.net/get/Net_Dict-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Dict-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

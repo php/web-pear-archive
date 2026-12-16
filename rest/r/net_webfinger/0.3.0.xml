@@ -24,6 +24,6 @@ to RFC 6415 (host-meta + lrdd).</d>
  <n>- Support draft-ietf-appsawg-webfinger-13
 - Nearly complete rework of the code</n>
  <f>11933</f>
- <g>https://pear.php.net/get/Net_WebFinger-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_WebFinger-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

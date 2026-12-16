@@ -16,6 +16,6 @@
  <da>2011-02-25 22:06:35</da>
  <n>- Fix bug #18157: Root home directory not recognized correctly [afshin]</n>
  <f>8688</f>
- <g>https://pear.php.net/get/System_Folders-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/System_Folders-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

@@ -34,6 +34,6 @@ Major features:
   for PDO and PEAR MDB2 will therefore work out of the box
 - XML_Query2XML now comes with 1084 phpt unit tests</n>
  <f>298702</f>
- <g>https://pear.php.net/get/XML_Query2XML-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

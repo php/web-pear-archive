@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
  * Bug #7561: _encodeQuotedPrintable() with mbstring function overloading broken in 1.6.0RC1  [alec]
  * Fixed quoted-printable encoding of characters with ord(char) &lt; 10 [alec]</n>
  <f>29409</f>
- <g>https://pear.php.net/get/Mail_Mime-1.6.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.6.0RC2</g>
  <x xlink:href="package.1.6.0RC2.xml"/>
 </r>

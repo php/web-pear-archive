@@ -25,6 +25,6 @@ For auto filling of data and such then check out http://pear.php.net/package/HTM
 setAttributes() added a second column to the table because of a wrong reference
 (thanks to Leonid, coder at darkk dot net dot ru)</n>
  <f>14018</f>
- <g>https://pear.php.net/get/HTML_Table-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

@@ -69,6 +69,6 @@ open todo items:
   disabled behaves as expected
 - handle implicit commits (like for DDL) in any affected driver (mysql, sqlite..)</n>
  <f>99785</f>
- <g>https://pear.php.net/get/MDB2-2.2.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.2.2</g>
  <x xlink:href="package.2.2.2.xml"/>
 </r>

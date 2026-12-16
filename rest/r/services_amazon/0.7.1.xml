@@ -31,6 +31,6 @@ Services_AmazonECS4 (AmazonECS4.php):
 * Implemented Req #10687: set array for SimilarityLookup
 * Implemented Req #12677: Proxy support</n>
  <f>18046</f>
- <g>https://pear.php.net/get/Services_Amazon-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

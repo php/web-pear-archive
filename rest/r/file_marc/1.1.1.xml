@@ -19,6 +19,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
   * Add MARC-in-JSON serialization fix for subfield 0 json_encode() limitation
     (thanks to Bill Dueber for reporting the bug)</n>
  <f>94089</f>
- <g>https://pear.php.net/get/File_MARC-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

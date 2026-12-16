@@ -52,6 +52,6 @@ The following languages are supported:
 * New feature added:
 - #7339 new Numbers_Words::getLocales() method is available (Thanks to Bertrand Gugger).</n>
  <f>44854</f>
- <g>https://pear.php.net/get/Numbers_Words-0.15.0.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.15.0</g>
  <x xlink:href="package.0.15.0.xml"/>
 </r>

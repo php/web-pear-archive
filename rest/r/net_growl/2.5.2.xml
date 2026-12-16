@@ -24,6 +24,6 @@ from your PHP application through network communication using UDP.</d>
 Bug fixes:
 - prevent bad icon display with new default version v2 (encoding changed)</n>
  <f>363282</f>
- <g>https://pear.php.net/get/Net_Growl-2.5.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Growl-2.5.2</g>
  <x xlink:href="package.2.5.2.xml"/>
 </r>

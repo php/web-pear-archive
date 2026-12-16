@@ -17,6 +17,6 @@
 Bug #17430 	Multiple Net_IDNA class declarations
 Warning: This release splits this package into Net_IDNA (php4) and Net_IDNA2 (php5)</n>
  <f>23038</f>
- <g>https://pear.php.net/get/Net_IDNA-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Net_IDNA-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

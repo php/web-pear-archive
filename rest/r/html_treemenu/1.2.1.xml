@@ -29,6 +29,6 @@ from Chip Chapin (http://www.chipchapin.com).</d>
 
 Also update package.xml to version 2.0</n>
  <f>50327</f>
- <g>https://pear.php.net/get/HTML_TreeMenu-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_TreeMenu-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

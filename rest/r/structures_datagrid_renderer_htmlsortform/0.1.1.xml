@@ -17,6 +17,6 @@
  <da>2006-10-18 09:46:44</da>
  <n>- exclude extraVars option if we have a user provided QF container</n>
  <f>3378</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_HTMLSortForm-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_HTMLSortForm-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

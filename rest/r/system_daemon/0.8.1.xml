@@ -31,6 +31,6 @@ spawning standalone daemons, and for example includes:
  * Pack and release r219 as 0.8.1-alpha
  * fix bug: usleep should be sleep</n>
  <f>34537</f>
- <g>https://pear.php.net/get/System_Daemon-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

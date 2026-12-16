@@ -45,6 +45,6 @@
 - fixed bug that would lead to dropping all user assigned rigts for area admins
 - cosmetic fixes to error messages (username =&gt; handle)</n>
  <f>70290</f>
- <g>https://pear.php.net/get/LiveUser-0.16.1.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.1</g>
  <x xlink:href="package.0.16.1.xml"/>
 </r>

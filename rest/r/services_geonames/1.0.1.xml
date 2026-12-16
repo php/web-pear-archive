@@ -34,6 +34,6 @@ For more information please visit:
  <n>* Check if input is already utf8 encoded before encoding it (fixes bug #17876),
 * Corrected packaging issue (fixes bug #17914).</n>
  <f>45311</f>
- <g>https://pear.php.net/get/Services_GeoNames-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Services_GeoNames-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

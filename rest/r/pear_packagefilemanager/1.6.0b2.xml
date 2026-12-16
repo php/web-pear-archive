@@ -35,6 +35,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
  <da>2006-06-06 13:17:13</da>
  <n>fixed Bug #7769 : writePackageFile()/debugPackageFile() return false (farell/cellog)</n>
  <f>76052</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b2</g>
  <x xlink:href="package.1.6.0b2.xml"/>
 </r>

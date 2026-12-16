@@ -17,6 +17,6 @@
  <n>Bug Fixed :
 - a &quot;package.xml&quot; problem (a file was forgotten)</n>
  <f>21306</f>
- <g>https://pear.php.net/get/Cache_Lite-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

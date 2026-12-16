@@ -17,6 +17,6 @@
  <da>2005-04-13 19:18:26</da>
  <n>Added generic SMTP driver (Ian Eure).</n>
  <f>12334</f>
- <g>https://pear.php.net/get/Net_SMS-0.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMS-0.0.2</g>
  <x xlink:href="package.0.0.2.xml"/>
 </r>

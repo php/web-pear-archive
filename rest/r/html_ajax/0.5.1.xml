@@ -28,6 +28,6 @@
 * Added tests for (so far Works for Me) Bug #9416
 * Initial setup of unit tests for javascript</n>
  <f>203481</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

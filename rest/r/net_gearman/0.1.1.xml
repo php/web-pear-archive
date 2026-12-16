@@ -15,6 +15,6 @@
  <da>2008-05-14 14:04:06</da>
  <n>* Fixed a bug in writing to the socket so it keeps writing until all is written</n>
  <f>16871</f>
- <g>https://pear.php.net/get/Net_Gearman-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Gearman-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

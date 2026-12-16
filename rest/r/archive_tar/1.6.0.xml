@@ -23,6 +23,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
 * PR #53: Fix return value of _writeBlock
 * PR #58: Remove gzopen/gztell/gzseek shim</n>
  <f>22303</f>
- <g>https://pear.php.net/get/Archive_Tar-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

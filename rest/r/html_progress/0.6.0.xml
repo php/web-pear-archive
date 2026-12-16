@@ -43,6 +43,6 @@ Features:
 - progress bar will now take by default the optimized size (height, width)
 - define font-size and color of each cell with new API setCell</n>
  <f>104910</f>
- <g>https://pear.php.net/get/HTML_Progress-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

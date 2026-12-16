@@ -17,6 +17,6 @@ tables. Can be with or without headers, and has various configurable options.
  <da>2005-07-16 13:00:46</da>
  <n>Added support for column alignment. Patch from Michael Richter</n>
  <f>4657</f>
- <g>https://pear.php.net/get/Console_Table-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -39,6 +39,6 @@ into an output XML tree without the need for XSLT.
 
 ! The XML_Util package is now required.</n>
  <f>18718</f>
- <g>https://pear.php.net/get/XML_Transformer-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

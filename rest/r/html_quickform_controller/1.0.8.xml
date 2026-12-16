@@ -23,6 +23,6 @@ Cool features:
  <n>Migrate to package.xml version 2.0, use proper header comment blocks.
 Minor fixes to phpdoc comments, no code changes since previous release.</n>
  <f>17160</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.8.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.8</g>
  <x xlink:href="package.1.0.8.xml"/>
 </r>

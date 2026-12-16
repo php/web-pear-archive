@@ -23,6 +23,6 @@ SQL-Statements and execute them.
  <n>* changed license to BSD
 * fixed bug with big integers being incorrectly trimmed</n>
  <f>39998</f>
- <g>https://pear.php.net/get/DB_QueryTool-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/DB_QueryTool-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

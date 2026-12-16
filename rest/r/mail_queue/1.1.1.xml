@@ -28,6 +28,6 @@ every few minutes) by crontab or in other way.
   LIMIT clause in the DB container
 - Added a new MDB2 container</n>
  <f>14402</f>
- <g>https://pear.php.net/get/Mail_Queue-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

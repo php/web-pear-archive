@@ -59,6 +59,6 @@
 - updated API calls to LiveUser to version 0.16.8
 - renamed setAdminContainers() to init()</n>
  <f>62271</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.6.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.6</g>
  <x xlink:href="package.0.3.6.xml"/>
 </r>

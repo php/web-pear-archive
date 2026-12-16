@@ -25,6 +25,6 @@
 * Fixed Bug #10236 &quot;Pie Chart Shading Error when datapoint has 0 value&quot; (thanks to peter_wake at hotmail dot com)
 * Fixed Request #11402 &quot;Implement Image_Canvas_SVG::getData()&quot; (thanks to troehr at php dot net)</n>
  <f>46329</f>
- <g>https://pear.php.net/get/Image_Canvas-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

@@ -50,6 +50,6 @@ DB is compatible with both PHP 4 and PHP 5.
  <n>all:
 * modifyLimitQuery() should not not modify the query if it already has a LIMIT clause.  Bug 3663.</n>
  <f>126897</f>
- <g>https://pear.php.net/get/DB-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

@@ -27,6 +27,6 @@ Features:
  <n>Callbacks are not called if the block containing them is empty. Thanks
 to Sergey Vasiliev for the suggestion.</n>
  <f>26074</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

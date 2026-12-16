@@ -18,6 +18,6 @@ provided that handle special cases (i.e. HTTP_Header_Cache).
  <da>2003-03-31 15:56:00</da>
  <n>* fixed dateToTimestamp() to retrieve proper cache date</n>
  <f>5866</f>
- <g>https://pear.php.net/get/HTTP_Header-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

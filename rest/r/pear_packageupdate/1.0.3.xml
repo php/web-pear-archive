@@ -20,6 +20,6 @@
  <n>* bugs
 - fix cleanup phase of unit tests that raised notice errors</n>
  <f>51106</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

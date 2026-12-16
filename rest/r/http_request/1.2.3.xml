@@ -24,6 +24,6 @@ Proxy Authentication, SSL, file uploads etc.
   mbstring extension (bug #1781)
 * addPostData() now properly handles multidimensional arrays (bug #2233)</n>
  <f>12823</f>
- <g>https://pear.php.net/get/HTTP_Request-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

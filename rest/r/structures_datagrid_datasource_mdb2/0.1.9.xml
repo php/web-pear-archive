@@ -17,6 +17,6 @@ SQL query.</d>
  <n>- Bug #10789: fixed regular expressions for row counting queries
   (thanks to Ben Baumer)</n>
  <f>4683</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_MDB2-0.1.9.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_MDB2-0.1.9</g>
  <x xlink:href="package.0.1.9.xml"/>
 </r>

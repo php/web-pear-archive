@@ -34,6 +34,6 @@ dnExists($dn) checks if the dn exists.
 
 Also, as usual some bugfixes has been made, amongst them some from Piero Calucci.</n>
  <f>22354</f>
- <g>https://pear.php.net/get/Net_LDAP-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

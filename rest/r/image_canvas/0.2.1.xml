@@ -18,6 +18,6 @@
 * Fixed bug with fonts, now it's not required for the font to have a name
 * Changed examples to use require_once instead of include/require</n>
  <f>38736</f>
- <g>https://pear.php.net/get/Image_Canvas-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

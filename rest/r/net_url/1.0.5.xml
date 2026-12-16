@@ -16,6 +16,6 @@
  <da>2002-11-14 13:42:00</da>
  <n>Allow for URLS such as ...?foo</n>
  <f>3609</f>
- <g>https://pear.php.net/get/Net_URL-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_URL-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

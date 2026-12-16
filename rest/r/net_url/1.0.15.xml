@@ -26,6 +26,6 @@
 - Fixed Bug #2824 Better error handling support.
 - Fixed bug #3159 setProtocol was calling getStandardPort incorrectly</n>
  <f>6303</f>
- <g>https://pear.php.net/get/Net_URL-1.0.15.tgz</g>
+ <g>https://pear.php.net/get/Net_URL-1.0.15</g>
  <x xlink:href="package.1.0.15.xml"/>
 </r>

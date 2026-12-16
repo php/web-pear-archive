@@ -23,6 +23,6 @@ Bug #18962	Tests fail on CI server
 
 Bug #19022	remove error_reporting (for PEAR QA team)</n>
  <f>9947</f>
- <g>https://pear.php.net/get/Services_Hatena-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/Services_Hatena-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

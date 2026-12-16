@@ -28,6 +28,6 @@ from either structure to another (from XML into DB).
  <da>2002-10-28 17:13:00</da>
  <n>- change in API! getChildrens[Ids] became getAllChildren[Ids] (since that is proper english)</n>
  <f>35565</f>
- <g>https://pear.php.net/get/Tree-0.2.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

@@ -44,6 +44,6 @@ List of changes by Lorenzo Alberton (quipo):
 - coding standards fixes
 - added more testcases to the testsuite</n>
  <f>15062</f>
- <g>https://pear.php.net/get/HTML_BBCodeParser-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_BBCodeParser-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

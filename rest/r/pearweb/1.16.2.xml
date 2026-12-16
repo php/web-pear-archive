@@ -47,6 +47,6 @@
 * Fix Bug #11680 Wrong Bug Count [davidc]
 * Fix Bug #11094 users table should include longitude, latitude on creation [dufuz]</n>
  <f>863806</f>
- <g>https://pear.php.net/get/pearweb-1.16.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.16.2</g>
  <x xlink:href="package.1.16.2.xml"/>
 </r>

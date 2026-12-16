@@ -37,6 +37,6 @@ spawning standalone daemons, and for example includes:
  * Improved isWritable mechanism
  * Fixed minor issues</n>
  <f>34572</f>
- <g>https://pear.php.net/get/System_Daemon-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

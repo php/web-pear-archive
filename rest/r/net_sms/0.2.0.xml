@@ -17,6 +17,6 @@
 * Fixed return values of the generic SMTP driver.
 * Add textmagic_http driver (loci.master@gmail.com, Request #8439).</n>
  <f>17736</f>
- <g>https://pear.php.net/get/Net_SMS-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMS-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

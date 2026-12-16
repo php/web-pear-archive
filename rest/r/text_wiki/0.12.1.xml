@@ -16,6 +16,6 @@
  <da>2004-03-30 14:31:31</da>
  <n>* improved 'blockquote' rule for handling implicit newlines and paragraphs (no more extra break tags as blockquotes close)</n>
  <f>27524</f>
- <g>https://pear.php.net/get/Text_Wiki-0.12.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.12.1</g>
  <x xlink:href="package.0.12.1.xml"/>
 </r>

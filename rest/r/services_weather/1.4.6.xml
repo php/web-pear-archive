@@ -28,6 +28,6 @@ Request #17856 getWeatherIcon() / time issue	eru
 Request #18502 Moon data not avaolable	eru
 Request #18503 Use of Cache_Lite	eru</n>
  <f>55639</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.6.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.6</g>
  <x xlink:href="package.1.4.6.xml"/>
 </r>

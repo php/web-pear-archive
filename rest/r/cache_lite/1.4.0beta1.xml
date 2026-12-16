@@ -19,6 +19,6 @@
 - new options for cleaning the cache (&quot;not in group&quot;, &quot;too old&quot;...) (thanks to dontilooksweetandinnocent@ambience.ru)
 - automatic cleaning of too old cache files based on a customisable &quot;random method&quot;</n>
  <f>20009</f>
- <g>https://pear.php.net/get/Cache_Lite-1.4.0beta1.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.4.0beta1</g>
  <x xlink:href="package.1.4.0beta1.xml"/>
 </r>

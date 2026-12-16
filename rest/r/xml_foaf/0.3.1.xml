@@ -18,6 +18,6 @@ XML_FOAF_Lite will soon follow for simple creation of FOAFs.</d>
  <n>Automatically built QA release
 Req #2991 URI Validation with Net_URL - davey</n>
  <f>18110</f>
- <g>https://pear.php.net/get/XML_FOAF-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/XML_FOAF-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

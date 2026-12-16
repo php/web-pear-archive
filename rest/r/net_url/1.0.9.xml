@@ -16,6 +16,6 @@
  <da>2003-04-05 12:20:00</da>
  <n>Fix couple of absolute URL bugs.</n>
  <f>4444</f>
- <g>https://pear.php.net/get/Net_URL-1.0.9.tgz</g>
+ <g>https://pear.php.net/get/Net_URL-1.0.9</g>
  <x xlink:href="package.1.0.9.xml"/>
 </r>

@@ -18,6 +18,6 @@ Request #11653 	Text_Password::create() call
 Bug #12578 	incorrect/incomplete license in package.xml
 Request #16433 	Image Driver: If image is too small, no text is created</n>
  <f>12759</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

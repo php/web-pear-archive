@@ -17,6 +17,6 @@
 Bug #17204 Benchmark_Iterate::run trigger an error of type E_NOTICE
 Bug #18045 Profiler::enterSection is broken</n>
  <f>8696</f>
- <g>https://pear.php.net/get/Benchmark-1.2.9.tgz</g>
+ <g>https://pear.php.net/get/Benchmark-1.2.9</g>
  <x xlink:href="package.1.2.9.xml"/>
 </r>

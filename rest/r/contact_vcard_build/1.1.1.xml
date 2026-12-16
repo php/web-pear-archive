@@ -16,6 +16,6 @@
  <da>2005-05-28 11:16:05</da>
  <n>* Fixed bug 2660 &quot;escape() doesn't escape colons&quot;</n>
  <f>11672</f>
- <g>https://pear.php.net/get/Contact_Vcard_Build-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Contact_Vcard_Build-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2020-04-19 11:10:36</da>
  <n>* PR #12: fix Trying to access array offset on value of type int</n>
  <f>19191</f>
- <g>https://pear.php.net/get/XML_Util-1.4.5.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-1.4.5</g>
  <x xlink:href="package.1.4.5.xml"/>
 </r>

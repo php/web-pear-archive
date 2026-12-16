@@ -40,6 +40,6 @@
 * Use psalm for static analysis
 * Minimum required PHP version is now 5.6</n>
  <f>176574</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.3.0</g>
  <x xlink:href="package.2.3.0.xml"/>
 </r>

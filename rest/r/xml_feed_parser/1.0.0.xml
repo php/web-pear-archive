@@ -17,6 +17,6 @@
  <da>2006-12-26 16:21:11</da>
  <n>First stable release. No changes from last release candidate</n>
  <f>74487</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

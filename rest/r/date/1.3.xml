@@ -28,6 +28,6 @@ to convert date strings between Gregorian and Human calendar formats.
 - bugfix for Date::convertTZ() incorrectly converting some time zones
 - bugfix in Date_Calc::NWeekdayOfMonth(), fixes bug #19334, dayOfWeek and dateFormat called with incorrect paramaters</n>
  <f>25039</f>
- <g>https://pear.php.net/get/Date-1.3.tgz</g>
+ <g>https://pear.php.net/get/Date-1.3</g>
  <x xlink:href="package.1.3.xml"/>
 </r>

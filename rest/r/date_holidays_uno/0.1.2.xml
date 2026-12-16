@@ -15,6 +15,6 @@
  <da>2008-09-21 16:06:47</da>
  <n>* Fix Bug #14570: test suite for Date_Holidays_UNO doesn't test anything [kguest]</n>
  <f>10081</f>
- <g>https://pear.php.net/get/Date_Holidays_UNO-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays_UNO-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

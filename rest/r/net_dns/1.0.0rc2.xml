@@ -20,6 +20,6 @@ Creates an object hierarchy from a DNS server response, which allows you to view
 * Fixed coding styles
 * Added class documentation</n>
  <f>26678</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.0rc2.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.0rc2</g>
  <x xlink:href="package.1.0.0rc2.xml"/>
 </r>

@@ -21,6 +21,6 @@ Since version 0.8.0 the package is able to treat XML documents similar to the si
  <da>2009-01-24 23:10:33</da>
  <n>- Bug #15602:  attributes don't get escaped sometimes [lapo]</n>
  <f>39703</f>
- <g>https://pear.php.net/get/XML_Serializer-0.19.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.19.2</g>
  <x xlink:href="package.0.19.2.xml"/>
 </r>

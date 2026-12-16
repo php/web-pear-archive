@@ -15,6 +15,6 @@
  <da>2006-08-01 01:14:55</da>
  <n>The window handler now allows the entire CSS style to be set instead of just the text color.</n>
  <f>38841</f>
- <g>https://pear.php.net/get/Log-1.9.8.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.8</g>
  <x xlink:href="package.1.9.8.xml"/>
 </r>

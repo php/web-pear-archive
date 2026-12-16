@@ -15,6 +15,6 @@
  <da>2010-06-13 13:03:53</da>
  <n>* Fix SASL authentication without Auth_SASL (Bug #17489).</n>
  <f>13989</f>
- <g>https://pear.php.net/get/Net_Sieve-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

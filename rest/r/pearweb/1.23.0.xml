@@ -31,6 +31,6 @@
 - Implement request #13354: Implement DOAP output [cweiske]
 - Fix bug #16227: Wrong selectors being used by jquery. [davidc]</n>
  <f>511303</f>
- <g>https://pear.php.net/get/pearweb-1.23.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.23.0</g>
  <x xlink:href="package.1.23.0.xml"/>
 </r>

@@ -23,6 +23,6 @@
  <n>Minor Bugfix release 
 * fix bug #4760 - DB_DataObject_Cast blobs broke in last release</n>
  <f>51854</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.15.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.15</g>
  <x xlink:href="package.1.7.15.xml"/>
 </r>

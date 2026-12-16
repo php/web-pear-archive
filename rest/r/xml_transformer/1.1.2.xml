@@ -16,6 +16,6 @@
  <n>Fix dir layout
 Bug #14681 Security issue due to seeding random number generator</n>
  <f>29077</f>
- <g>https://pear.php.net/get/XML_Transformer-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

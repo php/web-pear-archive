@@ -16,6 +16,6 @@
  <n>QA release
 Bug #19664	PHP Parse error: syntax error, unexpected '&quot;' on line 559 (Filesystem.php)</n>
  <f>32433</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC8.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC8</g>
  <x xlink:href="package.1.0.0RC8.xml"/>
 </r>

@@ -41,6 +41,6 @@ Features:
 - The Definitive Guide revision number will now follow the package release version.
 - All examples (closing html style tag) were fixed (offline and online).</n>
  <f>224187</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.0.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.0.1</g>
  <x xlink:href="package.2.0.1.xml"/>
 </r>

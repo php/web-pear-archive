@@ -29,6 +29,6 @@
 * Added additional boolean argument to open and close handler calls to spot empty tags like br/ - should not break exising APIs
 * Added XML_OPTION_FULL_ESCAPES which (when = 1) passes through the complete content in an XML escape, allowing comment / cdata reconstruction</n>
  <f>16099</f>
- <g>https://pear.php.net/get/XML_HTMLSax-2.1.2.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax-2.1.2</g>
  <x xlink:href="package.2.1.2.xml"/>
 </r>

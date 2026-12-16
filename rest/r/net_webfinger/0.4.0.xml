@@ -23,6 +23,6 @@ to RFC 6415 (host-meta + lrdd).</d>
  <da>2014-07-17 23:23:33</da>
  <n>- Support RFC 7033 (final webfinger spec) with non-&quot;acct:&quot; URIs</n>
  <f>12565</f>
- <g>https://pear.php.net/get/Net_WebFinger-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Net_WebFinger-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

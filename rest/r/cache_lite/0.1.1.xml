@@ -17,6 +17,6 @@ uses file locking and/or anti-corruption tests).
  <da>2002-08-08 16:34:00</da>
  <n>A little packaging fix</n>
  <f>5611</f>
- <g>https://pear.php.net/get/Cache_Lite-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

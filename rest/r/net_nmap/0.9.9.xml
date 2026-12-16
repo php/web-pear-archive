@@ -22,6 +22,6 @@ Nmap is available from http://nmap.org/</d>
  <da>2008-04-16 06:00:23</da>
  <n>Initial release</n>
  <f>18554</f>
- <g>https://pear.php.net/get/Net_Nmap-0.9.9.tgz</g>
+ <g>https://pear.php.net/get/Net_Nmap-0.9.9</g>
  <x xlink:href="package.0.9.9.xml"/>
 </r>

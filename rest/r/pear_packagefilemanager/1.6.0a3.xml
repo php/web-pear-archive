@@ -35,6 +35,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
  <n>Bugfix release
 * add addIgnoreToRelease() to replace PEAR_PackageFile_v2_rw::addIgnore()</n>
  <f>60127</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a3</g>
  <x xlink:href="package.1.6.0a3.xml"/>
 </r>

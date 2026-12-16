@@ -25,6 +25,6 @@
 	Patch from Julien Wajsberg, Keep extra query params passed to HTML_AJAX_Server in the default serverUrl, this helps when integrating with frameworks
 	Fix bug #6478, Not possible to set className in firefox using HTML_AJAX_Action, now were setting the attribute directly instead of calling setAttribute</n>
  <f>112736</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

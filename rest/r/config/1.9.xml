@@ -26,6 +26,6 @@
 * Added comments rendering in XML.
 * Fix typo in PHPArray when setting the configuration array name (Laurent Laville)</n>
  <f>17195</f>
- <g>https://pear.php.net/get/Config-1.9.tgz</g>
+ <g>https://pear.php.net/get/Config-1.9</g>
  <x xlink:href="package.1.9.xml"/>
 </r>

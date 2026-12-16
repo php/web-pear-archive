@@ -22,6 +22,6 @@
  <n>- Usual post feature bug fix release
 - fix loading of links.ini for joinAdd, getLinks etc. (Geoff Hopson)</n>
  <f>21360</f>
- <g>https://pear.php.net/get/DB_DataObject-0.17.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.17</g>
  <x xlink:href="package.0.17.xml"/>
 </r>

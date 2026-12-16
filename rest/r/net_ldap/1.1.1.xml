@@ -26,6 +26,6 @@
 please use Net_LDAP2 unless you are forced to use PHP4.
 * Fixed a problem with Net_LDAP_LDIF and files with DOS line endings</n>
  <f>73746</f>
- <g>https://pear.php.net/get/Net_LDAP-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

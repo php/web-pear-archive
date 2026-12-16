@@ -27,6 +27,6 @@ Bug fixes:
 * Improved loadVersion method
 * Fixed bug in clone</n>
  <f>38961</f>
- <g>https://pear.php.net/get/PHP_Compat-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

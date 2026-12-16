@@ -15,6 +15,6 @@
  <da>2022-12-02 12:21:14</da>
  <n>* Fix PHP 8.1 deprecation warnings</n>
  <f>16556</f>
- <g>https://pear.php.net/get/Net_Sieve-1.4.6.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.4.6</g>
  <x xlink:href="package.1.4.6.xml"/>
 </r>

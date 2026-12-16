@@ -20,6 +20,6 @@ well as some speed improvements.</d>
 Bug #19110 upgrade PHPUnit require statements (for PEAR QA Team)
 Bug #19111 tests die due to PHPUnit::assertType() no longer existing</n>
  <f>18567</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

@@ -33,6 +33,6 @@ More tags of package.xml version 2.0 are now fully supported :
 TODO 
 - rewrite config file management (too much complex)</n>
  <f>14765</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

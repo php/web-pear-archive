@@ -23,6 +23,6 @@ Internal API has been refactored.
 Fix Bug #21151: GPG-AGENT process is not automatically closed when using GnuPG 2.0
 Fix Bug #21152: Ignore time conflicts (by default)</n>
  <f>345445</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.0b3.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.0b3</g>
  <x xlink:href="package.1.6.0b3.xml"/>
 </r>

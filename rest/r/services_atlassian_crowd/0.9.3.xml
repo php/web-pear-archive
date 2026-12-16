@@ -22,6 +22,6 @@ class written by Infinite Campus, Inc.</d>
 - Removed the @access tags not necessary in PHP5
 - Added comment blocks for the protected variables</n>
  <f>4409</f>
- <g>https://pear.php.net/get/Services_Atlassian_Crowd-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Atlassian_Crowd-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

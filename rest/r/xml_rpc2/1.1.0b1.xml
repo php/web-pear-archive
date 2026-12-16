@@ -16,6 +16,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
  <da>2011-02-25 00:02:17</da>
  <n>Started using HTTP_Request2 as request handler</n>
  <f>49368</f>
- <g>https://pear.php.net/get/XML_RPC2-1.1.0b1.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.1.0b1</g>
  <x xlink:href="package.1.1.0b1.xml"/>
 </r>

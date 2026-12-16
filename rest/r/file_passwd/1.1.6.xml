@@ -19,6 +19,6 @@ and custom formatted password files.
  <da>2005-09-27 02:30:34</da>
  <n>* Fixed bug #5532 (Authdigest: changing a password of a user removes the user from all other realms)</n>
  <f>23832</f>
- <g>https://pear.php.net/get/File_Passwd-1.1.6.tgz</g>
+ <g>https://pear.php.net/get/File_Passwd-1.1.6</g>
  <x xlink:href="package.1.1.6.xml"/>
 </r>

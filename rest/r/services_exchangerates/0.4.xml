@@ -27,6 +27,6 @@ supported depends on the exchange rate feed used).
 * Added dependency on Cache_Lite
 * Removed dependency on Cache</n>
  <f>8870</f>
- <g>https://pear.php.net/get/Services_ExchangeRates-0.4.tgz</g>
+ <g>https://pear.php.net/get/Services_ExchangeRates-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

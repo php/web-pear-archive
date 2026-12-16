@@ -22,6 +22,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
   (thanks to Marc Veldman)
 - fixed bug #6529: problem with fields with quotes during POST requests</n>
  <f>26801</f>
- <g>https://pear.php.net/get/Pager-2.3.5.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.5</g>
  <x xlink:href="package.2.3.5.xml"/>
 </r>

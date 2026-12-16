@@ -28,6 +28,6 @@
         the object's behavior inline with the documentation. Beware, if your code relies
         on the previous behavior, this change may break your code.</n>
  <f>18276</f>
- <g>https://pear.php.net/get/Config-1.10.3.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.3</g>
  <x xlink:href="package.1.10.3.xml"/>
 </r>

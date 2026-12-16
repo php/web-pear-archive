@@ -20,6 +20,6 @@ loaded. Bz2 compression is also supported with the bz2 extension loaded.
  <n>Add support for other separator than the space char and bug
 	correction</n>
  <f>14792</f>
- <g>https://pear.php.net/get/Archive_Tar-1.2.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.2</g>
  <x xlink:href="package.1.2.xml"/>
 </r>

@@ -34,6 +34,6 @@ Bug #17717 	package.xml XSD does not support __uri channels
 Bug #18284	Can't change password
 Bug #18294	Forgot password says: Unknown user &quot;hm2k&quot;</n>
  <f>529152</f>
- <g>https://pear.php.net/get/pearweb-1.24.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.24.3</g>
  <x xlink:href="package.1.24.3.xml"/>
 </r>

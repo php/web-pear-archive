@@ -31,6 +31,6 @@ on lunar cycles).
 * fixed return by reference NOTICEs
 * added new tests</n>
  <f>63274</f>
- <g>https://pear.php.net/get/Calendar-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Calendar-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

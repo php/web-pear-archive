@@ -19,6 +19,6 @@ The Mail_Queue class puts mails in a temporary container, waiting to be fed to t
  <n>* Implement Feature #18256: Addition to Mail Queue Tutorial [quipo]
  * Implement Feature #18038: Reaching the set limit should not generate an error [till]</n>
  <f>21949</f>
- <g>https://pear.php.net/get/Mail_Queue-1.2.7.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.2.7</g>
  <x xlink:href="package.1.2.7.xml"/>
 </r>

@@ -19,6 +19,6 @@ Updated to package 2.0
 Bug #9084 Validate_ES::dni wrong use of function arguments
 Bug #4660 La validación es incorrecta.</n>
  <f>2849</f>
- <g>https://pear.php.net/get/Validate_ES-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Validate_ES-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

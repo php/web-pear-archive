@@ -24,6 +24,6 @@ Bug #11870 PHPCS
 Bug #11877 Section missing in phpt also there are tests that simply can't work as intended
 Bug #11879 IRD numbers must be mod 11 checked - else invalid IRD values are marked valid.</n>
  <f>6277</f>
- <g>https://pear.php.net/get/Validate_NZ-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Validate_NZ-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

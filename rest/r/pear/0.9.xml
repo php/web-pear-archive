@@ -37,6 +37,6 @@
    login
    logout</n>
  <f>39994</f>
- <g>https://pear.php.net/get/PEAR-0.9.tgz</g>
+ <g>https://pear.php.net/get/PEAR-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>* Fixed STARTTLS support (Bug #14205).
 * Added connect options and EXTERNAL authentication.</n>
  <f>13855</f>
- <g>https://pear.php.net/get/Net_Sieve-1.1.7.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.1.7</g>
  <x xlink:href="package.1.1.7.xml"/>
 </r>

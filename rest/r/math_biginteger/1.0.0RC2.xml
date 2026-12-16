@@ -15,6 +15,6 @@
  <da>2006-11-16 20:43:59</da>
  <n>Added bitwise_or(), bitwise_and(), bitwise_xor(), and bitwise_not()</n>
  <f>19600</f>
- <g>https://pear.php.net/get/Math_BigInteger-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Math_BigInteger-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

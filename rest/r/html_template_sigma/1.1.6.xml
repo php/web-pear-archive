@@ -26,6 +26,6 @@ Features:
  <n>Migrate to package.xml version 2.0, use proper header comment blocks.
 Minor fixes to phpdoc comments, no code changes since previous release.</n>
  <f>28698</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.6.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.6</g>
  <x xlink:href="package.1.1.6.xml"/>
 </r>

@@ -40,6 +40,6 @@ PEAR::MDB and Metabase.
 - set length and fixed for user_password in the test suite
 - use nested transactions instead of normal transactions</n>
  <f>50408</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

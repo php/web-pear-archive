@@ -23,6 +23,6 @@
 * Packaging fix: tests now install without redundant subdirectory, to
   @test_dir@/HTML_Common2 rather than to @test_dir@/HTML_Common2/tests</n>
  <f>7777</f>
- <g>https://pear.php.net/get/HTML_Common2-2.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-2.0.0</g>
  <x xlink:href="package.2.0.0.xml"/>
 </r>

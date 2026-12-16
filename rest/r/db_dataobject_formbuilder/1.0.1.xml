@@ -16,6 +16,6 @@
  <n>Automatically built QA release
 Bug #17985 package.xml is invalid - saltybeagle</n>
  <f>70099</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

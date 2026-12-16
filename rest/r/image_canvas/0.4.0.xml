@@ -17,6 +17,6 @@
 PR #3:  Fix for incorrect GD version detection
 PR #5:  Fix error when loading Image_Canvas_Color</n>
  <f>54711</f>
- <g>https://pear.php.net/get/Image_Canvas-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

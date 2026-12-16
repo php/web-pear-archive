@@ -19,6 +19,6 @@
  <da>2004-04-30 07:51:09</da>
  <n>- Fix to displayOptions being overriden by the $options parameter (patch by Leandro Lucarella, llucar at mecon dot gov dot ar)</n>
  <f>7218</f>
- <g>https://pear.php.net/get/Var_Dump-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

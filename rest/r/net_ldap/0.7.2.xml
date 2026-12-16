@@ -40,6 +40,6 @@
               * If the array describing selected attributes in searches didn't contain consecutive keys, there was a problem sometimes
               * Some PHP5 return issues</n>
  <f>37955</f>
- <g>https://pear.php.net/get/Net_LDAP-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

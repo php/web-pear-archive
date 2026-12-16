@@ -23,6 +23,6 @@ Changes since last PEPr release:
 * Added a toHtml() method for to easy facilitate including canvas in HTML (this includes the associated image map, if any)
 * Added line ends - only supported in GD canvases currently and not on polygons (yet!)</n>
  <f>54735</f>
- <g>https://pear.php.net/get/Image_Canvas-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

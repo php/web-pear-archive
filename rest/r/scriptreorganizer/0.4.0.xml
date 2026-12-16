@@ -53,6 +53,6 @@ ANN: Currently only 'pure' PHP code can be reorganized. Look into the folder &lt
 
 * ScriptReorganizer_Type_Decorator_AddHeader: fixed NULL argument handling in the constructor - there was none ;)</n>
  <f>260262</f>
- <g>https://pear.php.net/get/ScriptReorganizer-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/ScriptReorganizer-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

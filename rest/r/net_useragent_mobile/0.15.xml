@@ -22,6 +22,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <n>- Added support for DoCoMo's D505iS, P505iS, P252i, N252i.
 - EZweb.php: Added getModel() method using a static table.</n>
  <f>22107</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.15.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.15</g>
  <x xlink:href="package.0.15.xml"/>
 </r>

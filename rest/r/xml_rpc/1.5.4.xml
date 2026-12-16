@@ -19,6 +19,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
 * Fix bugs in XML_RPC_Dump error detection process.
 * Escape XML special characters in key names of struct elements. Bug 17368.</n>
  <f>31671</f>
- <g>https://pear.php.net/get/XML_RPC-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

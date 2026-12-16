@@ -20,6 +20,6 @@ Furthermore its now possible to split the parser from the handler object, so you
  <n>- fixed bug #5557: Raise a more useful error message when using invalid source encoding
 - fixed bug #6078: func-mode does not handle all allowed letters in tags</n>
  <f>13476</f>
- <g>https://pear.php.net/get/XML_Parser-1.2.8.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.2.8</g>
  <x xlink:href="package.1.2.8.xml"/>
 </r>

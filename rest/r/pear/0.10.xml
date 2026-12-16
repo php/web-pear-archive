@@ -43,6 +43,6 @@ though it claimed to be.  This version finally is self-hosting
 * new command: package-dependencies
 * lots of minor fixes</n>
  <f>54699</f>
- <g>https://pear.php.net/get/PEAR-0.10.tgz</g>
+ <g>https://pear.php.net/get/PEAR-0.10</g>
  <x xlink:href="package.0.10.xml"/>
 </r>

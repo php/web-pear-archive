@@ -36,6 +36,6 @@
 BC break:
 - tel renamed to phoneNumber to confirm to the Validate standard</n>
  <f>117403</f>
- <g>https://pear.php.net/get/Validate_IS-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_IS-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

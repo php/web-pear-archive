@@ -19,6 +19,6 @@ NOTE: Don't use with PHP's on-the-fly output compression, because files may be s
  <da>2003-10-03 14:18:00</da>
  <n>Initial release.</n>
  <f>5218</f>
- <g>https://pear.php.net/get/HTTP_Download-0.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

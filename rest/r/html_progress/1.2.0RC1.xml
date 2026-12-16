@@ -60,6 +60,6 @@ Features:
 - Image_Color 1.0.0 or greater to define circle segment colors
 - GD 2.0.1 or greater to use imagefilledarc function to draw circle segments</n>
  <f>272145</f>
- <g>https://pear.php.net/get/HTML_Progress-1.2.0RC1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.2.0RC1</g>
  <x xlink:href="package.1.2.0RC1.xml"/>
 </r>

@@ -20,6 +20,6 @@ Bug #14380	Image Filter does not generate alt by default
 
 Bug #19420	PEAR::getStaticProperty() should not be called statically</n>
  <f>16825</f>
- <g>https://pear.php.net/get/HTML_BBCodeParser-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_BBCodeParser-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

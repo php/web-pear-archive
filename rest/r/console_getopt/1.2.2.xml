@@ -17,6 +17,6 @@ short and long options.</d>
  <n>* fix Bug #4475: An ambiguous error occurred when specifying similar longoption name.
 * fix Bug #10055: Not failing properly on short options missing required values</n>
  <f>4252</f>
- <g>https://pear.php.net/get/Console_Getopt-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

@@ -37,6 +37,6 @@ Features:
  <n>Bug fixes:
 * bug #14965: generateEpocLevel can't actually be used</n>
  <f>11311</f>
- <g>https://pear.php.net/get/HTML_TagCloud-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_TagCloud-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

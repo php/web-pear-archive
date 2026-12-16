@@ -77,6 +77,6 @@
 - Fixed bug #16976 : The phpcs attempts to process symbolic links that don't resolve to files
 - Fixed bug #17017 : Including one file in the files sniffed alters errors reported for another file</n>
  <f>311533</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

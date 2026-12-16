@@ -22,6 +22,6 @@
  <n>Automatically built QA release
 Req #13646 Default to Mime Type based on Extension - cweiske</n>
  <f>11609</f>
- <g>https://pear.php.net/get/MIME_Type-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/MIME_Type-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

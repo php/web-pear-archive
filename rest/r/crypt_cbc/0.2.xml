@@ -16,6 +16,6 @@
  <da>2002-05-09 18:48:00</da>
  <n>Bug fix for a pretty bad memory leak.</n>
  <f>2930</f>
- <g>https://pear.php.net/get/Crypt_CBC-0.2.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CBC-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

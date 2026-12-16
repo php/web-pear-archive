@@ -94,6 +94,6 @@ datatype abstraction, limit support and manager class)
 PGSQL driver:
 - fixed a bug in the error code mapping due to changes in recent PostGreSQL versions</n>
  <f>214932</f>
- <g>https://pear.php.net/get/MDB-1.1.4RC6.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.4RC6</g>
  <x xlink:href="package.1.1.4RC6.xml"/>
 </r>

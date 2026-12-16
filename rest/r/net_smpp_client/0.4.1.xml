@@ -24,6 +24,6 @@ Net_SMPP. It can be used to send SMS messages, among other things.
 
 Fix PEAR_LOG_DEBUG warning</n>
  <f>5505</f>
- <g>https://pear.php.net/get/Net_SMPP_Client-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SMPP_Client-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

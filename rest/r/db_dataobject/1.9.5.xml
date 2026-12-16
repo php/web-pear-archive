@@ -22,6 +22,6 @@
 
      fix bug #17554 - update when id=0 (or primary key is 0) - thanks to the persistance of Jacek Pawlowski</n>
  <f>70745</f>
- <g>https://pear.php.net/get/DB_DataObject-1.9.5.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.9.5</g>
  <x xlink:href="package.1.9.5.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2006-01-10 10:49:21</da>
  <n>Fix Mamcache plugin name</n>
  <f>7489</f>
- <g>https://pear.php.net/get/System_SharedMemory-0.9.0RC1.tgz</g>
+ <g>https://pear.php.net/get/System_SharedMemory-0.9.0RC1</g>
  <x xlink:href="package.0.9.0RC1.xml"/>
 </r>

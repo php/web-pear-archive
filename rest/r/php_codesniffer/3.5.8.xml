@@ -16,6 +16,6 @@
  <n>- Reverted a change to the way include/exclude patterns are processed for STDIN content
   -- This change is not backwards compatible and will be re-introduced in version 3.6.0</n>
  <f>716472</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.8.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.8</g>
  <x xlink:href="package.3.5.8.xml"/>
 </r>

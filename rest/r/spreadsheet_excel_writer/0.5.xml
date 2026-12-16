@@ -24,6 +24,6 @@ It currently supports the BIFF5 format (Excel 5.0), so functionality appeared in
 Bug fixes:
  -fixed bug #21, cyrillic characters in sheet references (arhip at goldentele dot com)</n>
  <f>47029</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.5.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

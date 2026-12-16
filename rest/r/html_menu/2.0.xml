@@ -27,6 +27,6 @@ Additions and changes:
 - Added usage examples
 - Changed 'prevnext' menu generation, previous element is now the one closest to the current.</n>
  <f>11171</f>
- <g>https://pear.php.net/get/HTML_Menu-2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Menu-2.0</g>
  <x xlink:href="package.2.0.xml"/>
 </r>

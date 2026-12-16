@@ -32,6 +32,6 @@
 * Fix Bug #11531: phpcs/codesniffer found 91 errors and 14 warnings in FI.php
 * tests should run ok when run in SVN directory</n>
  <f>9929</f>
- <g>https://pear.php.net/get/Validate_FI-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_FI-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

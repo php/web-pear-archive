@@ -21,6 +21,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - added SSHFP algoritm ED25519.
 - modified Net_DNS2::sendPacket() to use current()/next() rather than the deprecated each() (deprecated in 7.2).</n>
  <f>83242</f>
- <g>https://pear.php.net/get/Net_DNS2-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

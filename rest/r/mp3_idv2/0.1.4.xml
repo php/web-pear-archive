@@ -18,6 +18,6 @@ files in a MPEG format.</d>
  <n>Fix bug #12263, (Including the Frame-Classes fails)
 Thanks to andreas dot hofmann at contaire dot de!</n>
  <f>34576</f>
- <g>https://pear.php.net/get/MP3_IDv2-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/MP3_IDv2-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

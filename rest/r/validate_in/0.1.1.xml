@@ -23,6 +23,6 @@ Bug #12043 	Ran phpcs on IN.php: found 45 errors and 13 warnings
 Bug #12044	attempt to install package fails
 Bug #12066	no test present for region method</n>
  <f>3292</f>
- <g>https://pear.php.net/get/Validate_IN-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_IN-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -23,6 +23,6 @@ Bug #8369 Send does not take care of filename parameter
 Bug #14935 Improve PHPCS
 Bug #14937 Make use of protected, not private</n>
  <f>15484</f>
- <g>https://pear.php.net/get/MP3_Playlist-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/MP3_Playlist-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

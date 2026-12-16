@@ -34,6 +34,6 @@ Full feature list:
 * Implement Feature #23746: added method to get connection status [garrettw]
 * Updated HTML documentation [garrettw]</n>
  <f>166039</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.12.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.12</g>
  <x xlink:href="package.1.1.12.xml"/>
 </r>

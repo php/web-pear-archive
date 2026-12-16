@@ -17,6 +17,6 @@
  <da>2006-02-09 09:27:07</da>
  <n>- handle null as resource when disable_query option is enabled in result object</n>
  <f>21291</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

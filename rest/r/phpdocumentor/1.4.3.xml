@@ -78,6 +78,6 @@ Includes these Sourceforge items:
 * [1903136] Constant Link not worked [ashnazg|scholesmafia]
 * [1771553] @link URL short description does\'nt work [ashnazg]</n>
  <f>2423486</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

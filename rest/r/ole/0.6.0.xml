@@ -23,6 +23,6 @@
 - Bug #3951 OLE_PPS_File::init() does not return true on success (by helgi)
 - Bug #3955 OLE::_readPpsWks() does not return true on success (by helgi)</n>
  <f>10461</f>
- <g>https://pear.php.net/get/OLE-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/OLE-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

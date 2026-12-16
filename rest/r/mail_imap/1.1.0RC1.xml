@@ -51,6 +51,6 @@ Mail_IMAP::getQuota now falls back on $this-&gt;mailboxInfo['folder'], if
 a connection URI is used, uses 'INBOX' if no value is passed by argument
 or no value is present for $this-&gt;mailboxInfo['folder'].</n>
  <f>20009</f>
- <g>https://pear.php.net/get/Mail_IMAP-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAP-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

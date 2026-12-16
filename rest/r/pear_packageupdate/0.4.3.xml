@@ -28,6 +28,6 @@
 - PEAR cs standard for header comment blocks (see http://pear.php.net/pepr/pepr-proposal-show.php?id=128)
 - Adds since phpdoc tag to keep track of function history</n>
  <f>9466</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

@@ -56,6 +56,6 @@
 - Fixed bug #21010 : Incorrect missing colon detection in CSS when first style is not on new line
 - Fixed bug #21011 : Incorrect error message text when newline found after opening brace</n>
  <f>484780</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.5.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.5.1</g>
  <x xlink:href="package.2.5.1.xml"/>
 </r>

@@ -36,6 +36,6 @@ Features include
 - Fixed warning if release notes were empty in a
   previous changelog</n>
  <f>68712</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-0.6.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-0.6</g>
  <x xlink:href="package.0.6.xml"/>
 </r>

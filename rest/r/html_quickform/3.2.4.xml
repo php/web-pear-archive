@@ -60,6 +60,6 @@ Features:
 - Fixed Javascript generation for 'hierselect' elements (bug #1984)
 - Fixed examples using 'rangelength' rule (bug #2421)</n>
  <f>92946</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.4</g>
  <x xlink:href="package.3.2.4.xml"/>
 </r>

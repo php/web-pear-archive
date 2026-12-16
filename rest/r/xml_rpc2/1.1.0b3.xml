@@ -16,6 +16,6 @@
  <da>2011-02-26 18:31:53</da>
  <n>Better usage of HTTP_Request2, allowing the use of pre-configured instances now</n>
  <f>67117</f>
- <g>https://pear.php.net/get/XML_RPC2-1.1.0b3.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.1.0b3</g>
  <x xlink:href="package.1.1.0b3.xml"/>
 </r>

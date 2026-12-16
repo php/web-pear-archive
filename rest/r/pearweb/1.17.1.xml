@@ -32,6 +32,6 @@
 * Fix Bug #12830: Javascript error on Google map in IE [davidc]
 * Fix Bug #12831: Account info page: developer stats link points to old location [wiesemann]</n>
  <f>873374</f>
- <g>https://pear.php.net/get/pearweb-1.17.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.17.1</g>
  <x xlink:href="package.1.17.1.xml"/>
 </r>

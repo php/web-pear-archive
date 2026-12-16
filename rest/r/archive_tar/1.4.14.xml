@@ -19,6 +19,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <da>2021-07-20 15:35:57</da>
  <n>* Properly fix symbolic link path traversal (CVE-2021-32610)</n>
  <f>21992</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.14.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.14</g>
  <x xlink:href="package.1.4.14.xml"/>
 </r>

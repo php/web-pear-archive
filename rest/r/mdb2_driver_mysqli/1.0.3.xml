@@ -19,6 +19,6 @@
 - use emulated prepared statements on mysql 4.0 or lower
 - added &quot;emulate_prepared&quot; option to force prepared statement emulation</n>
  <f>26137</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

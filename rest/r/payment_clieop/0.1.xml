@@ -16,6 +16,6 @@
  <da>2002-04-26 20:19:00</da>
  <n>Please note that public function names are partly in Dutch. This is because also the clieop data strings has a dutch names. (batchvoorloopinfo, transactieinfo, etc).</n>
  <f>5808</f>
- <g>https://pear.php.net/get/Payment_Clieop-0.1.tgz</g>
+ <g>https://pear.php.net/get/Payment_Clieop-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

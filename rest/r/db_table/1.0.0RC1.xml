@@ -26,6 +26,6 @@
   &quot;yyyy-mm-dd&quot; or &quot;hh:ii:ss&quot;) before attempting to insert or
   update; otherwise, data-level validation will fail.</n>
  <f>27786</f>
- <g>https://pear.php.net/get/DB_Table-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

@@ -25,6 +25,6 @@
 indenting to be wrong.
 + New Lowercase Filter[requested on #7348]: Lowercase all control structures. Parse the output of this filter with a new instance of the object or with a pipe in a new php_beautifier.</n>
  <f>46501</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.9.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.9</g>
  <x xlink:href="package.0.1.9.xml"/>
 </r>

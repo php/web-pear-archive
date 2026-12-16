@@ -19,6 +19,6 @@
  <da>2013-11-04 14:08:53</da>
  <n>- Make package.xml validate against xsd</n>
  <f>7891</f>
- <g>https://pear.php.net/get/Gtk2_ExceptionDump-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_ExceptionDump-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

@@ -20,6 +20,6 @@ Package 2.0
 Bug #7018 - Patch / Warnings
 Bug #4811 - Example dict.php uses wrong path</n>
  <f>5762</f>
- <g>https://pear.php.net/get/Net_Dict-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_Dict-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

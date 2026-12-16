@@ -20,6 +20,6 @@
 * Fixed Bug #18267: setQueryVariables() fails to encode array values
 * Fixed Bug #14399: Fixed multiple bugs in Net_URL2 (Missing setOption value, unused properties, etc.)</n>
  <f>8950</f>
- <g>https://pear.php.net/get/Net_URL2-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

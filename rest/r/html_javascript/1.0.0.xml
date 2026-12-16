@@ -26,6 +26,6 @@ HTML_Javascript_Convert for converting variables
   it allows the foo::foobar() syntax
 * Added Pierre (pajoye) as a lead maintainer (Tal)</n>
  <f>4141</f>
- <g>https://pear.php.net/get/HTML_Javascript-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Javascript-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

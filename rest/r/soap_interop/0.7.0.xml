@@ -17,6 +17,6 @@ Supports Round 2 and Round 3 tests.
  <da>2002-10-21 00:47:00</da>
  <n>Initial release of the SOAP Builders Interop Test Suite for PEAR::SOAP</n>
  <f>30520</f>
- <g>https://pear.php.net/get/SOAP_Interop-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/SOAP_Interop-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

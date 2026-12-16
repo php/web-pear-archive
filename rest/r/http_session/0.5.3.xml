@@ -19,6 +19,6 @@ isExpired(), isIdled() and others.</d>
  <da>2006-09-17 04:47:40</da>
  <n>- implemented request #8717: HTTP_Session::replicate()</n>
  <f>11620</f>
- <g>https://pear.php.net/get/HTTP_Session-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

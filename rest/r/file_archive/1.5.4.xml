@@ -43,6 +43,6 @@ See http://poocl.la-grotte.org for a tutorial</d>
   but not if you exclusively use File_Archive::extract)
 +</n>
  <f>58042</f>
- <g>https://pear.php.net/get/File_Archive-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

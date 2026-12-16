@@ -34,6 +34,6 @@ Currently, the following decorators are provided:
  <n>- fixed bug #12525: moved t2xmlchk.php script to / baseinstalldir
 - fixed bug #12527: rewritten CacheMemory Decorator to properly prefetch pages</n>
  <f>57053</f>
- <g>https://pear.php.net/get/Translation2-2.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0RC3</g>
  <x xlink:href="package.2.0.0RC3.xml"/>
 </r>

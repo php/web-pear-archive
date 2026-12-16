@@ -28,6 +28,6 @@ PHP_UML:
  <da>2009-06-11 19:15:34</da>
  <n>* Fixes 2 strict warnings (static call to non-static method, assign by reference)</n>
  <f>516854</f>
- <g>https://pear.php.net/get/PHP_UML-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

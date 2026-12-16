@@ -19,6 +19,6 @@ Reimplemented Line::getDatafields() with a (hopefully) more robust
 version, thereby fixing a corner case and a bug with slash in station
 names.</n>
  <f>127100</f>
- <g>https://pear.php.net/get/File_Therion-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/File_Therion-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

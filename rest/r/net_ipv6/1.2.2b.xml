@@ -22,6 +22,6 @@
 The method may become a part of compress() in a stable release.
 #18976 Rok Potocnik spotted a missing range check for the netmask value while checking an IPv6 address.</n>
  <f>10185</f>
- <g>https://pear.php.net/get/Net_IPv6-1.2.2b.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.2.2b</g>
  <x xlink:href="package.1.2.2b.xml"/>
 </r>

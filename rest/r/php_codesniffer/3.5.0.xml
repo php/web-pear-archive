@@ -180,6 +180,6 @@
 - Fixed bug #2601 : Squiz.WhiteSpace.FunctionSpacing incorrect fix when spacing is 0
 - Fixed bug #2608 : PSR2 throws errors for use statements when multiple namespaces are defined in a file</n>
  <f>676099</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.5.0</g>
  <x xlink:href="package.3.5.0.xml"/>
 </r>

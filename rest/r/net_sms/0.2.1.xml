@@ -20,6 +20,6 @@ Update textmagic driver
 Fix tests
 Update SMPP driver for 0.4.0+</n>
  <f>21491</f>
- <g>https://pear.php.net/get/Net_SMS-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SMS-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

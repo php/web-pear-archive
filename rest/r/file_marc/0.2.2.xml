@@ -20,6 +20,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
 * Include MARCFLAT.php in distribution package
 * Update copyright dates</n>
  <f>40037</f>
- <g>https://pear.php.net/get/File_MARC-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>updated install-pear-nozlib.phar/go-pear.phar for PHP 5.2 fixes problems users have encountered
 (32-bit only had problem)</n>
  <f>2490587</f>
- <g>https://pear.php.net/get/pearweb-1.1.6.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.1.6</g>
  <x xlink:href="package.1.1.6.xml"/>
 </r>

@@ -19,6 +19,6 @@
  <n>First beta release. The API is fixed (except possible feature additions) by now. Please test this
                          release extensively to improve stability.</n>
  <f>12402</f>
- <g>https://pear.php.net/get/Image_Text-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

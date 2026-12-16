@@ -30,6 +30,6 @@ on lunar cycles).
   the number of empty days at the beginning of the month could be
   wrong when the adjust() method was called to fix an invalid date.</n>
  <f>49811</f>
- <g>https://pear.php.net/get/Calendar-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Calendar-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

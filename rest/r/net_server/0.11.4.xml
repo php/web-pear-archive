@@ -18,6 +18,6 @@
 - fixed notices in Fork.php
 - added missing dependencies</n>
  <f>8950</f>
- <g>https://pear.php.net/get/Net_Server-0.11.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-0.11.4</g>
  <x xlink:href="package.0.11.4.xml"/>
 </r>

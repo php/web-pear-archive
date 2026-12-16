@@ -42,6 +42,6 @@
  <da>2005-11-04 18:33:03</da>
  <n>* fix Bug #5865: doesn't work with PHP4.2.x</n>
  <f>276978</f>
- <g>https://pear.php.net/get/PEAR-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

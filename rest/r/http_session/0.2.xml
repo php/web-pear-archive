@@ -20,6 +20,6 @@ isExpired(), isIdled() and others.
  <da>2003-02-16 14:24:00</da>
  <n>Fixed method names, changed behavior of 'isNew()' method.</n>
  <f>8319</f>
- <g>https://pear.php.net/get/HTTP_Session-0.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

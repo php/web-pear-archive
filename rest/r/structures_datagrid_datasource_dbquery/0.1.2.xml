@@ -20,6 +20,6 @@ SQL query.</d>
 - in addition to 'GROUP BY', also 'DISTINCT' in queries needs special handling
   for determing the number of rows</n>
  <f>3873</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

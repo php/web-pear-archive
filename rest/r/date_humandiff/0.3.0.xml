@@ -24,6 +24,6 @@ A time difference of 65 seconds gets converted to &quot;a minute ago&quot;.</d>
 New feature:
 - Greek translation</n>
  <f>6131</f>
- <g>https://pear.php.net/get/Date_HumanDiff-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Date_HumanDiff-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

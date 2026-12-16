@@ -18,6 +18,6 @@
 * changed Wiki.php to use the new Parse/Default directory as the default directory
 * fixed interwiki regex so that page names starting with : are not honored (it was messing up wikilinks with 2 colons in the text)</n>
  <f>46425</f>
- <g>https://pear.php.net/get/Text_Wiki-0.25.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.25.0</g>
  <x xlink:href="package.0.25.0.xml"/>
 </r>

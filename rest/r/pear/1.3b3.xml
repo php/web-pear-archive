@@ -29,6 +29,6 @@
 * Better error detecting and reporting in &quot;install/upgrade&quot;
 * Various other bugfixes and cleanups</n>
  <f>86146</f>
- <g>https://pear.php.net/get/PEAR-1.3b3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.3b3</g>
  <x xlink:href="package.1.3b3.xml"/>
 </r>

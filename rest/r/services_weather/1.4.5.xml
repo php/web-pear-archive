@@ -21,6 +21,6 @@
  <n>- Metar.php
     o Fixed Bug #14732 Parsing weird TAFs _again_ (reported by Robin King)</n>
  <f>53045</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.5.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.5</g>
  <x xlink:href="package.1.4.5.xml"/>
 </r>

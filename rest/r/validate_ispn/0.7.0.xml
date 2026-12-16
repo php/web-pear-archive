@@ -26,6 +26,6 @@
 * PR #2: Fix 19668
 * PR #1: add composer</n>
  <f>6058</f>
- <g>https://pear.php.net/get/Validate_ISPN-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_ISPN-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

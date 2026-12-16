@@ -21,6 +21,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - fixed bug #13881: fix for relative links (introduced in v.2.4.5) may cause some
   issues with absolute links</n>
  <f>35544</f>
- <g>https://pear.php.net/get/Pager-2.4.7.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.7</g>
  <x xlink:href="package.2.4.7.xml"/>
 </r>

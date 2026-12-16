@@ -29,6 +29,6 @@ Changes:
 * Testing_DocTest_TestCase class now uses __get/__set methods;
 * Parser improvements in preparation for the next big refactoring.</n>
  <f>17026</f>
- <g>https://pear.php.net/get/Testing_DocTest-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Testing_DocTest-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

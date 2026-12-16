@@ -23,6 +23,6 @@ but more basic str_replace routine.
 * Small memory and speed optimizations
 - Pass by reference warnings</n>
  <f>9093</f>
- <g>https://pear.php.net/get/File_SearchReplace-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/File_SearchReplace-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

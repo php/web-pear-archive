@@ -28,6 +28,6 @@
  <n>* Reporting of byte index with get_current_position() more accurate on opening tags (thanks to Alexander Orlov at x-code.com)
 * All parser options now available to PHP versions lt 4.3.x, using implementation of html_entity_decode in PHP</n>
  <f>16039</f>
- <g>https://pear.php.net/get/XML_HTMLSax-2.1.1.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax-2.1.1</g>
  <x xlink:href="package.2.1.1.xml"/>
 </r>

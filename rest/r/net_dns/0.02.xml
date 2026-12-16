@@ -16,6 +16,6 @@
  <da>2002-08-15 16:42:00</da>
  <n>Supports TSIG signed DNS packets for generating DNS update packets (re: rfc2485)</n>
  <f>21143</f>
- <g>https://pear.php.net/get/Net_DNS-0.02.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-0.02</g>
  <x xlink:href="package.0.02.xml"/>
 </r>

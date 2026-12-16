@@ -43,6 +43,6 @@ Please give it a good testing !
 - Do no search Unit tests in this release, it is not yet ready, so I have removed
   them until RC1</n>
  <f>100831</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b4.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b4</g>
  <x xlink:href="package.1.8.0b4.xml"/>
 </r>

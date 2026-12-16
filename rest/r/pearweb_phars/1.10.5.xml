@@ -17,6 +17,6 @@
  <da>2017-03-06 13:32:00</da>
  <n>* Bug #21190: Proxy file missing from install-pear-nozlib.phar</n>
  <f>1192031</f>
- <g>https://pear.php.net/get/pearweb_phars-1.10.5.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.10.5</g>
  <x xlink:href="package.1.10.5.xml"/>
 </r>

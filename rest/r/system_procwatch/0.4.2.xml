@@ -20,6 +20,6 @@ A simple 'ps' fake for WinNT can be found at http://dev.iworks.at/ps/ps.zip
  <da>2004-06-12 09:32:07</da>
  <n>* Fixed Bug #1620 (XML_Parser)</n>
  <f>12757</f>
- <g>https://pear.php.net/get/System_ProcWatch-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/System_ProcWatch-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

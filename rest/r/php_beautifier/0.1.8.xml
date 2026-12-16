@@ -20,6 +20,6 @@
 - Bug fix [#5711]: Add newline with indent after class definition, with pear filter.
 -</n>
  <f>40187</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.8.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.8</g>
  <x xlink:href="package.0.1.8.xml"/>
 </r>

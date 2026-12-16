@@ -16,6 +16,6 @@
  <n>* fix Bug #10133: foreach() error when closing PEAR bug
 * enhance roadmap functionality - make it much easier to add/remove bugs from a roadmap</n>
  <f>875974</f>
- <g>https://pear.php.net/get/pearweb-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

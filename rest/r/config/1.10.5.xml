@@ -30,6 +30,6 @@
  * Fixed bugs #5033, #5835, #6294 Return only variables by reference as required by PHP 4.4 and 5.1.
  * Partial Fix for #6385 Allow colon in directive name in IniCommented to match IniFile.</n>
  <f>24412</f>
- <g>https://pear.php.net/get/Config-1.10.5.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.5</g>
  <x xlink:href="package.1.10.5.xml"/>
 </r>

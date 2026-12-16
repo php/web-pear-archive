@@ -76,6 +76,6 @@ Other Changes
 * fix null detection on postgres, - patch by Alistair MacDonald
 * free result columns as well as results after fetching all rows.</n>
  <f>55150</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

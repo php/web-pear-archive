@@ -31,6 +31,6 @@ http://mailhide.recaptcha.net/apikey</d>
 Bug #17383 Services_ReCaptcha::validate should not send request if empty
 chall/resp - izi</n>
  <f>10884</f>
- <g>https://pear.php.net/get/Services_ReCaptcha-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Services_ReCaptcha-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

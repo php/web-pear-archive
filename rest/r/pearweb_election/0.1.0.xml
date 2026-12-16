@@ -16,6 +16,6 @@
  <da>2009-04-27 22:41:43</da>
  <n>- dummy for the real release (pearweb wants initial package to be beta)</n>
  <f>14696</f>
- <g>https://pear.php.net/get/pearweb_election-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_election-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

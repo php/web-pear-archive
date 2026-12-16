@@ -21,6 +21,6 @@ It has support for HTTP transport, proxies and authentication.
 - Remove $GLOBALS['XML_RPC_twoslash'] since it's not used.  (danielc)
 - Bundle the tests with the package.  (danielc)</n>
  <f>18314</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC4.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC4</g>
  <x xlink:href="package.1.2.0RC4.xml"/>
 </r>

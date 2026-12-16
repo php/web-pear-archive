@@ -59,6 +59,6 @@
   * fix Bug #5132: pear info Blah.tgz reports optional deps as required
   * fix Bug #5135: pear info PEAR has notice with a13 installed</n>
  <f>265604</f>
- <g>https://pear.php.net/get/PEAR-1.4.0b1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0b1</g>
  <x xlink:href="package.1.4.0b1.xml"/>
 </r>

@@ -26,6 +26,6 @@ This version adds two new utility methods, that can speed up usage,
 fetchAll()  - does the $do-&gt;find() / while($do-&gt;fetch()) $ar[] = clone($do) loop, and more.
 whereAddIn() - allows you to quickly build IN queries, with correct escaping.</n>
  <f>68865</f>
- <g>https://pear.php.net/get/DB_DataObject-1.9.3.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.9.3</g>
  <x xlink:href="package.1.9.3.xml"/>
 </r>

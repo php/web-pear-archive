@@ -41,6 +41,6 @@
 open todo items:
 - added missing createIndex() method</n>
  <f>15803</f>
- <g>https://pear.php.net/get/MDB2_Driver_mssql-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mssql-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

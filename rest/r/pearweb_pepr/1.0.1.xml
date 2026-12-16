@@ -16,6 +16,6 @@
  <da>2009-04-29 23:10:10</da>
  <n>- Remove include/Damblan/Search/PEPr.php since it should be in the main package</n>
  <f>27500</f>
- <g>https://pear.php.net/get/pearweb_pepr-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_pepr-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

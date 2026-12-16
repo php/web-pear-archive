@@ -30,6 +30,6 @@
  * Add tests to confirm behaviour of Bug #8357. Do not believe it is fixable without removing
    features.</n>
  <f>26250</f>
- <g>https://pear.php.net/get/Config-1.10.7.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.7</g>
  <x xlink:href="package.1.10.7.xml"/>
 </r>

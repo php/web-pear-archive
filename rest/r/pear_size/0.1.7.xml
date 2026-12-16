@@ -16,6 +16,6 @@
  <n>* Fix Bug #14465: warning if files (which are registered as installed) are missing
 * Fix Bug #14474: channel selection doesn't work</n>
  <f>15276</f>
- <g>https://pear.php.net/get/PEAR_Size-0.1.7.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Size-0.1.7</g>
  <x xlink:href="package.0.1.7.xml"/>
 </r>

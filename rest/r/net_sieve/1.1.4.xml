@@ -20,6 +20,6 @@ sieve scripts.</d>
 * Added Request #8071 Enable the ability to toggle TLS support if available.
         * Added Request #8453 Clean up PHPDoc and comments</n>
  <f>13472</f>
- <g>https://pear.php.net/get/Net_Sieve-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

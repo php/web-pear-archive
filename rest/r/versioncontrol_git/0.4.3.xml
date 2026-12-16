@@ -23,6 +23,6 @@
 * Implement Feature #17283: Add ability to fetch remote branches [ebihara]
 * Implement Feature #17401: Add ability to fetch Git version [ebihara]</n>
  <f>14540</f>
- <g>https://pear.php.net/get/VersionControl_Git-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_Git-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

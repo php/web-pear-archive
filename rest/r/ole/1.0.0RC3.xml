@@ -16,6 +16,6 @@
  <n>Bug #19284:  RC2 breaks header in excel files from Spreadsheet_Excel_Writer
 Bug #21216:  Call to undefined method PEAR::OLE_PPS()</n>
  <f>14233</f>
- <g>https://pear.php.net/get/OLE-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/OLE-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

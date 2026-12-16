@@ -53,6 +53,6 @@ sybase:
 * Updated tableInfo() to cope with old versions of ASE that don't have
   sp_helpindex.  Bug 6683.</n>
  <f>131858</f>
- <g>https://pear.php.net/get/DB-1.7.9.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.9</g>
  <x xlink:href="package.1.7.9.xml"/>
 </r>

@@ -80,6 +80,6 @@ DB_ERROR_UNSUPPORTED.
 - mysql, mysql4:
 Removed unused argument &quot;$subject&quot; from modifyQuery().</n>
  <f>87652</f>
- <g>https://pear.php.net/get/DB-1.6.0RC3.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.0RC3</g>
  <x xlink:href="package.1.6.0RC3.xml"/>
 </r>

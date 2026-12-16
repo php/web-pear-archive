@@ -25,6 +25,6 @@ extension</d>
 * More comments added
 * Removed Tools/Exception.php, replaced with PEAR_Exception</n>
  <f>17885</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

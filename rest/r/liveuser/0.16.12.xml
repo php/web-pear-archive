@@ -65,6 +65,6 @@
 - fixed LiveUser::decryptPW(): added missing third parameter 'secret'
 - check if safe_mode is enabled in fileExists() to determine what algo to use (Bug #8296)</n>
  <f>77726</f>
- <g>https://pear.php.net/get/LiveUser-0.16.12.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.12</g>
  <x xlink:href="package.0.16.12.xml"/>
 </r>

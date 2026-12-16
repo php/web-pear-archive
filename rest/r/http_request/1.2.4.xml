@@ -21,6 +21,6 @@ Proxy Authentication, SSL, file uploads etc.
   chunked Transfer-encoding (bug #2792)
 * Improved inline documentation on constructor parameters (bug #2751)</n>
  <f>13212</f>
- <g>https://pear.php.net/get/HTTP_Request-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

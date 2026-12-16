@@ -30,6 +30,6 @@ supported depends on the exchange rate feed used).
   [mroch]
 * Added getRates() to return current rates in use [cross]</n>
  <f>10207</f>
- <g>https://pear.php.net/get/Services_ExchangeRates-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Services_ExchangeRates-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

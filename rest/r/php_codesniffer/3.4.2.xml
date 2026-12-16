@@ -27,6 +27,6 @@
 - Fixed bug #2465 : Excluding a sniff by path is not working
 - Fixed bug #2467 : PHP open/close tags inside CSS files are replaced with internal PHPCS token strings when auto fixing</n>
  <f>637880</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.4.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.4.2</g>
  <x xlink:href="package.3.4.2.xml"/>
 </r>

@@ -21,6 +21,6 @@
   -- Thanks to Joseph Zidell for the patch
 - Fixed bug #1782 : Incorrect detection of operator in ternary + anonymous function</n>
  <f>554343</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.2.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.2.1</g>
  <x xlink:href="package.3.2.1.xml"/>
 </r>

@@ -33,6 +33,6 @@
   Unit Tests suite used now .phpt format to solve problem of user/system file config
   modification (and restore in case of a crash: suggestion given by Christian Weiske)</n>
  <f>54695</f>
- <g>https://pear.php.net/get/PEAR_Info-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

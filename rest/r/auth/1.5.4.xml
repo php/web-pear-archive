@@ -35,6 +35,6 @@ the login data:
  <n>* Fixed Bug #11499: Redundant parameter in Auth_Container_SOAP5::_validateOptions()
 	 definition. Thanks to Koles Mihaly for spotting this.</n>
  <f>54478</f>
- <g>https://pear.php.net/get/Auth-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

@@ -21,6 +21,6 @@ and/or provide additional information as XMP.</d>
  <n>Bug #18063 	install to wrong dir
 QA release</n>
  <f>3944</f>
- <g>https://pear.php.net/get/Image_JpegXmpReader-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Image_JpegXmpReader-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

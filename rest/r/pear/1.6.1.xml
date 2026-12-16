@@ -50,6 +50,6 @@
   is not set [cellog]
 * fix Bug #11336: REST 1.0 - 1.1 inconcistency [tias]</n>
  <f>295780</f>
- <g>https://pear.php.net/get/PEAR-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

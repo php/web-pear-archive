@@ -38,6 +38,6 @@
  <da>2026-01-25 12:19:37</da>
  <n>* PR #164: don't use report_memleaks with 8.5+</n>
  <f>294251</f>
- <g>https://pear.php.net/get/PEAR-1.10.18.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.18</g>
  <x xlink:href="package.1.10.18.xml"/>
 </r>

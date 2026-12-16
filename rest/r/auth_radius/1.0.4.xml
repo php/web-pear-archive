@@ -19,6 +19,6 @@ If you are using MS-CHAP you need also the mhash and mcrypt extension.
  <da>2004-03-30 03:36:55</da>
  <n>* BugFix: wrong dependencies</n>
  <f>8232</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

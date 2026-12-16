@@ -38,6 +38,6 @@
  <da>2009-09-03 14:44:22</da>
  <n>* Fix  Bug #16547: The phar for PEAR installer uses ereg() which is deprecated [dufuz]</n>
  <f>291634</f>
- <g>https://pear.php.net/get/PEAR-1.9.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.9.0</g>
  <x xlink:href="package.1.9.0.xml"/>
 </r>

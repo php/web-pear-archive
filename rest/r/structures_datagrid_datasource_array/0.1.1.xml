@@ -19,6 +19,6 @@ base package for some other DataSource drivers like CSV or XML.</d>
   function in PHP code
 - this package is now licensed under the New BSD license</n>
  <f>2951</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

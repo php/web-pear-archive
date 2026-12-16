@@ -47,6 +47,6 @@ Bugfixes:
 * 'checked' attribute of checkbox was not cleared if adding checkbox to 
   a form submitted with this box unchecked (bug #11047)</n>
  <f>101172</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.8.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.8</g>
  <x xlink:href="package.3.2.8.xml"/>
 </r>

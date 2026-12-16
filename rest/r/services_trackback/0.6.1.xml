@@ -15,6 +15,6 @@
  <da>2006-02-24 06:42:01</da>
  <n>* Fix bug in naming of $_SERVER variables in Akismet spam plugin.</n>
  <f>18533</f>
- <g>https://pear.php.net/get/Services_Trackback-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Trackback-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

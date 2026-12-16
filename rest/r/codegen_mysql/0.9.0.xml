@@ -19,6 +19,6 @@
  <da>2007-05-10 13:22:56</da>
  <n>things stabelize, lets try to get near a release</n>
  <f>11797</f>
- <g>https://pear.php.net/get/CodeGen_MySQL-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_MySQL-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

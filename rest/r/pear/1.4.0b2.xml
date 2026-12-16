@@ -50,6 +50,6 @@
   * fix Bug #5285: Incorrect dependency on PEAR_RemoteInstall should be PEAR_RemoteInstaller
   * fix Bug #5322: Clean up docs and handling of exceptions</n>
  <f>266302</f>
- <g>https://pear.php.net/get/PEAR-1.4.0b2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0b2</g>
  <x xlink:href="package.1.4.0b2.xml"/>
 </r>

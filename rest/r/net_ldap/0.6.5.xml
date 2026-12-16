@@ -24,6 +24,6 @@ Net_LDAP layers itself on top of PHP's existing ldap extensions.
  <da>2004-03-10 07:17:28</da>
  <n>Bugfix release</n>
  <f>30302</f>
- <g>https://pear.php.net/get/Net_LDAP-0.6.5.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.6.5</g>
  <x xlink:href="package.0.6.5.xml"/>
 </r>

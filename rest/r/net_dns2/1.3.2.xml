@@ -20,6 +20,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - added some error messaging when the socket times out
 - before we cache the data, unset the rdata value; this was causing some JSON errors to be generated, and we don't need the data anyway.</n>
  <f>78345</f>
- <g>https://pear.php.net/get/Net_DNS2-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

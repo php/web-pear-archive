@@ -21,6 +21,6 @@ interface for handling CSV files.
 + added FILE_SORT_RANDOM mode (mike)
 + added File_Util::switchExt() (mike)</n>
  <f>15450</f>
- <g>https://pear.php.net/get/File-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/File-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

@@ -42,6 +42,6 @@ the login data:
     -Lorenzo Alberton &lt;l.alberton@quipo.it&gt; - Patch to use variable session variable name, untill now the variable auth was used
     -Marcos Neves &lt;maka3d@yahoo.com.br&gt; - Avaoid error when calling getAuthData() before the login</n>
  <f>24040</f>
- <g>https://pear.php.net/get/Auth-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

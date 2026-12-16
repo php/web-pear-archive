@@ -50,6 +50,6 @@ TODO:
 - Move error class to a new file
 - As PEAR in general requires now PHP 4.2, maybe drop BC compat in future</n>
  <f>9460</f>
- <g>https://pear.php.net/get/HTTP_Upload-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Upload-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

@@ -22,6 +22,6 @@
 php_beautifier --filters &quot;NewLines(before=if:switch:T_CLASS,after=T_COMMENT:function)
 ! Know issue: the comments have special rules for spacing. So, newlines before a token after a comment won't be created. Feature or Bug? You decide</n>
  <f>39830</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

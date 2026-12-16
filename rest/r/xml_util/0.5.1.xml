@@ -16,6 +16,6 @@
  <da>2003-09-26 20:07:00</da>
  <n>added default namespace parameter (optional) in splitQualifiedName() (requested by Sebastian Bergmann)</n>
  <f>6490</f>
- <g>https://pear.php.net/get/XML_Util-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

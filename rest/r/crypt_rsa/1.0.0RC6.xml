@@ -21,6 +21,6 @@ It uses one of the following extensions for math calculations:
  <n>+ added math wrapper for PHP GMP extension. See http://php.net/gmp for details about that extension.
 * fixed many small bugs. I do not remember all of them ;)</n>
  <f>17330</f>
- <g>https://pear.php.net/get/Crypt_RSA-1.0.0RC6.tgz</g>
+ <g>https://pear.php.net/get/Crypt_RSA-1.0.0RC6</g>
  <x xlink:href="package.1.0.0RC6.xml"/>
 </r>

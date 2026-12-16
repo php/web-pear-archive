@@ -21,6 +21,6 @@
  <n>o No longer barfs with no querystring
       o Now works with associative data array</n>
  <f>3271</f>
- <g>https://pear.php.net/get/Pager-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Pager-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

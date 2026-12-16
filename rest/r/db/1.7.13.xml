@@ -59,6 +59,6 @@ mysqli:
 sqlite:
 * Altered fetchInto() to remove extraneous quotes returned by SQLite.  Bug 11716.</n>
  <f>132246</f>
- <g>https://pear.php.net/get/DB-1.7.13.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.13</g>
  <x xlink:href="package.1.7.13.xml"/>
 </r>

@@ -21,6 +21,6 @@ byte-order ip addresses).
 context. Correctly read lines that only end in \n. Suppress PHP
 warnings.</n>
  <f>3706</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>* Fixed coding standards issues
            * Made beta as the package is documented and proven to work but the guidelines don't allow to make the first release stable</n>
  <f>3959</f>
- <g>https://pear.php.net/get/Net_DNSBL-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNSBL-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

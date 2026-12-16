@@ -16,6 +16,6 @@
  <n>* New Feature: Establish STARTTLS connection without authentication (add new param 'starttls') #17
 * BugFix: Del: deprecation warnings (PHP 8.1 E_DEPRECATED warnings when you provide null values) #20</n>
  <f>23221</f>
- <g>https://pear.php.net/get/Mail-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

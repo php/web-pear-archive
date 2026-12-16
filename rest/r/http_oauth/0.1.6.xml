@@ -15,6 +15,6 @@
  <da>2009-11-30 22:42:25</da>
  <n>* Fixed issue where oauth parameters were in the url's query string</n>
  <f>49339</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

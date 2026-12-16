@@ -23,6 +23,6 @@ Added autocomplete On/Off option
 The setValue Function use the callback, if the callback is not set, the function set the raw value.
 Fixed some HTML code for XHTML compatibilty</n>
  <f>13539</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Livesearch-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Livesearch-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

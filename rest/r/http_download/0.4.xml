@@ -26,6 +26,6 @@ Don't use with PHP's on-the-fly output compression, because files may be sent co
 * Modified the PCRE of setContentType() to allow additions like '; charset=UTF-8'
 * Added a check if ext/mime_magic is configured with a valid filename (avoiding fatal error)</n>
  <f>5463</f>
- <g>https://pear.php.net/get/HTTP_Download-0.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

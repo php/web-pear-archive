@@ -15,6 +15,6 @@
  <da>2017-08-24 15:52:31</da>
  <n>* Update dependency versions</n>
  <f>14759</f>
- <g>https://pear.php.net/get/Services_Yadis-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

@@ -42,6 +42,6 @@ Still more unit testing to do, but enough is fixed to warrant a new release
 * fix Bug #5243: importOptions() won't work with 2nd arg filled
 * fix Bug #5072: If channel not registered, addMaintainers() fails?</n>
  <f>71212</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a4</g>
  <x xlink:href="package.1.6.0a4.xml"/>
 </r>

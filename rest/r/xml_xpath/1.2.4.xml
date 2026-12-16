@@ -25,6 +25,6 @@ this class: http://sourceforge.net/projects/phpxpath</d>
  <da>2007-08-04 16:29:56</da>
  <n>QA release: Fix E_NOTICE when returning result in evaluate()</n>
  <f>19028</f>
- <g>https://pear.php.net/get/XML_XPath-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/XML_XPath-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

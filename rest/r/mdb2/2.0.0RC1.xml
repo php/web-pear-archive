@@ -74,6 +74,6 @@ portability. Among other things MDB2 features:
 - added &quot;idxname_format&quot; as option similar to &quot;seqname_format&quot;
 - fixed bug in API calls inside autoExecute() (bug #6286)</n>
  <f>90245</f>
- <g>https://pear.php.net/get/MDB2-2.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0RC1</g>
  <x xlink:href="package.2.0.0RC1.xml"/>
 </r>

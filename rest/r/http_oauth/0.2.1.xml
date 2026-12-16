@@ -15,6 +15,6 @@
  <da>2010-12-29 20:24:55</da>
  <n>* Fixed #18161.  Removed incorrect code coverage directory inclusion from package.xml</n>
  <f>54087</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

@@ -22,6 +22,6 @@ Localizing Numbers, DateTime and currency is also implemented.
 * some E_ALL fixes
 * I18N_Message add option 'caseSensitive'</n>
  <f>28898</f>
- <g>https://pear.php.net/get/I18N-0.8.5.tgz</g>
+ <g>https://pear.php.net/get/I18N-0.8.5</g>
  <x xlink:href="package.0.8.5.xml"/>
 </r>

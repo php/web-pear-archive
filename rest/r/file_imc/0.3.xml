@@ -22,6 +22,6 @@ is the use of a factory pattern.  Again, see the examples.
 * Cleaned up error handling to let the user app have control (File_IMC_Build::raiseError() no longer passes a PEAR_ERROR_* to PEAR::raiseError()) (thanks, Greg)
 * Minor documentation additions/modifications (thanks, Greg)</n>
  <f>20369</f>
- <g>https://pear.php.net/get/File_IMC-0.3.tgz</g>
+ <g>https://pear.php.net/get/File_IMC-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

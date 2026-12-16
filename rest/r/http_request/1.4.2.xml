@@ -24,6 +24,6 @@ Proxy Authentication, SSL, file uploads etc.</d>
 * download-progress.php example was broken since 1.4.0 due to addition of 
   'connect' and 'disconnect' events. Now works again.</n>
  <f>16398</f>
- <g>https://pear.php.net/get/HTTP_Request-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

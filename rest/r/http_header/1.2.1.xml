@@ -23,6 +23,6 @@ Bug #5404 Headers cannot be unset
 Package 2.0
 SVN layout</n>
  <f>10682</f>
- <g>https://pear.php.net/get/HTTP_Header-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

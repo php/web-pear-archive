@@ -32,6 +32,6 @@ a new class.
 + fixed bug #4607 -- The span class=&quot;hl-brackets&quot; shall not include the spaces before
 + fixed bug #4608 -- Tabs not expanded in list mode</n>
  <f>118450</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.6.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.6</g>
  <x xlink:href="package.0.6.6.xml"/>
 </r>

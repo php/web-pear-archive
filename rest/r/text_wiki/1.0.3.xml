@@ -18,6 +18,6 @@ Used for versatile transformers as well as converters.
  <da>2005-11-08 14:09:59</da>
  <n>This is a bug fix release, the Bug #5863: mixed &lt;ul&gt; &lt;ol&gt; when using * and # fix introduced a potential BBC: Bug #5879 Nested lists to do not parse properly in Text_Wiki</n>
  <f>63050</f>
- <g>https://pear.php.net/get/Text_Wiki-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

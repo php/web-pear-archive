@@ -24,6 +24,6 @@ for example the view of a progress bar.</d>
 * Fatal error: Cannot redeclare ftp_connect() in ./Net_FTP/Net/FTP/Socket.php
 * remove error_reporting (for PEAR QA team)</n>
  <f>35763</f>
- <g>https://pear.php.net/get/Net_FTP-1.4.0a3.tgz</g>
+ <g>https://pear.php.net/get/Net_FTP-1.4.0a3</g>
  <x xlink:href="package.1.4.0a3.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>Fixed bug #3084 getDocData('copyright') returns null. The code has been
 reformatted so that spacing is all tabs.</n>
  <f>5866</f>
- <g>https://pear.php.net/get/XML_NITF-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/XML_NITF-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

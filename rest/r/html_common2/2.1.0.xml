@@ -21,6 +21,6 @@
 * Unit tests properly run under recent PHPUnit versions and from SVN checkout
 * Coding standards fixes</n>
  <f>8630</f>
- <g>https://pear.php.net/get/HTML_Common2-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

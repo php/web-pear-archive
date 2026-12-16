@@ -26,6 +26,6 @@ There's very need of people contributing:
 * basic support to format compound datetime values
 * current format may now be overriden by passing a format constant as second parameter to the format* methods</n>
  <f>19376</f>
- <g>https://pear.php.net/get/I18Nv2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

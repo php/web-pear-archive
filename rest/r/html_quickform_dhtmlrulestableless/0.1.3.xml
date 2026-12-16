@@ -32,6 +32,6 @@ echo $renderer-&gt;toHtml();</d>
   example file (usage code optimized, added some new elements, added a CSS class
   for the required note)</n>
  <f>4706</f>
- <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

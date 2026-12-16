@@ -18,6 +18,6 @@ provided that handle special cases (i.e. HTTP_Header_Cache).
  <da>2003-09-19 14:08:00</da>
  <n>* redirect sends session id by default when trans_sid=1, behaviour has changed!</n>
  <f>6001</f>
- <g>https://pear.php.net/get/HTTP_Header-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

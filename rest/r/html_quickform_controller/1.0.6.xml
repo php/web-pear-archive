@@ -25,6 +25,6 @@ Cool features:
  <n>Fixed bug #6110: HTML_QuickForm::validate() can throw a PEAR_Error, but there 
 were no checks made for it.</n>
  <f>16378</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

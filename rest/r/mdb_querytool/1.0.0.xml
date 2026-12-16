@@ -31,6 +31,6 @@ written by Wolfram Kriesing and Paolo Panto (vision:produktion, wk@visionp.de).
 - fully tested with MySQL, PostgreSQL and Firebird/Interbase
   (added a new testsuite using SimpleTest)</n>
  <f>38935</f>
- <g>https://pear.php.net/get/MDB_QueryTool-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/MDB_QueryTool-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

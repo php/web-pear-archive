@@ -16,6 +16,6 @@
  <n>- Reduce peak memory usage when sending large files. (Request 17887)
 - Adding support for proxy authentication. (Request 17358)</n>
  <f>12262</f>
- <g>https://pear.php.net/get/Net_SMTP-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

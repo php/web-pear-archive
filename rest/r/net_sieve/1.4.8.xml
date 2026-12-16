@@ -17,6 +17,6 @@
 * Fixed various PHP deprecation warnings
 * PHPDoc fixes</n>
  <f>17120</f>
- <g>https://pear.php.net/get/Net_Sieve-1.4.8.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.4.8</g>
  <x xlink:href="package.1.4.8.xml"/>
 </r>

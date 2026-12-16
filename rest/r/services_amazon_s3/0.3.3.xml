@@ -25,6 +25,6 @@ Features:
  <da>2011-04-19 15:21:56</da>
  <n>* Fixed Bug #18457 - Stream Wrapper ignores various writing modes.</n>
  <f>30610</f>
- <g>https://pear.php.net/get/Services_Amazon_S3-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_S3-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

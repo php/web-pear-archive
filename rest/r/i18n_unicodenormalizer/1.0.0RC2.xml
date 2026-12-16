@@ -21,6 +21,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
  <da>2007-07-07 07:01:57</da>
  <n>* Changed the AllTests main class name to comply with the QA PEAR-wide unit test</n>
  <f>2153142</f>
- <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

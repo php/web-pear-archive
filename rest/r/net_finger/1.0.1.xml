@@ -16,6 +16,6 @@
  <n>* Switch to package2.xml
 * Fix coding standard violations</n>
  <f>1618</f>
- <g>https://pear.php.net/get/Net_Finger-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Finger-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

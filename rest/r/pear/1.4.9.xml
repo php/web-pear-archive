@@ -47,6 +47,6 @@ users who use --packagingroot may find that installation fails
 * fix Bug #7165: warnings in pear
 * fix Bug #7075: PEAR_PackageFile_v2 :: setLogger failed on autodetection</n>
  <f>283443</f>
- <g>https://pear.php.net/get/PEAR-1.4.9.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.9</g>
  <x xlink:href="package.1.4.9.xml"/>
 </r>

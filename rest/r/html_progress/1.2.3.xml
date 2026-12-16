@@ -44,6 +44,6 @@ Features:
 - API documentation auto-generation is back (no more 404 error on PEAR website)
 - improved API doc reading and removed unnecessary stuff (unit testcases, ...)</n>
  <f>645557</f>
- <g>https://pear.php.net/get/HTML_Progress-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

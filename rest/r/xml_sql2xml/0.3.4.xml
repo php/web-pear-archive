@@ -17,6 +17,6 @@ It relies on the DOMXML extension of PHP.</d>
  <da>2008-03-24 10:53:05</da>
  <n>* Change licence to the new BSD License (see http://www.opensource.org/licenses/bsd-license.php)</n>
  <f>18952</f>
- <g>https://pear.php.net/get/XML_sql2xml-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/XML_sql2xml-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

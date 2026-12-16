@@ -93,6 +93,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
   + examples no longer contain liveuser schema related statements; use the
     generic LiveUser schema files instead</n>
  <f>172778</f>
- <g>https://pear.php.net/get/LiveUser-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

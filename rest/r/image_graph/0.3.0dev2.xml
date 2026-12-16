@@ -75,6 +75,6 @@
 * Removed default Image_Graph logo
 * Removed _graphWidth() and _graphHeight(), they are now handled by the driver</n>
  <f>143229</f>
- <g>https://pear.php.net/get/Image_Graph-0.3.0dev2.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.3.0dev2</g>
  <x xlink:href="package.0.3.0dev2.xml"/>
 </r>

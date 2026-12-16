@@ -25,6 +25,6 @@ Cool features:
  <n>Fixed bug #8687: defaults for checkboxes and multiselects were not correctly
 applied in non-modal forms if the user haven't seen the page containing them.</n>
  <f>16565</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

@@ -20,6 +20,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - added a simple local cache feature using shared memory (shmop extension) or using a flat fille. This feature is disabled by default.
 - added support for the ATMA resource record (supported in Windows)</n>
  <f>56586</f>
- <g>https://pear.php.net/get/Net_DNS2-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

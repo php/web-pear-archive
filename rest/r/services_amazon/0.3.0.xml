@@ -27,6 +27,6 @@ Services_Amazon:
 * Fixed Request #4030
 * Added a new class Services_AmazonECS4 using Amazon E-Commerce Service version 4.0</n>
  <f>15161</f>
- <g>https://pear.php.net/get/Services_Amazon-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

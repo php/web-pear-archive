@@ -16,6 +16,6 @@
  <n>- The sql handler wasn't honoring custom SQL insertion statements. (Bug 12734)
 - The display handler now has a configurable line format. (Request 12781)</n>
  <f>40959</f>
- <g>https://pear.php.net/get/Log-1.9.14.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.14</g>
  <x xlink:href="package.1.9.14.xml"/>
 </r>

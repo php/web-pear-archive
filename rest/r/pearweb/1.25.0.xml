@@ -32,6 +32,6 @@ Upgrade of Services_ProjectHoneyPot
 Upgrade of Horde_Text_Diff
 See https://github.com/pear/pearweb/commits/master for full details</n>
  <f>571737</f>
- <g>https://pear.php.net/get/pearweb-1.25.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.25.0</g>
  <x xlink:href="package.1.25.0.xml"/>
 </r>

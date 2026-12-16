@@ -40,6 +40,6 @@
   * enabled relative xpath queries differently, in_xpathQuery = array(query, node) for relative...
   * added relative xpath queries for the _quick_evaluate feature</n>
  <f>17826</f>
- <g>https://pear.php.net/get/XML_XPath-1.2.tgz</g>
+ <g>https://pear.php.net/get/XML_XPath-1.2</g>
  <x xlink:href="package.1.2.xml"/>
 </r>

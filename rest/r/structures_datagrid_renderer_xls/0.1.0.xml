@@ -21,6 +21,6 @@ PEAR::Spreadsheet_Excel_Writer.</d>
   and Format objects (thanks Vincent Vermersch for these requests)
 - bug #7534: version and encoding need to be set for the workbook / worksheet</n>
  <f>4060</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XLS-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XLS-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

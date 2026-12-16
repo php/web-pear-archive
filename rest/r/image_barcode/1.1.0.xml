@@ -31,6 +31,6 @@ This breaks backwards compatibility for people using drivers directly
 which is always a big NO-NO. If your application breaks, it's your chance
 to use the class properly.</n>
  <f>13024</f>
- <g>https://pear.php.net/get/Image_Barcode-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

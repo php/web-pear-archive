@@ -33,6 +33,6 @@ This frontend's most valuable features are:
  * Fix Bug #11029: Post Install Error Message - Depreciated Function Call [tias]
  * Implement Feature #10887: list-category for channels like pearified.com [tias]</n>
  <f>54796</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

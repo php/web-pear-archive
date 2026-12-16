@@ -19,6 +19,6 @@
    #592: transport_https stops on HTTP 500 
    #466: mime_part line ending</n>
  <f>67608</f>
- <g>https://pear.php.net/get/SOAP-0.8RC3.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.8RC3</g>
  <x xlink:href="package.0.8RC3.xml"/>
 </r>

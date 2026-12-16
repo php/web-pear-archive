@@ -16,6 +16,6 @@
  <n>Beta release after 8 months of tests.
 Included predefined functions like sqrt(), atan(), acos(), asin().</n>
  <f>5609</f>
- <g>https://pear.php.net/get/Math_Derivative-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Derivative-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

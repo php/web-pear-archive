@@ -20,6 +20,6 @@ The 'sql' handler can now use a user-defined sequence.
 
 The 'composite' handler now properly closes all of its children. (Bug 1947)</n>
  <f>30453</f>
- <g>https://pear.php.net/get/Log-1.8.5.tgz</g>
+ <g>https://pear.php.net/get/Log-1.8.5</g>
  <x xlink:href="package.1.8.5.xml"/>
 </r>

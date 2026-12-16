@@ -20,6 +20,6 @@ Bugs fixed since 0.9.7:
 * Bug #6407: stream_read(): Range one byte too long
 * Bug #7714: End of file marker not set in stream_read</n>
  <f>7622</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Client-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Client-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

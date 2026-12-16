@@ -30,6 +30,6 @@ from either structure to another (from XML into DB).
 - enhancing getChildren method, now you can get children for more than one level
 - moving the examples to docs and making TreeView and TreeEditor work properly with new php versions</n>
  <f>45817</f>
- <g>https://pear.php.net/get/Tree-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

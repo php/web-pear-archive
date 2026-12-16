@@ -22,6 +22,6 @@ from your PHP application through network communication using UDP.</d>
 Bug fixes:
 - unit tests suites are now also PHP 5.3 E_STRICT compatible</n>
  <f>350025</f>
- <g>https://pear.php.net/get/Net_Growl-2.2.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Growl-2.2.2</g>
  <x xlink:href="package.2.2.2.xml"/>
 </r>

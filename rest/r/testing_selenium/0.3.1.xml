@@ -33,6 +33,6 @@ the Selenium RC Server.  (The Selenium Server is a Java application.)</d>
  <n>- Removed the driver options to avoid confusion(&quot;curl&quot; option was removed).
 - Removed selenium-server.jar from package. Please download from http://openqa.org/.</n>
  <f>23369</f>
- <g>https://pear.php.net/get/Testing_Selenium-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Testing_Selenium-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

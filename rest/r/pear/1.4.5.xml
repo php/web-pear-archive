@@ -48,6 +48,6 @@
 * fix Bug #5958: strange error on mistyping
 * fix Bug #5959: patch: pear makerpm produces RPMs that do not uninstall/upgrade cleanly</n>
  <f>277491</f>
- <g>https://pear.php.net/get/PEAR-1.4.5.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.5</g>
  <x xlink:href="package.1.4.5.xml"/>
 </r>

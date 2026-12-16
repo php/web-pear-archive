@@ -17,6 +17,6 @@
  <n>Various bugs. Remove auto setting of default url to '/' if a url is supplied
 to the constructor. May cause BC issues.</n>
  <f>4305</f>
- <g>https://pear.php.net/get/Net_URL-1.0.8.tgz</g>
+ <g>https://pear.php.net/get/Net_URL-1.0.8</g>
  <x xlink:href="package.1.0.8.xml"/>
 </r>

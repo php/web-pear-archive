@@ -19,6 +19,6 @@
 - Fixed bug #9334; Now installs into PEAR/Net/
 - Fixed bug #9341; Now permits $e-&gt;getCode();</n>
  <f>8515</f>
- <g>https://pear.php.net/get/Net_MPD-0.3.0dev.tgz</g>
+ <g>https://pear.php.net/get/Net_MPD-0.3.0dev</g>
  <x xlink:href="package.0.3.0dev.xml"/>
 </r>

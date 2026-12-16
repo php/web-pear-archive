@@ -31,6 +31,6 @@
       a DBA database using SQL. See test_sql_dba.php for examples.
     * General fixes/cleanups/messups</n>
  <f>31795</f>
- <g>https://pear.php.net/get/DBA-0.17.tgz</g>
+ <g>https://pear.php.net/get/DBA-0.17</g>
  <x xlink:href="package.0.17.xml"/>
 </r>

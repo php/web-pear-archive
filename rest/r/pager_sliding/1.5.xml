@@ -23,6 +23,6 @@ This package is now deprecated in favour of PEAR::Pager v.2.x.
 - fixed getPerPageSelectBox() to store _perPage inside a session
 - other small fixes</n>
  <f>10331</f>
- <g>https://pear.php.net/get/Pager_Sliding-1.5.tgz</g>
+ <g>https://pear.php.net/get/Pager_Sliding-1.5</g>
  <x xlink:href="package.1.5.xml"/>
 </r>

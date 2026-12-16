@@ -19,6 +19,6 @@
  <n>- fixed JavaScript code generation for group rules (added via addGroupRule())
 - example file: added new group rule for the group of radio buttons</n>
  <f>6059</f>
- <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

@@ -32,6 +32,6 @@ Services_Amazon:
 Services_Amazon (Amazon.php):
 * Fixed Bug #6605: reference to NULL element</n>
  <f>17491</f>
- <g>https://pear.php.net/get/Services_Amazon-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

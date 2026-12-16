@@ -21,6 +21,6 @@ SQL-Statements and execute them.</d>
  <n>* fixed bug #10073: bug with empty() and 0 in _localeSafeImplode()
 * fixed Coding Standards</n>
  <f>45655</f>
- <g>https://pear.php.net/get/DB_QueryTool-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/DB_QueryTool-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

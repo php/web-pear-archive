@@ -44,6 +44,6 @@ hooks into parsing to catch information.
 This release is only to show people the beginnings of the project.  Tons of
 things will change internally.</n>
  <f>51789</f>
- <g>https://pear.php.net/get/PHP_Parser-0.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Parser-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

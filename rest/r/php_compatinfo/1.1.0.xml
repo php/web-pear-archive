@@ -26,6 +26,6 @@ which shows which functions require which version and CLI output script</d>
 
   Don't forget to have a look on usage example (tests/checkMax.php)</n>
  <f>53963</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

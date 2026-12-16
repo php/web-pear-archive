@@ -21,6 +21,6 @@ to obtain the user's id - including your own code.
  <da>2003-01-16 21:36:00</da>
  <n>Bugfix release: The constructor (and everything else :S) now works.</n>
  <f>3647</f>
- <g>https://pear.php.net/get/Auth_PrefManager-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

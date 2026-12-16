@@ -21,6 +21,6 @@ interface is not yet affected by this change.  Expect this to happen in
 a future release.
 * Switched from XML to Serialized PHP as the internal data encoding format.</n>
  <f>13381</f>
- <g>https://pear.php.net/get/Services_Yahoo-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Yahoo-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

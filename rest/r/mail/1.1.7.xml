@@ -19,6 +19,6 @@
 - Mail::factory() now returns object references without generating PHP warnings.
 - The SMTP backend now supports a 'persist' parameter which allows the internal SMTP connection object to be reused over multiple calls to the send() method. (Bug 4122)</n>
  <f>16165</f>
- <g>https://pear.php.net/get/Mail-1.1.7.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.7</g>
  <x xlink:href="package.1.1.7.xml"/>
 </r>

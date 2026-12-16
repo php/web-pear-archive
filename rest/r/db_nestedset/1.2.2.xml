@@ -35,6 +35,6 @@ FIXES
  o Fixed bug that had crept in so that $aliasFields was not working
  o Doc and style fixes</n>
  <f>23837</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

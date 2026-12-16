@@ -50,6 +50,6 @@
   * Fix Bug #3612: fatal error in PEAR_Downloader_Package
   * Use 1.2.0 as recommended version of XML_RPC</n>
  <f>242974</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a2</g>
  <x xlink:href="package.1.4.0a2.xml"/>
 </r>

@@ -24,6 +24,6 @@
  <da>2013-01-22 14:04:52</da>
  <n>* Now also validate the form of bank sort codes.</n>
  <f>7453</f>
- <g>https://pear.php.net/get/Validate_IE-1.1.0a1.tgz</g>
+ <g>https://pear.php.net/get/Validate_IE-1.1.0a1</g>
  <x xlink:href="package.1.1.0a1.xml"/>
 </r>

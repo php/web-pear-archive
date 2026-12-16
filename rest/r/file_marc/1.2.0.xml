@@ -20,6 +20,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
   * Support regular expression matching of subfields (thanks Waldemar Bartikowski!)
   * Fix deletion of multiple subfields at once (thanks Dan Michael O. Heggø!)</n>
  <f>96339</f>
- <g>https://pear.php.net/get/File_MARC-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

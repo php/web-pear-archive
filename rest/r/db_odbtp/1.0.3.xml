@@ -19,6 +19,6 @@ It can be used to remotely access any Win32-ODBC accessible database from any pl
 * Added override for quoteIdentifier() method.
 * Changed DB::assertExtension to PEAR::loadExtension to fix Bug #3684.</n>
  <f>13610</f>
- <g>https://pear.php.net/get/DB_odbtp-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/DB_odbtp-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

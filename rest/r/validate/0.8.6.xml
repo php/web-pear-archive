@@ -29,6 +29,6 @@ Remove some broken unit tests
 Separate the date() check and date() check that requires PEAR::Date
 Use correct SPDX license identifier</n>
  <f>21840</f>
- <g>https://pear.php.net/get/Validate-0.8.6.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.6</g>
  <x xlink:href="package.0.8.6.xml"/>
 </r>

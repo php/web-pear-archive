@@ -18,6 +18,6 @@
 - Fixed the firebug unit test.
 - Simplified the PEAR_LOG_ALL and PEAR_LOG_NONE constants.</n>
  <f>40971</f>
- <g>https://pear.php.net/get/Log-1.9.16.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.16</g>
  <x xlink:href="package.1.9.16.xml"/>
 </r>

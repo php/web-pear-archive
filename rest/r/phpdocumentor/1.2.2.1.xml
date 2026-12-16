@@ -86,6 +86,6 @@ download phpDocumentor 1.2.2 from http://www.phpdoc.org.
  [ 791131 ] old PHP version bug in output, if define contains &quot;(&quot;
  [ 791291 ] ignoretags handling incorrectly looks for ignore-tags</n>
  <f>2659966</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.2.2.1.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.2.2.1</g>
  <x xlink:href="package.1.2.2.1.xml"/>
 </r>

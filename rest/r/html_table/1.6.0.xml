@@ -55,6 +55,6 @@ $head-&gt;setCellContents(...);
 $body-&gt;setCellContents(...);
 echo $table-&gt;toHtml();  // &lt;tfoot&gt; will not be rendered</n>
  <f>8522</f>
- <g>https://pear.php.net/get/HTML_Table-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

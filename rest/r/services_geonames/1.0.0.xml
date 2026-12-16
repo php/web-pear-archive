@@ -34,6 +34,6 @@ For more information please visit:
  <n>* fixed bug #17101: Unit tests fail (64 bit systems),
 * fixed package.xml to allow installation via pyrus.</n>
  <f>48823</f>
- <g>https://pear.php.net/get/Services_GeoNames-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Services_GeoNames-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

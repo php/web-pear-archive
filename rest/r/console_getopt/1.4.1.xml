@@ -16,6 +16,6 @@ short and long options.</d>
  <da>2015-07-20 22:43:12</da>
  <n>* Fix unit test on PHP 7 [cweiske]</n>
  <f>5580</f>
- <g>https://pear.php.net/get/Console_Getopt-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

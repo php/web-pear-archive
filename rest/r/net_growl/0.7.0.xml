@@ -20,6 +20,6 @@ from your PHP application through network communication using UDP.
  <da>2006-03-31 06:00:03</da>
  <n>Initial release</n>
  <f>5176</f>
- <g>https://pear.php.net/get/Net_Growl-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Growl-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

@@ -42,6 +42,6 @@
 * Implement Feature #10526: anonymous patch registration like bug tracker registration [cellog]
 * Implement Feature #10582: shunt Bug System/Website/PEPr bugs to pearweb package [cellog]</n>
  <f>935154</f>
- <g>https://pear.php.net/get/pearweb-1.12.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.12.0</g>
  <x xlink:href="package.1.12.0.xml"/>
 </r>

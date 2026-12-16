@@ -17,6 +17,6 @@
  <n>* Stable Release
 * Removed File_Passwd_Common::__clone()</n>
  <f>22601</f>
- <g>https://pear.php.net/get/File_Passwd-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/File_Passwd-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

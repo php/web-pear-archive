@@ -23,6 +23,6 @@
 * Added Services_Twitter_Search::trends() method (jstump)
 * Added Services_Twitter_Search::query() method (jstump)</n>
  <f>13870</f>
- <g>https://pear.php.net/get/Services_Twitter-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -22,6 +22,6 @@
   when trying to upgrade a package still in xml 1.0 to a new version
   in package xml 2.0. (Thanks to J&amp;ouml;rg Wegner)</n>
  <f>51049</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

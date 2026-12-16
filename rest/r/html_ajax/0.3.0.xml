@@ -31,6 +31,6 @@
    Update and cleaned up the examples
    Pass errors from sync calls to HTML_AJAX.onError</n>
  <f>88929</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

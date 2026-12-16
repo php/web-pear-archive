@@ -20,6 +20,6 @@ which shows which functions require which version and CLI output script
  <n>Added Request #3656
 Fixed Bug #3657</n>
  <f>133779</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC5.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC5</g>
  <x xlink:href="package.1.0.0RC5.xml"/>
 </r>

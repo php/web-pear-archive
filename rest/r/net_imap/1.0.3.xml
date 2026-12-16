@@ -16,6 +16,6 @@
  <da>2004-09-25 11:19:47</da>
  <n>* Fixed bug #2379 (Yes it was a copy-paste bug!) Thanks to omicron at mighty dot co dot za</n>
  <f>27192</f>
- <g>https://pear.php.net/get/Net_IMAP-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

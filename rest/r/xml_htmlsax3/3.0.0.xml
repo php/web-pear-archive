@@ -36,6 +36,6 @@ Fixed bug #12159 not clarified license [hfuecks]
 
 This package is now dual licensed under PHP license v3.01 and LGPL 3.0</n>
  <f>19488</f>
- <g>https://pear.php.net/get/XML_HTMLSax3-3.0.0.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax3-3.0.0</g>
  <x xlink:href="package.3.0.0.xml"/>
 </r>

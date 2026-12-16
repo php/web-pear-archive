@@ -29,6 +29,6 @@ this class: http://sourceforge.net/projects/phpxpath
 * adapted the error handling (toggg)
 * refactored example, added function microtime_float to replace inexistant systime() (toggg)</n>
  <f>19189</f>
- <g>https://pear.php.net/get/XML_XPath-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/XML_XPath-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

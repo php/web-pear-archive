@@ -18,6 +18,6 @@
  <n>* Deep changes of PHP_Beautifier_Batch: All the real work is done by subclasses of PHP_Beautifier_Batch (Strategy Pattern?)
     * Add dependency on Archive_Tar, version 1.19 for batch output.</n>
  <f>27491</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.0.5.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.0.5</g>
  <x xlink:href="package.0.0.5.xml"/>
 </r>

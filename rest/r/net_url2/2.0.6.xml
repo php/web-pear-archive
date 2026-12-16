@@ -16,6 +16,6 @@
  <da>2014-06-21 02:14:39</da>
  <n>* Fixed #20304: file:// URI gets crippled</n>
  <f>17760</f>
- <g>https://pear.php.net/get/Net_URL2-2.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.0.6</g>
  <x xlink:href="package.2.0.6.xml"/>
 </r>

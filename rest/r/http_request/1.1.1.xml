@@ -17,6 +17,6 @@ Proxy Authentication, SSL, redirection etc.
  <da>2003-01-30 14:23:00</da>
  <n>Added redirect support. Net_URL 1.0.7 is now required.</n>
  <f>6874</f>
- <g>https://pear.php.net/get/HTTP_Request-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

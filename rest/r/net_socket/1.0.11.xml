@@ -23,6 +23,6 @@
 - Wrong PHP version dependency and socket_* function aliases (Bug #18438)
 - Incomplete gets() method description (Bug #19557)</n>
  <f>5950</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.11.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.11</g>
  <x xlink:href="package.1.0.11.xml"/>
 </r>

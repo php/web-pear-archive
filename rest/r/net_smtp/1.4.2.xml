@@ -15,6 +15,6 @@
  <da>2010-03-08 05:56:46</da>
  <n>Fixing header string quoting in data(). (Bug #17199)</n>
  <f>11826</f>
- <g>https://pear.php.net/get/Net_SMTP-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

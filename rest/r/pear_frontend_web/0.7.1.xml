@@ -25,6 +25,6 @@ This frontend's most valuable features are:
 + Bug #11300  array_walk_recursive() is a PHP 5 only function
 * Colorize and auto-url some output (eg pear install is now much more clear for novice users)</n>
  <f>52321</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

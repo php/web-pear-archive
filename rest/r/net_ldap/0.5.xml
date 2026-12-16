@@ -28,6 +28,6 @@ Net-Ldap layers itself on top of PHP's existing ldap extensions.
 
 The new Net_ldap_entry::modify() method seems to work very nice now.</n>
  <f>19883</f>
- <g>https://pear.php.net/get/Net_LDAP-0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

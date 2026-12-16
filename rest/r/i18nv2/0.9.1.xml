@@ -52,6 +52,6 @@ FINAL NOTE:
  <da>2004-11-01 10:52:05</da>
  <n>* Fixed serious bug in I18Nv2::setLocale()</n>
  <f>158154</f>
- <g>https://pear.php.net/get/I18Nv2-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

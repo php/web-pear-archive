@@ -19,6 +19,6 @@
 - fixes bug #1945 (removed some variables that have been left over from Net_Server_Driver_Sequential)
 - fixed Request #1946 (improved debug output)</n>
  <f>9226</f>
- <g>https://pear.php.net/get/Net_Server-0.12.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-0.12.0</g>
  <x xlink:href="package.0.12.0.xml"/>
 </r>

@@ -17,6 +17,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
  <n>- Fixed bug 12249: Php Server backend does not pass encoding to response object 
 - Fixed bug 12884: Bogus User-agent header</n>
  <f>49222</f>
- <g>https://pear.php.net/get/XML_RPC2-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

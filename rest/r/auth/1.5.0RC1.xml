@@ -44,6 +44,6 @@ the login data:
 * Add ability to pass an instanciated DB, MDB or MDB2 database connection to each
   of the respective Auth Containers.</n>
  <f>53931</f>
- <g>https://pear.php.net/get/Auth-1.5.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.5.0RC1</g>
  <x xlink:href="package.1.5.0RC1.xml"/>
 </r>

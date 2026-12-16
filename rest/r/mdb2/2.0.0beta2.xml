@@ -97,6 +97,6 @@ stable release.
 - applied several fixes to the PEAR::DB wrapper
 - fixed a typo in MDB2_Driver_Reverse_pgsql::tableInfo()</n>
  <f>176377</f>
- <g>https://pear.php.net/get/MDB2-2.0.0beta2.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0beta2</g>
  <x xlink:href="package.2.0.0beta2.xml"/>
 </r>

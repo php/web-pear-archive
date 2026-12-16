@@ -16,6 +16,6 @@
  <n>QA release
 - Fix bug #20439: Incorrect include path for RFC822</n>
  <f>23365</f>
- <g>https://pear.php.net/get/Mail2-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Mail2-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

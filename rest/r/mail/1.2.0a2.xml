@@ -15,6 +15,6 @@
  <da>2008-04-25 01:14:16</da>
  <n>- Make sure Net_SMTP is defined when calling getSMTPObject() directly (slusarz@curecanti.org, Bug #13772).</n>
  <f>20725</f>
- <g>https://pear.php.net/get/Mail-1.2.0a2.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.2.0a2</g>
  <x xlink:href="package.1.2.0a2.xml"/>
 </r>

@@ -24,6 +24,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
   to adhere to PEAR policies (bug #2169)
 - switched to package.xml v2</n>
  <f>32268</f>
- <g>https://pear.php.net/get/Pager-2.4.3.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.3</g>
  <x xlink:href="package.2.4.3.xml"/>
 </r>

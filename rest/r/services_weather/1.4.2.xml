@@ -40,6 +40,6 @@ this continues to fail I will pull the service.
     o Changed parsing of forecast FMCs to prevent errors from multiple BECMGs and TEMPOs
     o Fixed sunrise/set not in GMT</n>
  <f>53471</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

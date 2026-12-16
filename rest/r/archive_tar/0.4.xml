@@ -19,6 +19,6 @@ loaded.
  <da>2002-05-20 11:06:00</da>
  <n>Windows bugfix: use forward slashes inside archives</n>
  <f>12023</f>
- <g>https://pear.php.net/get/Archive_Tar-0.4.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <da>2005-04-14 02:26:27</da>
  <n>Fixed useless dependencies. Added examples and .phpt unit tests</n>
  <f>14661</f>
- <g>https://pear.php.net/get/Net_Monitor-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

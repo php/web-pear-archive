@@ -18,6 +18,6 @@ for PHP.  It has support for HTTP transport, proxies and authentication.
  <n>* E_ALL fixes
 * fix HTTP response header parsing</n>
  <f>12081</f>
- <g>https://pear.php.net/get/XML_RPC-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

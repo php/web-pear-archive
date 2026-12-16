@@ -53,6 +53,6 @@ DB is compatible with both PHP 4 and PHP 5.
 oic8:
 * Provide BC hack for those connecting to oci8 using 'hostspec' instead of 'database'.  Bug 4104.</n>
  <f>124807</f>
- <g>https://pear.php.net/get/DB-1.7.6.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.6</g>
  <x xlink:href="package.1.7.6.xml"/>
 </r>

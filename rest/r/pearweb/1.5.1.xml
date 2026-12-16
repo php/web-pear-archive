@@ -16,6 +16,6 @@
  <n>* roadmap description not being set on creation
 * wrong parameter order for in_array() caused fatal error on assigning bugs to a roadmap</n>
  <f>870141</f>
- <g>https://pear.php.net/get/pearweb-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

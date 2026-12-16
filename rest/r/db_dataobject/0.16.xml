@@ -31,6 +31,6 @@
   try this on databases that do not directly support limit queries. (Geoff Hopson)
   * I'm open on better ideas for this - probably wrapping the find() select call</n>
  <f>21285</f>
- <g>https://pear.php.net/get/DB_DataObject-0.16.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.16</g>
  <x xlink:href="package.0.16.xml"/>
 </r>

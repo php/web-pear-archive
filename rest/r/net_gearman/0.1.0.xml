@@ -18,6 +18,6 @@
 * Moved magic initialization into Net_Gearman_Connection::connect()
 * Fixed bug in port detection in Net_Gearman_Manager</n>
  <f>16616</f>
- <g>https://pear.php.net/get/Net_Gearman-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Gearman-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

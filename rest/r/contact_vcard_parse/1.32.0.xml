@@ -23,6 +23,6 @@
 * fixed #14972: added test by Andrew Whitehouse, testParameters()
 * added new tests/assertions (mostly based on examples from the docs)</n>
  <f>10179</f>
- <g>https://pear.php.net/get/Contact_Vcard_Parse-1.32.0.tgz</g>
+ <g>https://pear.php.net/get/Contact_Vcard_Parse-1.32.0</g>
  <x xlink:href="package.1.32.0.xml"/>
 </r>

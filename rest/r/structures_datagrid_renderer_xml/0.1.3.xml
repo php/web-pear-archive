@@ -18,6 +18,6 @@ string.</d>
   used in the internal fopen() calls (useful e.g. to append to an existing file)
   (thanks to Anthony Topper)</n>
  <f>3847</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XML-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XML-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

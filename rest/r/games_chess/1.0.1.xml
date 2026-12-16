@@ -19,6 +19,6 @@ and/or creating PGN files using the File_ChessPGN package (when it is completed)
  <da>2007-06-17 01:47:13</da>
  <n>* fix Bug #10912: gxh8Q recognized as invalid</n>
  <f>86920</f>
- <g>https://pear.php.net/get/Games_Chess-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

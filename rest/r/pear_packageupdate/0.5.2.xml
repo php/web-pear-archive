@@ -20,6 +20,6 @@
  <n>Allow updates from channels other than pear.php.net.
 Allow updates using REST.</n>
  <f>10551</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

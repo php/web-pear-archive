@@ -22,6 +22,6 @@ PEAR_PackageUpdate_Web is a HTML web front end for PPU.</d>
 - require now PEAR_PackageUpdate 1.0.2
 - checkUpdate() return now a boolean (as expected)</n>
  <f>11698</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

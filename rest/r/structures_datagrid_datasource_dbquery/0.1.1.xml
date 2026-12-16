@@ -17,6 +17,6 @@ SQL query.</d>
  <n>- Fixed request #7965 'Please reintroduce sorting in DBQuery or MDB2' 
   Thanks Benny Labach (bennythebee at gmail dot com)</n>
  <f>2936</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

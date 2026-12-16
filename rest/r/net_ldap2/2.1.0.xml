@@ -27,6 +27,6 @@
 * Util::split_attribute_string(): Added support for extended match operators from filters
 * Util::split_attribute_string(): Added support for delimeter retrieval</n>
  <f>96371</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

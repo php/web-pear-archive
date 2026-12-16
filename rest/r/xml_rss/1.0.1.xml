@@ -17,6 +17,6 @@
  <n>Automatically built QA release
 Req #10404 Please add a timestamp in item array - cweiske</n>
  <f>6137</f>
- <g>https://pear.php.net/get/XML_RSS-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/XML_RSS-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

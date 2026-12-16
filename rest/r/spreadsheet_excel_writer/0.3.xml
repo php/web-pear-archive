@@ -28,6 +28,6 @@ Bug fixes:
  -fixed assorted bugs in tokenizing formulas (JT Hughes)
  -fixed Worksheet::activate() (JT Hughes)</n>
  <f>47491</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.3.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

@@ -20,6 +20,6 @@ Net_SMPP does not provide a SMPP client or server, but they can easily be built 
 - Add example.
 - Remove old vendor code from PDU::statusDesc().</n>
  <f>22082</f>
- <g>https://pear.php.net/get/Net_SMPP-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/Net_SMPP-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

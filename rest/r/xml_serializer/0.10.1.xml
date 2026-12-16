@@ -22,6 +22,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
  <da>2004-07-12 09:40:58</da>
  <n>fixed bug #1846 (unserialization bug with empty arrays)</n>
  <f>13142</f>
- <g>https://pear.php.net/get/XML_Serializer-0.10.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.10.1</g>
  <x xlink:href="package.0.10.1.xml"/>
 </r>

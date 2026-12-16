@@ -16,6 +16,6 @@
  <da>2009-09-07 22:33:09</da>
  <n>- Bug #14040: Old elections link does not work [clockwerx]</n>
  <f>15939</f>
- <g>https://pear.php.net/get/pearweb_election-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb_election-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -55,6 +55,6 @@
 - Fixed bug #1350 : Invalid Squiz.Formatting.OperatorBracket error when using namespaces
 - Fixed bug #1369 : Empty line in multi-line function declaration cause infinite loop</n>
  <f>522712</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.8.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.8.1</g>
  <x xlink:href="package.2.8.1.xml"/>
 </r>

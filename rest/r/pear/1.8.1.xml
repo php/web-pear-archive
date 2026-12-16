@@ -38,6 +38,6 @@
  <da>2009-04-15 06:14:44</da>
  <n>* Fix Bug #16099 	PEAR crash on PHP4 (parse error) [dufuz]</n>
  <f>290382</f>
- <g>https://pear.php.net/get/PEAR-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

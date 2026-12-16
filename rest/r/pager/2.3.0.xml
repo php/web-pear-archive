@@ -19,6 +19,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
  <da>2005-04-22 15:19:27</da>
  <n>- tweaked Pager_Wrapper query rewriting function</n>
  <f>22523</f>
- <g>https://pear.php.net/get/Pager-2.3.0.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.0</g>
  <x xlink:href="package.2.3.0.xml"/>
 </r>

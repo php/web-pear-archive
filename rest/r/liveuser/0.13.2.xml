@@ -60,6 +60,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
 - The group table was updated so now group_define_name is default NULL and allows NULL values.
 - set proper default type in LiveUser_Admin::addUser()</n>
  <f>173325</f>
- <g>https://pear.php.net/get/LiveUser-0.13.2.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.13.2</g>
  <x xlink:href="package.0.13.2.xml"/>
 </r>

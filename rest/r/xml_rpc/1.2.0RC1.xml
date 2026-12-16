@@ -35,6 +35,6 @@ It has support for HTTP transport, proxies and authentication.
     * XML_RPC_lookup_entity()
 - Determine the XML's encoding via the encoding attribute in the XML declaration.  Bug 52.  (danielc)</n>
  <f>14926</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC1.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC1</g>
  <x xlink:href="package.1.2.0RC1.xml"/>
 </r>

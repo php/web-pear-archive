@@ -23,6 +23,6 @@ Nmap is available from http://nmap.org/</d>
  <n>- Misc improvements to clean up the package, and make it easier to run tests (CloCkWeRX)
 - Added support for Nmap Statistics and other improvements (Thanks to BARRY Ibrahima)</n>
  <f>27132</f>
- <g>https://pear.php.net/get/Net_Nmap-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Nmap-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

@@ -21,6 +21,6 @@ Nulls can be rejected, ignored or handled as zero values.</d>
  <n>QA release
 Bug #17924 	frequency and test suite broken</n>
  <f>23911</f>
- <g>https://pear.php.net/get/Math_Stats-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Math_Stats-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

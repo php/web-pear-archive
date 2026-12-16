@@ -24,6 +24,6 @@ The file log handler has been completely rewritten based on suggestions from Rom
 
 Greg Beaver submitted a change that allows callers to provide their own Log classes (that existing outside of the PEAR file hierarchy) by including them before invoking a factory() method.</n>
  <f>14384</f>
- <g>https://pear.php.net/get/Log-1.7.0.tgz</g>
+ <g>https://pear.php.net/get/Log-1.7.0</g>
  <x xlink:href="package.1.7.0.xml"/>
 </r>

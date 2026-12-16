@@ -15,6 +15,6 @@
  <da>2009-05-16 03:02:40</da>
  <n>* Added missing require_once in Services_Facebook_Connect for Services_Facebook_Common.</n>
  <f>81966</f>
- <g>https://pear.php.net/get/Services_Facebook-0.2.6.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.2.6</g>
  <x xlink:href="package.0.2.6.xml"/>
 </r>

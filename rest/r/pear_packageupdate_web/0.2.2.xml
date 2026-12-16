@@ -21,6 +21,6 @@ and also because PPU used itself php 4.3.0 as minimum version
 
 - use now the latest QuickForm 3.2.6</n>
  <f>10403</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

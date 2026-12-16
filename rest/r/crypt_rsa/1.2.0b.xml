@@ -26,6 +26,6 @@ It uses one of the following extensions for math calculations:
 * added optional $random_generator parameter to Crypt_RSA_KeyPair constructor and factory() method
 * added benchmark in tests/bench.php, which clearly shows performance of different math wrappers (GMP, BigInt, BCMath). In short: GMP is 5 times faster than BigInt, BCMath is 50 times slower than BigInt.</n>
  <f>21463</f>
- <g>https://pear.php.net/get/Crypt_RSA-1.2.0b.tgz</g>
+ <g>https://pear.php.net/get/Crypt_RSA-1.2.0b</g>
  <x xlink:href="package.1.2.0b.xml"/>
 </r>

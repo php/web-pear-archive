@@ -26,6 +26,6 @@ Changes:
 * Minor performance tweaks
 * Switched to BSD license and package.xml 2.0</n>
  <f>6389</f>
- <g>https://pear.php.net/get/HTML_Common2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

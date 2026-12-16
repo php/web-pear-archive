@@ -57,6 +57,6 @@
 - made freeze() private
 - prefixed all private properties/methods with an underscore</n>
  <f>71622</f>
- <g>https://pear.php.net/get/LiveUser-0.16.7.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.7</g>
  <x xlink:href="package.0.16.7.xml"/>
 </r>

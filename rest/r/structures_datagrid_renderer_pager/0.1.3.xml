@@ -16,6 +16,6 @@
  <n>- add support for javascript onclick handlers (onMove option)
 - Request #9994: add support for URL mapping, by Sascha Grossenbacher</n>
  <f>4470</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Pager-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Pager-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

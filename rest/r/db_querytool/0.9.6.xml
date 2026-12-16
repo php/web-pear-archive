@@ -25,6 +25,6 @@ SQL-Statements and execute them.
 - quirk in the addLeftJoin() method ... not nice, but v1.0 will be, unit tests pass but thats still not enough proof
 - make setLimit also work to unset it</n>
  <f>29183</f>
- <g>https://pear.php.net/get/DB_QueryTool-0.9.6.tgz</g>
+ <g>https://pear.php.net/get/DB_QueryTool-0.9.6</g>
  <x xlink:href="package.0.9.6.xml"/>
 </r>

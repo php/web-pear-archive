@@ -44,6 +44,6 @@ http://pear.php.net/advisory-20070507.txt
 * Implement Feature #8808: RSS feed for bug system [cellog]
 * Implement Feature #10624: Generated package.xml mis-orders releases. [cellog]</n>
  <f>954512</f>
- <g>https://pear.php.net/get/pearweb-1.15.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.15.1</g>
  <x xlink:href="package.1.15.1.xml"/>
 </r>

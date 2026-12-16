@@ -25,6 +25,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
  <n>QA release
 Bug #11325  	Strings with line containing a single &quot;}&quot;</n>
  <f>17426</f>
- <g>https://pear.php.net/get/Var_Dump-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

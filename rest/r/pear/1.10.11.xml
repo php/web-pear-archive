@@ -43,6 +43,6 @@
 * PR #107: Update .travis.yml to include PHP 7.4
 * PR #108: Remove unneeded code</n>
  <f>293305</f>
- <g>https://pear.php.net/get/PEAR-1.10.11.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.11</g>
  <x xlink:href="package.1.10.11.xml"/>
 </r>

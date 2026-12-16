@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>Bugs Fixed:
  * #18083: Not possible to set separate charset for attachment content and headers [alec]</n>
  <f>31530</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

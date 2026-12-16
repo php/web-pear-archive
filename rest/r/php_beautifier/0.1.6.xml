@@ -29,6 +29,6 @@
 	$oBatch-&gt;save();
 + Using get() or show() on a Batch object send the contents of the files, one after another.</n>
  <f>39751</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

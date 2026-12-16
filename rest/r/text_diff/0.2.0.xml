@@ -20,6 +20,6 @@
 * Add diff engine for existing diffs/patches (Örjan Persson, PEAR Request #5373).
 * Fix problems with numbers, whitespace-only changes and the inline renderer (PEAR Bug #6428.</n>
  <f>15753</f>
- <g>https://pear.php.net/get/Text_Diff-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Diff-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

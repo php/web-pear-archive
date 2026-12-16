@@ -19,6 +19,6 @@ If you are using MS-CHAP you need also the mhash extension.
  <da>2003-07-17 18:54:00</da>
  <n>* BugFix: wrong status_type in Auth_RADIUS_Acct_Start</n>
  <f>7870</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

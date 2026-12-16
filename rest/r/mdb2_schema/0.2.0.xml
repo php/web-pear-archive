@@ -37,6 +37,6 @@ PEAR::MDB and Metabase.
 - added MDB2_Schema::factory()
 - Parser: if set grab definition of a table from the strucure property if set</n>
  <f>27016</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

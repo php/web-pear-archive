@@ -37,6 +37,6 @@ and examples on using the output drivers.
  * TreeMenu: Took off example usage since there is now an example page in docs/ (Jason Rust)
  * TigraMenu: Initial import of TigraMenu output driver</n>
  <f>22087</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.2.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.2</g>
  <x xlink:href="package.1.2.xml"/>
 </r>

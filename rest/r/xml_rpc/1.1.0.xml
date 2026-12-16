@@ -24,6 +24,6 @@ for PHP.  It has support for HTTP transport, proxies and authentication.
 - Silent notice even in the error log (pierre)
 - fix include of shared xml extension on win32 (pierre)</n>
  <f>12596</f>
- <g>https://pear.php.net/get/XML_RPC-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

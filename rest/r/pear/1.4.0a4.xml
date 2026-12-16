@@ -63,6 +63,6 @@
   Specific changes from 1.4.0a3:
   * upgrade suggested XML_RPC version to 1.2.1</n>
  <f>243805</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a4</g>
  <x xlink:href="package.1.4.0a4.xml"/>
 </r>

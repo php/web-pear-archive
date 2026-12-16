@@ -24,6 +24,6 @@ Features:
 * Use @version@ instead of hard-coding it.
 * Remove redundant (commented) 'require_once.'</n>
  <f>5183</f>
- <g>https://pear.php.net/get/File_Fstab-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/File_Fstab-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

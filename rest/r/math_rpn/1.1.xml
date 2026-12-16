@@ -16,6 +16,6 @@
  <da>2004-07-12 16:13:58</da>
  <n>This is a bug fix release. It fixes a wrong assumption of unary minus if it's preceded with space.</n>
  <f>5130</f>
- <g>https://pear.php.net/get/Math_RPN-1.1.tgz</g>
+ <g>https://pear.php.net/get/Math_RPN-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

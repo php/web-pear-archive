@@ -29,6 +29,6 @@
 * Fixed optional dependency attrib removed from
   package.xml, making them a requirement</n>
  <f>86107</f>
- <g>https://pear.php.net/get/PEAR-1.3b2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.3b2</g>
  <x xlink:href="package.1.3b2.xml"/>
 </r>

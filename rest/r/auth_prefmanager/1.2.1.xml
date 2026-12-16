@@ -20,6 +20,6 @@ to obtain the user's id - including your own code.</d>
 
 Bug #14877	Can't run unit tests from CVS without configuration</n>
  <f>10370</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

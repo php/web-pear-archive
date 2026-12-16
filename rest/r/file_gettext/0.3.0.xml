@@ -18,6 +18,6 @@
 * Do not include PEAR.php by default
 * Added File_Gettext::raiseError() which includes PEAR.php</n>
  <f>4605</f>
- <g>https://pear.php.net/get/File_Gettext-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_Gettext-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

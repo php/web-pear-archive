@@ -18,6 +18,6 @@ realm-based .htaccess authentication.
  <da>2004-08-22 09:04:44</da>
  <n>- fixed incompatibility problem with Auth 1.2.x.</n>
  <f>7603</f>
- <g>https://pear.php.net/get/Auth_HTTP-2.1.3rc1.tgz</g>
+ <g>https://pear.php.net/get/Auth_HTTP-2.1.3rc1</g>
  <x xlink:href="package.2.1.3rc1.xml"/>
 </r>

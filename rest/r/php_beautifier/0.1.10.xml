@@ -22,6 +22,6 @@ parsing a class method or function.
 - Internal Bug 3: Removed log messages on command line. Use -v to get the verbose output (messages with PEAR_DEBUG_INFO level).
 ! Bug 7759 remains open, only when one or more case doesn't ends with a break.</n>
  <f>46887</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.10.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.10</g>
  <x xlink:href="package.0.1.10.xml"/>
 </r>

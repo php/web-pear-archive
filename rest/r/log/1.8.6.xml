@@ -18,6 +18,6 @@
 
 Different instances of the 'win' handler can now address their own output windows.</n>
  <f>30793</f>
- <g>https://pear.php.net/get/Log-1.8.6.tgz</g>
+ <g>https://pear.php.net/get/Log-1.8.6</g>
  <x xlink:href="package.1.8.6.xml"/>
 </r>

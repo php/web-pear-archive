@@ -36,6 +36,6 @@ from either structure to another (from XML into DB).
   return proper PEAR-error if they are not implemented yet
 - implemented getChildrens method, for Memory-way</n>
  <f>35632</f>
- <g>https://pear.php.net/get/Tree-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

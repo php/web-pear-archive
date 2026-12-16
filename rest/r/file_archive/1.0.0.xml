@@ -36,6 +36,6 @@ You can write to file(s), send mails with files attached, or create tar, gz, zip
   far, their extension is tmp. They are automatically deleted when the reader / writer
   is closed.</n>
  <f>34904</f>
- <g>https://pear.php.net/get/File_Archive-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

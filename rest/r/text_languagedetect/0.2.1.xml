@@ -19,6 +19,6 @@
 * Fix: Won't cause error if input is purely symbol-range characters
 * Better error reporting if error in unicode db loading</n>
  <f>119977</f>
- <g>https://pear.php.net/get/Text_LanguageDetect-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Text_LanguageDetect-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

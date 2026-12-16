@@ -16,6 +16,6 @@
  <da>2002-04-28 14:38:00</da>
  <n>Maintenance release. Bugs fixed with path detection and defaults.</n>
  <f>2539</f>
- <g>https://pear.php.net/get/Net_URL-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_URL-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

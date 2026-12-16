@@ -18,6 +18,6 @@
 * fix Bug #10040: Download page shows &lt;conflicts/&gt; deps as &quot;dependencies&quot;
 * fix Bug #9603: deprecated packages should use channel/package</n>
  <f>2498006</f>
- <g>https://pear.php.net/get/pearweb-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

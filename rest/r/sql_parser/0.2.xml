@@ -17,6 +17,6 @@
  <n>* Add support for column and table aliases (thanks to Lauren Matheson)
 * Add support for null as a value type (thanks to Jason Pell)</n>
  <f>14003</f>
- <g>https://pear.php.net/get/SQL_Parser-0.2.tgz</g>
+ <g>https://pear.php.net/get/SQL_Parser-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

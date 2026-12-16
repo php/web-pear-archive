@@ -28,6 +28,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
 - Corrected a shift issue in alignment of multi-lines texts.
 - Added PHPUnit test suite.</n>
  <f>14358</f>
- <g>https://pear.php.net/get/Var_Dump-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

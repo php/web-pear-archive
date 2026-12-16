@@ -21,6 +21,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <da>2003-02-20 15:11:00</da>
  <n>- Added the code which had forgotten by the port.</n>
  <f>29444</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

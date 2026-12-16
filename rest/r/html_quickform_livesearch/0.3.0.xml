@@ -22,6 +22,6 @@ Solved bug with frozen element.
 * todo: Do not reset the value when the key is a button that do not alter the text.
 * todo: Set up the options of an alternative element when jscript disabled</n>
  <f>13166</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Livesearch-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Livesearch-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

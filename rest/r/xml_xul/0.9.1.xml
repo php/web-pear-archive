@@ -19,6 +19,6 @@ XML_XUL provides a API similar to DOM to create XUL applications. There is a PHP
 
 Bug #19594	broken XML_Util2 dep</n>
  <f>27000</f>
- <g>https://pear.php.net/get/XML_XUL-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

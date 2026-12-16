@@ -24,6 +24,6 @@ For auto filling of data and such then check out http://pear.php.net/package/HTM
  <n>- Add PHP5-style constructors
 - Fix #20546: Undefined index: attr when calling getCellAttributes on cell without attributes</n>
  <f>16440</f>
- <g>https://pear.php.net/get/HTML_Table-1.8.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.8.4</g>
  <x xlink:href="package.1.8.4.xml"/>
 </r>

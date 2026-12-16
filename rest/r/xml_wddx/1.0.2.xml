@@ -27,6 +27,6 @@ Bug #2118 PEAR Wddx is wrong with associative arrays
 Bug #3930 serializer is not fully DTD compliant
 Bug #5016 preceeding zeroes truncated in string</n>
  <f>6158</f>
- <g>https://pear.php.net/get/XML_Wddx-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Wddx-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

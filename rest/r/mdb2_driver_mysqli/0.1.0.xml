@@ -24,6 +24,6 @@
 - added native prepared query support (LOB support is still broken)
 - removed redundant code from datatype module</n>
  <f>18951</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

@@ -17,6 +17,6 @@
 Put docs/example.php back in place: go-pear uses this ! index.php.txt continues to exist because imho docs may not be executable things (so example.php is only there for BC)
 + Bug #10853  &quot;Array&quot; printed when upgrading or installing</n>
  <f>52145</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

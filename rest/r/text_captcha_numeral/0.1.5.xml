@@ -21,6 +21,6 @@
 - no more double casting.
 - now using it's own package, not depending on Text_CAPTCHA in order to gain in speed.</n>
  <f>4431</f>
- <g>https://pear.php.net/get/Text_CAPTCHA_Numeral-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA_Numeral-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

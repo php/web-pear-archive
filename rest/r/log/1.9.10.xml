@@ -17,6 +17,6 @@
 fflush() is now always called with a valid resource. (Bug 9388)
 The mail handler, when composited, no longer sends empty messages. (Bug 8865)</n>
  <f>37063</f>
- <g>https://pear.php.net/get/Log-1.9.10.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.10</g>
  <x xlink:href="package.1.9.10.xml"/>
 </r>

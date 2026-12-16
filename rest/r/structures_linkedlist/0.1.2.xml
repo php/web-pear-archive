@@ -20,6 +20,6 @@ Enable tests installed by PEAR to actually be tested.
 Make several tests expected output work for both PHP 5.1.x and 5.2.x.
 Add more tests.</n>
  <f>12066</f>
- <g>https://pear.php.net/get/Structures_LinkedList-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_LinkedList-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

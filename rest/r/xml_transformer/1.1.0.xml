@@ -24,6 +24,6 @@
 
 ! XML_Transformer now requires XML_Util-1.1.0.</n>
  <f>29877</f>
- <g>https://pear.php.net/get/XML_Transformer-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

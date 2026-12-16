@@ -28,6 +28,6 @@
  <da>2022-03-13 11:32:03</da>
  <n>- Address some vulnerabilities.</n>
  <f>568310</f>
- <g>https://pear.php.net/get/pearweb-1.32.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.32.0</g>
  <x xlink:href="package.1.32.0.xml"/>
 </r>

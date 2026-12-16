@@ -76,6 +76,6 @@
   -- Thanks to Bjorn Katuin for the patch
 - Fixed bug #18951 : weird behaviour with closures and multi-line use () params</n>
  <f>335792</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.3.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.3.1</g>
  <x xlink:href="package.1.3.1.xml"/>
 </r>

@@ -119,6 +119,6 @@
   * fix Bug #4060: pear upgrade Auth_HTTP fails
   * fix Bug #4072: pear list-all -c channel does not list installed packages</n>
  <f>250019</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a10.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a10</g>
  <x xlink:href="package.1.4.0a10.xml"/>
 </r>

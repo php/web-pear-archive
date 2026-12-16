@@ -18,6 +18,6 @@
 - (all) improve random number generation
 - change license to less restrictive MIT license</n>
  <f>27854</f>
- <g>https://pear.php.net/get/Math_BigInteger-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Math_BigInteger-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -22,6 +22,6 @@
 * Fixed Bug #5215 fetchRow does not return null anymore [dufuz]
 * Fixed Bug #5459 Return-by-reference errors [dufuz]</n>
  <f>8413</f>
- <g>https://pear.php.net/get/DB_ldap-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/DB_ldap-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

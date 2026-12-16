@@ -20,6 +20,6 @@ language negotiation or HTTP redirection.
  <n>* Fixed bug #5581 negotiateLanguage() throws fatal error on PHP 5.0.5
 * Changed license to BSD</n>
  <f>4593</f>
- <g>https://pear.php.net/get/HTTP-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

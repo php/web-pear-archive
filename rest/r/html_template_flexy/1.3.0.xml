@@ -76,6 +76,6 @@ Features:
        #8008 - flexy:include src= allow variables { }
        #9436 - support background for url rewriting</n>
  <f>125388</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

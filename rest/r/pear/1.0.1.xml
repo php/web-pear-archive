@@ -32,6 +32,6 @@
 
 * Windows output buffering bugfix for &quot;pear&quot; command</n>
  <f>75828</f>
- <g>https://pear.php.net/get/PEAR-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

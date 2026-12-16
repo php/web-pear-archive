@@ -27,6 +27,6 @@ Package 2.0
 Bug #12705 - PHP5 vs references
 Bug #16415 - Undefined indexes</n>
  <f>13808</f>
- <g>https://pear.php.net/get/Net_HL7-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Net_HL7-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

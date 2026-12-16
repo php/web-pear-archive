@@ -32,6 +32,6 @@
 - properly handle explicit error codes in errorInfo()
 - moved from OID to TEXT and BYTEA (OID handling was broken, its also deprecated)</n>
  <f>21381</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

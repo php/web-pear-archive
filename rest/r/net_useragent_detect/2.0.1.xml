@@ -29,6 +29,6 @@ version 1.3 of Horde.
 * Fixed missing windows xp detection and added nested_table_render_bug quirk for netscape 4.8 and below. 
 * Code cleanups.</n>
  <f>8230</f>
- <g>https://pear.php.net/get/Net_UserAgent_Detect-2.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Detect-2.0.1</g>
  <x xlink:href="package.2.0.1.xml"/>
 </r>

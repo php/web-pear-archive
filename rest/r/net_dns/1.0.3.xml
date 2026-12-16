@@ -17,6 +17,6 @@ Creates an object hierarchy from a DNS server response, which allows you to view
  <n>QA release
 Bug #17678 added more performance tweaks</n>
  <f>29948</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

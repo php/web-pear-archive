@@ -65,6 +65,6 @@ Bug 1812.  (danielc)
 Simplify connect by setting $dsninfo['password'] to false if
 it's empty.  Reworks hack for PEAR bug 631.  (danielc)</n>
  <f>92741</f>
- <g>https://pear.php.net/get/DB-1.6.5.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.5</g>
  <x xlink:href="package.1.6.5.xml"/>
 </r>

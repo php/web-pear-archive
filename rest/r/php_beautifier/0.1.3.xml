@@ -18,6 +18,6 @@
 + Added test on script 'php_beautifier', to verify that the php interpreter is the 'cli' one.
 * Bug fix: References of STDIN and STDOUT generates Notices on cgi mode. Reported by Tobias Bielohlawek (ted42 at web.de).</n>
  <f>39358</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

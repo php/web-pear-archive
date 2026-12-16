@@ -46,6 +46,6 @@ open todo items:
   and is also what PDO expects
 - testgettablefielddefinition and testnow test cases fail</n>
  <f>18281</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

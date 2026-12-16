@@ -42,6 +42,6 @@
 - Fixed bug #1049 : Version control reports can show notices when the report width is very small
 - Fixed bug #21050 : PEAR MultiLineCondition sniff suppresses errors on last condition line</n>
  <f>497234</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.6.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.6.2</g>
  <x xlink:href="package.2.6.2.xml"/>
 </r>

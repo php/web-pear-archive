@@ -17,6 +17,6 @@ tables. Can be with or without headers, and has various configurable options.
  <da>2003-01-24 13:45:00</da>
  <n>Removed a few options and added addData() method</n>
  <f>3328</f>
- <g>https://pear.php.net/get/Console_Table-1.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

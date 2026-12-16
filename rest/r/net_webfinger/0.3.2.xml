@@ -23,6 +23,6 @@ to RFC 6415 (host-meta + lrdd).</d>
  <da>2013-11-04 13:46:41</da>
  <n>- Fix package.xml to validate against XSD #2</n>
  <f>12011</f>
- <g>https://pear.php.net/get/Net_WebFinger-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Net_WebFinger-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

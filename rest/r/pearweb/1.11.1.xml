@@ -19,6 +19,6 @@
 * Implement Feature #10464: display assigned roadmap versions in non-edit [davidc]
 * Implement Feature #10477: onload focus [davidc]</n>
  <f>929463</f>
- <g>https://pear.php.net/get/pearweb-1.11.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.11.1</g>
  <x xlink:href="package.1.11.1.xml"/>
 </r>

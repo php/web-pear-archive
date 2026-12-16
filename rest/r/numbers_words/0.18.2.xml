@@ -49,6 +49,6 @@ The following languages are supported:
  <da>2018-02-13 09:05:16</da>
  <n>* PR #32: fix &quot;count(): Parameter must be an array or an object that implements Countable&quot; with PHP 7.2</n>
  <f>73113</f>
- <g>https://pear.php.net/get/Numbers_Words-0.18.2.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.18.2</g>
  <x xlink:href="package.0.18.2.xml"/>
 </r>

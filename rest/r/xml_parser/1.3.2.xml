@@ -20,6 +20,6 @@ Furthermore its now possible to split the parser from the handler object, so you
  <n>- Fix Bug #9328: assigned by reference error in XML_RSS parse
 - add an AllTests.php for PHPUnit usage</n>
  <f>16260</f>
- <g>https://pear.php.net/get/XML_Parser-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

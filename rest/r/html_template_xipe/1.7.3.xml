@@ -43,6 +43,6 @@ language code if required (i.e. a compiled index.tpl which is saved for english 
   no matter of the caching-state of this file
 * include examples in package</n>
  <f>53058</f>
- <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.3</g>
  <x xlink:href="package.1.7.3.xml"/>
 </r>

@@ -24,6 +24,6 @@ fallback paths.
   if available (PHP &gt;= 4.3.0)
 - some minor improvements and cleanup in the code</n>
  <f>6228</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.3</g>
  <x xlink:href="package.1.3.xml"/>
 </r>

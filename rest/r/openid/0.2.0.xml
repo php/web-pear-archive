@@ -20,6 +20,6 @@
 * get rid of PEAR Validate dependency and use filter_var() instead (cweiske)
 * Fixed all @link annotations, added README (shupp)</n>
  <f>92299</f>
- <g>https://pear.php.net/get/OpenID-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/OpenID-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

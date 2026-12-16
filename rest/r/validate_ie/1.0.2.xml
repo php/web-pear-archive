@@ -24,6 +24,6 @@
  <da>2008-11-20 16:12:08</da>
  <n>* bug fix: #15097 - package not marked as depending on validate_finance</n>
  <f>7031</f>
- <g>https://pear.php.net/get/Validate_IE-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Validate_IE-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

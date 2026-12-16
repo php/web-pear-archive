@@ -16,6 +16,6 @@
  <n>QA release
 Bug #19358	Wrong path to Exception class</n>
  <f>7210</f>
- <g>https://pear.php.net/get/I18N_UnicodeString-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/I18N_UnicodeString-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

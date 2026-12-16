@@ -30,6 +30,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 In the next release, BC will be broken for PHP5 compatibility reasons. Please
 see bug #827.</n>
  <f>25190</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.19.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.19</g>
  <x xlink:href="package.0.19.xml"/>
 </r>

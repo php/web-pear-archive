@@ -15,6 +15,6 @@
  <da>2009-01-30 17:39:24</da>
  <n>* Created static property, Services_Facebook::$apiURL, that will be applied to every constructed driver.  Services_Facebook_Common::setAPI() will still function the same.</n>
  <f>81577</f>
- <g>https://pear.php.net/get/Services_Facebook-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

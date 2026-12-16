@@ -35,6 +35,6 @@ Features include
   &quot;changelogoldtonew&quot; default true.  Set to false to have the
   newest entry listed first</n>
  <f>18452</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-0.12.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-0.12</g>
  <x xlink:href="package.0.12.xml"/>
 </r>

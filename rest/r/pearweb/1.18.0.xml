@@ -114,6 +114,6 @@
 * Implement Feature #15777: List of packages which requires PEAR older than 1.5.4. [amir]
 * Implement Feature #15782: Find &quot;stable&quot; packages with version &lt; 1.0 [amir]</n>
  <f>467161</f>
- <g>https://pear.php.net/get/pearweb-1.18.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.18.0</g>
  <x xlink:href="package.1.18.0.xml"/>
 </r>

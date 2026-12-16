@@ -36,6 +36,6 @@ be converted to version 2 by September 1st, 2008
 This version only add a version 2 of package.xml and upgrade some old dependencies.
 There are no new features or bug fixes.</n>
  <f>645471</f>
- <g>https://pear.php.net/get/HTML_Progress-1.2.6.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.2.6</g>
  <x xlink:href="package.1.2.6.xml"/>
 </r>

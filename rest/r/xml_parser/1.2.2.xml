@@ -21,6 +21,6 @@ Furthermore its now possible to split the parser from the handler object, so you
  <n>- fixed small notice in XML_Parser::free(),
 - fixed Bug #2939: bug in error routine leads to segmentation fault (raiseError does not free the internal resources anymore)</n>
  <f>10696</f>
- <g>https://pear.php.net/get/XML_Parser-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

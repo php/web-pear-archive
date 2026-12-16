@@ -24,6 +24,6 @@ realm-based .htaccess authentication.
   experimentally supported. The code for HTTP Digest Authentication is 
   originally developed by Tom Pike.</n>
  <f>7143</f>
- <g>https://pear.php.net/get/Auth_HTTP-2.1RC1.tgz</g>
+ <g>https://pear.php.net/get/Auth_HTTP-2.1RC1</g>
  <x xlink:href="package.2.1RC1.xml"/>
 </r>

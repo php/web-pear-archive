@@ -60,6 +60,6 @@ Features:
 	#16026 - Fix is_callable in plugins - (refix to #13887)
    #----- - Fix new include feature adding blank vars</n>
  <f>128460</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.7</g>
  <x xlink:href="package.1.3.7.xml"/>
 </r>

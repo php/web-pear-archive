@@ -21,6 +21,6 @@ This package requires PHP version 5.1 or greater.</d>
  * added PECL-powered gnupg driver,
  * added unit tests for new driver.</n>
  <f>56026</f>
- <g>https://pear.php.net/get/Crypt_GPG-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

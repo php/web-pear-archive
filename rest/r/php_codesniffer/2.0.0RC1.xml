@@ -78,6 +78,6 @@
 - Fixed bug #20346 : Fixer endless loop with Squiz.CSS sniffs
 - Fixed bug #20355 : No sniffs are registered with PHAR on Windows</n>
  <f>426136</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.0.0RC1</g>
  <x xlink:href="package.2.0.0RC1.xml"/>
 </r>

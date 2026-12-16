@@ -21,6 +21,6 @@
 Bug #19030	running test suite modifies data/IS_postcodes.txt (for PEAR QA team)
 Bug #19031	remove error_reporting (for PEAR QA team)</n>
  <f>117782</f>
- <g>https://pear.php.net/get/Validate_IS-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_IS-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

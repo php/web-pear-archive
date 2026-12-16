@@ -42,6 +42,6 @@
 	#12993 - add new option generator_secondary_key_match - set to false, to
 		  disable key matching for secondary key types</n>
  <f>65480</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.9.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.9</g>
  <x xlink:href="package.1.8.9.xml"/>
 </r>

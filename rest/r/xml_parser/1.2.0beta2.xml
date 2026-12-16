@@ -28,6 +28,6 @@ XML_Parser_Simple:
 - added addToData()
 - added new example</n>
  <f>9533</f>
- <g>https://pear.php.net/get/XML_Parser-1.2.0beta2.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.2.0beta2</g>
  <x xlink:href="package.1.2.0beta2.xml"/>
 </r>

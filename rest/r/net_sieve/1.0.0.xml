@@ -19,6 +19,6 @@ sieve scripts.
  <n>* Fixed DIGEST-MD5 sasl version handling (sasl v1.xx responses are diferent than v2.xx)
 * Fixed LOGIN Method</n>
  <f>9468</f>
- <g>https://pear.php.net/get/Net_Sieve-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

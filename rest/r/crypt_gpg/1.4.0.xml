@@ -33,6 +33,6 @@ A workaround for PHP Bug #39598 is also provided in the event that GnuPG ends un
 
 This release makes the mbstring extension a required dependency as the assuan protocol used in GnuPG 2.x uses UTF-8.</n>
  <f>344697</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

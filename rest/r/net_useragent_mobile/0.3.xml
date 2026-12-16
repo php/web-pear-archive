@@ -21,6 +21,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <da>2003-02-24 16:06:00</da>
  <n>- Added isNonMobile() method.</n>
  <f>30177</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

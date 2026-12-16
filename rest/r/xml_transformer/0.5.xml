@@ -23,6 +23,6 @@ PHP classes.
   do not remove the tags of their assigned element from the input
   XML document, but only work on it's sub-tree.</n>
  <f>5913</f>
- <g>https://pear.php.net/get/XML_Transformer-0.5.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

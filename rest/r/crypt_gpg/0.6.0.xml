@@ -28,6 +28,6 @@ This package requires PHP version 5.2.1 or greater.</d>
  * PHP driver - fix undefined array in _parseVerifyStatus(),
  * PHP driver - throw an exception if the specified GPG binary is not valid.</n>
  <f>58702</f>
- <g>https://pear.php.net/get/Crypt_GPG-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

@@ -25,6 +25,6 @@
  <da>2006-09-15 08:43:23</da>
  <n>Rework rules. Add Base, Regex, Alpha, Numeric, NumericRange, LengthRange and AlphaNumeric.</n>
  <f>21281</f>
- <g>https://pear.php.net/get/Structures_Form-0.8.0devel.tgz</g>
+ <g>https://pear.php.net/get/Structures_Form-0.8.0devel</g>
  <x xlink:href="package.0.8.0devel.xml"/>
 </r>

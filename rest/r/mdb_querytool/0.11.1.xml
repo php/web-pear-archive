@@ -34,6 +34,6 @@ written by Wolfram Kriesing and Paolo Panto (vision:produktion, wk@visionp.de).
 - allow reuse of existing connection (bug #2007),
   thanks to eln at gmx dot net</n>
  <f>31778</f>
- <g>https://pear.php.net/get/MDB_QueryTool-0.11.1.tgz</g>
+ <g>https://pear.php.net/get/MDB_QueryTool-0.11.1</g>
  <x xlink:href="package.0.11.1.xml"/>
 </r>

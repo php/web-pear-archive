@@ -35,6 +35,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
  <da>2007-10-09 06:28:03</da>
  <n>* Fix Bug #12202: SVN 'entries' file parser (SVN &gt;= 1.4) sometimes omits files</n>
  <f>81557</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

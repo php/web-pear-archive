@@ -20,6 +20,6 @@ Improved error message
 Bug #5850
 countAttribute don't always return an integer as said in doc</n>
  <f>10969</f>
- <g>https://pear.php.net/get/XML_Statistics-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Statistics-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

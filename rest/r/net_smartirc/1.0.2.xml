@@ -74,6 +74,6 @@ Full featurelist of Net_SmartIRC
  <n>Automatically built QA release
 Req #16526 Colour and bold codes are not supported - giggsey</n>
  <f>184705</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

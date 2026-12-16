@@ -40,6 +40,6 @@
 * PR #145: Never reference E_STRICT on PHP 8.4+
 * PR #147: Fix tests 8.1+</n>
  <f>293781</f>
- <g>https://pear.php.net/get/PEAR-1.10.16.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.16</g>
  <x xlink:href="package.1.10.16.xml"/>
 </r>

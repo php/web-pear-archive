@@ -50,6 +50,6 @@ The following languages are supported:
 * Added optional dependency on Math_BigInteger;
 * Improved unit tests (Daniel O'Connor).</n>
  <f>52956</f>
- <g>https://pear.php.net/get/Numbers_Words-0.16.2.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.16.2</g>
  <x xlink:href="package.0.16.2.xml"/>
 </r>

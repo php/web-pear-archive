@@ -20,6 +20,6 @@ Changes :
 - changes in the directory layout and in file names to (better) respect PEAR standards
   =&gt; incompatibility with 0.3 version even there is no incompatible change in the API</n>
  <f>16349</f>
- <g>https://pear.php.net/get/Cache_Lite-0.4.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

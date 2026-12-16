@@ -73,6 +73,6 @@ New Features/Changes
   #----- - Element merge code moved element class - reducing size of base class (Alan)
   #----- - SVN layout changed. (clockwerx)</n>
  <f>200844</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.10.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.10</g>
  <x xlink:href="package.1.3.10.xml"/>
 </r>

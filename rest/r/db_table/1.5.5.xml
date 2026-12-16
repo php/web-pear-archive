@@ -21,6 +21,6 @@ The DB_Table_Generator class auto-generates the php code necessary to create an 
  <da>2008-06-17 09:07:33</da>
  <n>- fix for installation problems on some Linux installations, no code changes</n>
  <f>116130</f>
- <g>https://pear.php.net/get/DB_Table-1.5.5.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.5.5</g>
  <x xlink:href="package.1.5.5.xml"/>
 </r>

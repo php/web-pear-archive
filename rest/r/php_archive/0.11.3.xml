@@ -16,6 +16,6 @@
  <n>minor bugfix release
 * introspection cannot use exit within stream wrapper, PHP destabilizes, this is fixed</n>
  <f>82964</f>
- <g>https://pear.php.net/get/PHP_Archive-0.11.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.11.3</g>
  <x xlink:href="package.0.11.3.xml"/>
 </r>

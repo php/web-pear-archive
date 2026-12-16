@@ -18,6 +18,6 @@
 - Fixed bug 23812 (as well as other unreported bugs)
 - Added capability for extracting arbritrary lables from a packet (Sara Goleman).</n>
  <f>25981</f>
- <g>https://pear.php.net/get/Net_DNS-1.00b2.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.00b2</g>
  <x xlink:href="package.1.00b2.xml"/>
 </r>

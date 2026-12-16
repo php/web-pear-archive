@@ -27,6 +27,6 @@ this class: http://sourceforge.net/projects/phpxpath
  <da>2005-10-18 01:25:39</da>
  <n>There is now a dependency on PHP4 since PHP5 has out-of-the-box for XPath in both DOM and SimpleXML.</n>
  <f>19179</f>
- <g>https://pear.php.net/get/XML_XPath-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/XML_XPath-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

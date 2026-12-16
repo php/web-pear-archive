@@ -52,6 +52,6 @@ RC1:
 + Implemented request #3283 - try to use MIME_Type to guess content type
 + Implemented request #3960 - allow zlib.output_compression in php.ini</n>
  <f>12339</f>
- <g>https://pear.php.net/get/HTTP_Download-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

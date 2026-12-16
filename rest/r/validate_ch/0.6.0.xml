@@ -21,6 +21,6 @@
 * Fix Bug #14901: Unit test failures - CVS [doconnor]
 * package.xml converted to v2 [berdir]</n>
  <f>13133</f>
- <g>https://pear.php.net/get/Validate_CH-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_CH-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

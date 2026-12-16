@@ -48,6 +48,6 @@
  <da>2002-09-08 13:51:00</da>
  <n>First stable release (repackaged RC4). Added Paul Cooper to the list of contributors. Please see README.txt for details.</n>
  <f>139956</f>
- <g>https://pear.php.net/get/MDB-1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

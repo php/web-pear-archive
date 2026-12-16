@@ -17,6 +17,6 @@
  <da>2005-06-21 03:37:40</da>
  <n>Fixed Bug #4570 (Array with empty array values were not decoded properly).</n>
  <f>30927</f>
- <g>https://pear.php.net/get/File_Bittorrent-0.1.8.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-0.1.8</g>
  <x xlink:href="package.0.1.8.xml"/>
 </r>

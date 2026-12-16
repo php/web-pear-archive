@@ -23,6 +23,6 @@
 * setVersion() now validates version string format
 * setDate() now checks for valid date string</n>
  <f>50838</f>
- <g>https://pear.php.net/get/CodeGen-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/CodeGen-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

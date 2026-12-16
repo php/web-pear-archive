@@ -28,6 +28,6 @@ Services_Amazon:
  <n>Services_Amazon (Amazon.php):
 * Fixed Bug #8527: Using locale de, uk, jp and fr does not work</n>
  <f>17491</f>
- <g>https://pear.php.net/get/Services_Amazon-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

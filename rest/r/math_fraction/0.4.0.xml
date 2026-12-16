@@ -24,6 +24,6 @@ The Math_FractionOp static class contains definitions for:
  <n>- Fractions now can be created with just a string (Bug #3053).
 - Improved error handling performance.</n>
  <f>3820</f>
- <g>https://pear.php.net/get/Math_Fraction-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Fraction-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

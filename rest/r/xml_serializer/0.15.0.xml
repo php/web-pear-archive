@@ -28,6 +28,6 @@ XML_Unserializer:
 - added tagAsClass option (fixes Bug #3303)
 - fixed bug (tag name was not used as classname when tag was empty)</n>
  <f>17218</f>
- <g>https://pear.php.net/get/XML_Serializer-0.15.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.15.0</g>
  <x xlink:href="package.0.15.0.xml"/>
 </r>

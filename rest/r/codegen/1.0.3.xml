@@ -20,6 +20,6 @@
 - support for Makefile.frag, config.m4 and #define snippets 
 - some missing getters added in Maintainer.php</n>
  <f>34894</f>
- <g>https://pear.php.net/get/CodeGen-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/CodeGen-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

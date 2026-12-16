@@ -52,6 +52,6 @@ the login data:
 * Fix #8599. Allow identifier quoting in DB, DBLite, MDB and MDB2 backends to 
   be switched off by developer.</n>
  <f>51981</f>
- <g>https://pear.php.net/get/Auth-1.4.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.4.0RC1</g>
  <x xlink:href="package.1.4.0RC1.xml"/>
 </r>

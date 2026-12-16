@@ -28,6 +28,6 @@ Image_Graph is compatible with both PHP4 and PHP5.
 * Fixed a problem with horizontal plots and axis labels and titles not showing/aligning properly
 * Fixed a problem with horizontal Step plot</n>
  <f>363754</f>
- <g>https://pear.php.net/get/Image_Graph-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

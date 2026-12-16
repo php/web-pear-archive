@@ -20,6 +20,6 @@ loaded. Bz2 compression is also supported with the bz2 extension loaded.
  <n>* Add support for BZ2 compression
 * Add support for add and extract without using temporary files : methods addString() and extractInString()</n>
  <f>14232</f>
- <g>https://pear.php.net/get/Archive_Tar-1.1.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

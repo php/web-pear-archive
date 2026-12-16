@@ -18,6 +18,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
  <da>2005-04-06 12:58:22</da>
  <n>- fixed possible querystring duplication with front controllers</n>
  <f>22395</f>
- <g>https://pear.php.net/get/Pager-2.3.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.0RC2</g>
  <x xlink:href="package.2.3.0RC2.xml"/>
 </r>

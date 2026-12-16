@@ -27,6 +27,6 @@
         * Implemented iterable search results so one can use foreach() with Net_LDAP2_Search objects
         * Fixed a problem with Net_LDAP2_LDIF and files with DOS line endings</n>
  <f>75165</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC1</g>
  <x xlink:href="package.2.0.0RC1.xml"/>
 </r>

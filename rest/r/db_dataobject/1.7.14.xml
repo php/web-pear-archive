@@ -63,6 +63,6 @@ Bugs Fixed.
   * fix bug #4182 - better string and blob support on mysql in cast
   * fix bug #4135 - boolean values borked in condition building..</n>
  <f>51838</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.14.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.14</g>
  <x xlink:href="package.1.7.14.xml"/>
 </r>

@@ -30,6 +30,6 @@ Main features:
 * fixed bug #16764: Invalid Package.xml (thanks mklappstuhl for the patch)
 * fixed some test cases</n>
  <f>38054</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

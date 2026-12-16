@@ -23,6 +23,6 @@
 - use array_key_exists() instead of isset() where possible
 - return 0 for manipulation queries when disable_query is enabled</n>
  <f>10845</f>
- <g>https://pear.php.net/get/MDB2_Driver_querysim-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_querysim-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

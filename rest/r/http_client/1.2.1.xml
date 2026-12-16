@@ -24,6 +24,6 @@ events to listeners that do the response processing.</d>
  <n>Cookies set by sub.example.com for example.com were incorrectly rejected. 
 Thanks to Dylan Doxey (hyperion at doxey dot org) for report and initial patch.</n>
  <f>10202</f>
- <g>https://pear.php.net/get/HTTP_Client-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Client-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

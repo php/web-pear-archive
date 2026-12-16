@@ -19,6 +19,6 @@ XML_XUL provides a API similar to DOM to create XUL applications. There is a PHP
 - fixed typo in Treecell element
 - added new parameter for encoding in createDocument() (Request #3830)</n>
  <f>28311</f>
- <g>https://pear.php.net/get/XML_XUL-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

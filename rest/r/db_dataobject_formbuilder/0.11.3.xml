@@ -18,6 +18,6 @@
 -Fixed enumOptions option (bug #3469)
 -Fixed bug where if field is not set in reverseLink initial setup, reverseLinks fail to work</n>
  <f>36984</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.11.3.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.11.3</g>
  <x xlink:href="package.0.11.3.xml"/>
 </r>

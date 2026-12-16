@@ -38,6 +38,6 @@
 - Stop owning / in RPM packages (bug #7129)
 - Wordwrap package description</n>
  <f>8988</f>
- <g>https://pear.php.net/get/PEAR_Command_Packaging-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Command_Packaging-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>- Bug #8172: fixed a minor space problem (removed the space between the label
 and the sort icon in the column header cells)</n>
  <f>5337</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_HTMLTable-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_HTMLTable-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

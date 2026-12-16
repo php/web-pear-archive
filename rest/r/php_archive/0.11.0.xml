@@ -18,6 +18,6 @@ Synchronize PHP_Archive class mapPhar() and loadPhar() with API of phar extensio
 fix url_stat() for non-existing directories/files
 fix</n>
  <f>73297</f>
- <g>https://pear.php.net/get/PHP_Archive-0.11.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.11.0</g>
  <x xlink:href="package.0.11.0.xml"/>
 </r>

@@ -35,6 +35,6 @@ Currently, the following decorators are provided:
 - request #13734: added 'string_page_id_col_length' option to set the size of the
   pageID field in the translations table</n>
  <f>57230</f>
- <g>https://pear.php.net/get/Translation2-2.0.0.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0</g>
  <x xlink:href="package.2.0.0.xml"/>
 </r>

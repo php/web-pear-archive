@@ -19,6 +19,6 @@
 19027 remove error_reporting (for PEAR QA team)
 19848 unable to set operator/numbers</n>
  <f>7741</f>
- <g>https://pear.php.net/get/Text_CAPTCHA_Numeral-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA_Numeral-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

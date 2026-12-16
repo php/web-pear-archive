@@ -40,6 +40,6 @@ on import function with package v1 or v2
 for first time a package.xml v2.0 and want a v1 version.
 Notice: strtotime(): Called with empty time parameter</n>
  <f>71104</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a7.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a7</g>
  <x xlink:href="package.1.6.0a7.xml"/>
 </r>

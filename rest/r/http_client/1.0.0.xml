@@ -25,6 +25,6 @@ events to listeners that do the response processing.
  <n>Since no problems were discovered with release 1.0.0beta1, the same code
 is now re-released with &quot;stable&quot; status.</n>
  <f>6396</f>
- <g>https://pear.php.net/get/HTTP_Client-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Client-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

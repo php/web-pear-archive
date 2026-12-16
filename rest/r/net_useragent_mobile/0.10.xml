@@ -23,6 +23,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Added support for DoCoMo's FOMA 2701.
 - Changed license from PHP license 2.02 to PHP license 3.0.</n>
  <f>20106</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.10.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.10</g>
  <x xlink:href="package.0.10.xml"/>
 </r>

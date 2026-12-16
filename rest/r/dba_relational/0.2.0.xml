@@ -19,6 +19,6 @@
 * Added new unary functions (avg, min, max, sum, count)
 * Bug fixes</n>
  <f>21181</f>
- <g>https://pear.php.net/get/DBA_Relational-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/DBA_Relational-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

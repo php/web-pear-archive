@@ -37,6 +37,6 @@ Beta 4, the last beta before RC, that is planned for june 18th will include
 - Do no search Unit tests in this release, it is not yet ready, so I have removed
   them until beta4</n>
  <f>95403</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b3</g>
  <x xlink:href="package.1.8.0b3.xml"/>
 </r>

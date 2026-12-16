@@ -20,6 +20,6 @@ which shows which functions require which version and CLI output script
 * Other small things fixed for integration into PEAR_PackageFileManager.
 * Added file_ext option to parseArray</n>
  <f>96175</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-0.8.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-0.8.3</g>
  <x xlink:href="package.0.8.3.xml"/>
 </r>

@@ -23,6 +23,6 @@ deflate encodings, redirects, monitoring the request progress with Observers...<
  <n>SSL options for Curl Adapter are always set, this prevents errors when
 redirecting from HTTP to HTTPS (bug #18443)</n>
  <f>95353</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.0.0RC1</g>
  <x xlink:href="package.2.0.0RC1.xml"/>
 </r>

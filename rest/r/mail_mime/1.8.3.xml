@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
 * Fixed Bug #19094: Email addresses do not have to contain a space between the name and address part [alec]
 * Fixed Bug #19328: Wrong encoding of filenames with comma [alec]</n>
  <f>30929</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.3.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.3</g>
  <x xlink:href="package.1.8.3.xml"/>
 </r>

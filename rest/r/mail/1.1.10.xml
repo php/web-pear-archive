@@ -17,6 +17,6 @@
  <da>2006-04-26 01:23:36</da>
  <n>- The SMTP driver now includes an error code in its PEAR_Error objects. (Bug 6983)</n>
  <f>16866</f>
- <g>https://pear.php.net/get/Mail-1.1.10.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.10</g>
  <x xlink:href="package.1.1.10.xml"/>
 </r>

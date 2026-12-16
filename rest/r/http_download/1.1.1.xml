@@ -27,6 +27,6 @@ It features:
  <da>2006-01-07 04:39:24</da>
  <n>* Fixed several occurrences of array_shift(explode())</n>
  <f>11989</f>
- <g>https://pear.php.net/get/HTTP_Download-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

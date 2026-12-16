@@ -20,6 +20,6 @@ loaded. Bz2 compression is also supported with the bz2 extension loaded.</d>
 * Performance optimizations
 * Do not try to call require_once on PEAR.php if it has already been loaded by the autoloader</n>
  <f>20624</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

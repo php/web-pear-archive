@@ -24,6 +24,6 @@ usable API and are properly documented.
 - Weatherdotcom.php
     o Changed userdata-relevant caching for forecasts</n>
  <f>28333</f>
- <g>https://pear.php.net/get/Services_Weather-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

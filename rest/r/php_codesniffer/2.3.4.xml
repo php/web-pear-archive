@@ -45,6 +45,6 @@
 - Fixed bug #687 : ScopeIndent does not check indent correctly for method prefixes like public and abstract
 - Fixed bug #689 : False error on some comments after class closing brace</n>
  <f>473411</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.4.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.4</g>
  <x xlink:href="package.2.3.4.xml"/>
 </r>

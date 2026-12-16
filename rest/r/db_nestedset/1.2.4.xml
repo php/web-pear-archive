@@ -29,6 +29,6 @@ o It also features caching of SQL queries using PEAR::Cache
  <n>o Fixed a problem in re-sorting after node deletion
 o Added an example for building a JavaScript tree with TreeMenu</n>
  <f>24141</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

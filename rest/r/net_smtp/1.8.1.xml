@@ -17,6 +17,6 @@
 * Added GSSAPI support via the PECL krb5 module
 * Updated composer requirements to use stable dependencies</n>
  <f>14931</f>
- <g>https://pear.php.net/get/Net_SMTP-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

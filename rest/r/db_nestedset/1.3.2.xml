@@ -30,6 +30,6 @@ o output the tree with
 - Fixed wrong rootnode order field incremention on rootnode deletion (Daniel Khan)
 - Applied a little patch to the CoolMenu output driver (Andy Crain)</n>
  <f>43996</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

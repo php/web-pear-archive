@@ -25,6 +25,6 @@
 - added standaloneQuery() and databaseExists()
 - added length() function in the Function module (use STRLEN in the std UDF functions)</n>
  <f>39237</f>
- <g>https://pear.php.net/get/MDB2_Driver_ibase-1.5.0b1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_ibase-1.5.0b1</g>
  <x xlink:href="package.1.5.0b1.xml"/>
 </r>

@@ -25,6 +25,6 @@ Features:
 * Minor CS fix, 'false' instead of 'FALSE.'
 * Don't return from constructor.</n>
  <f>3221</f>
- <g>https://pear.php.net/get/System_Mount-1.0.0beta2.tgz</g>
+ <g>https://pear.php.net/get/System_Mount-1.0.0beta2</g>
  <x xlink:href="package.1.0.0beta2.xml"/>
 </r>

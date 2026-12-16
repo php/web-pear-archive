@@ -59,6 +59,6 @@
 - Fixed bug #20248 : The Squiz_Sniffs_WhiteSpace_ControlStructureSpacingSniff sniff and empty scope
 - Fixed bug #20252 : Unitialized string offset when package name starts with underscore</n>
  <f>418499</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.0.0a2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.0.0a2</g>
  <x xlink:href="package.2.0.0a2.xml"/>
 </r>

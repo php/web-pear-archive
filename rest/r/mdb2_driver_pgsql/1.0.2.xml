@@ -20,6 +20,6 @@
 - return error if a prepared statement is attempted to be freed twice
 - fixed notice when using prepare() without placeholders</n>
  <f>21558</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

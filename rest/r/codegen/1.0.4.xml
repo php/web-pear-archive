@@ -20,6 +20,6 @@
 - removed &quot;acinclude&quot; tag parsing
 - toBool() is now more strict, may throw exceptions</n>
  <f>35065</f>
- <g>https://pear.php.net/get/CodeGen-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/CodeGen-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

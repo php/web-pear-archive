@@ -17,6 +17,6 @@
 - add package.xml v2 (while retaining package.xml v1)
 - PEAR CS cleanup</n>
  <f>36560</f>
- <g>https://pear.php.net/get/XML_DTD-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/XML_DTD-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

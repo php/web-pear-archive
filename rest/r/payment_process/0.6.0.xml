@@ -32,6 +32,6 @@
 * Removed 'Offline' driver, as it depended on Validate code which doesn't exist in any released version of the Validate package. Use the 'Dummy' driver for testing.
 * AuthorizeNet driver now relies on Net_Curl 1.2.0 stable</n>
  <f>26353</f>
- <g>https://pear.php.net/get/Payment_Process-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

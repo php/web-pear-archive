@@ -24,6 +24,6 @@ added addScript() to Window element,
 made root a public property of the document (bug #1081),
 document is now able to create any element object, regardless if there's a PHP class for it (bug #1082) (thanks to Alan B. Knowles)</n>
  <f>27953</f>
- <g>https://pear.php.net/get/XML_XUL-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

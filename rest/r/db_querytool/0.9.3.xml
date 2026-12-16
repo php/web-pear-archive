@@ -31,6 +31,6 @@ SQL-Statements and execute them.
   now Oracle should work and also reserved keywords can be used as column names (Uwe Dörl)
 - some bugfixes and more CS issues</n>
  <f>22354</f>
- <g>https://pear.php.net/get/DB_QueryTool-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/DB_QueryTool-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

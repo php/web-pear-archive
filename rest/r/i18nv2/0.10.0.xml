@@ -61,6 +61,6 @@ FINAL NOTE:
 + added I18Nv2_Currency (translated currency names)
 - renamed I18Nv2_Charset to I18Nv2_Encoding</n>
  <f>313601</f>
- <g>https://pear.php.net/get/I18Nv2-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

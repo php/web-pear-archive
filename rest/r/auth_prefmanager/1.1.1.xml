@@ -21,6 +21,6 @@ to obtain the user's id - including your own code.
  <da>2004-02-17 01:18:46</da>
  <n>Fixed a bug in the new serialization code, which was preventing non-default values from being unserialized.</n>
  <f>4772</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

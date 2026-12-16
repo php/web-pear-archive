@@ -26,6 +26,6 @@ schemas. See test_relational.php and test_table.php for examples of
 how to formulate queries. See benchmark_drivers.php for a method of
 determining the performance of various DBA drivers for your system.</n>
  <f>98784</f>
- <g>https://pear.php.net/get/DBA-0.15.tgz</g>
+ <g>https://pear.php.net/get/DBA-0.15</g>
  <x xlink:href="package.0.15.xml"/>
 </r>
