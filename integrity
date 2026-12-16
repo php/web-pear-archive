@@ -49,7 +49,7 @@ schemas=(
 package_checksums() (
     cd -- "${1:-get}"
     shopt -s nullglob
-    tarballs=(*.tgz)
+    tarballs=(*.tgz *.tar)
     if [[ ${#tarballs[@]} -eq 0 ]]; then
         printf 'No package tarballs in %s\n' "$PWD" >&2
         exit 2
