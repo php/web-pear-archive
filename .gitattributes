@@ -1,0 +1,2 @@
+# Preserve REST metadata bytes for checksum verification.
+rest/** -text
