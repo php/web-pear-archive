@@ -19,6 +19,6 @@
 - Fix documentation strings, add user docs.
 - Migrated to package2.xml.</n>
  <f>9506</f>
- <g>https://pear.php.net/get/Benchmark-1.2.7.tgz</g>
+ <g>https://pear.php.net/get/Benchmark-1.2.7</g>
  <x xlink:href="package.1.2.7.xml"/>
 </r>

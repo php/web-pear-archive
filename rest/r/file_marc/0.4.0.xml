@@ -19,6 +19,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
 * Add formatField() convenience method to File_MARC_Field (courtesy Mark Matienzo @ matienzo.org)
 * Move from split() to explode() to avoid PHP 5.3 deprecation warning (courtesy bertrand.zuchuat @ rero.ch)</n>
  <f>43571</f>
- <g>https://pear.php.net/get/File_MARC-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

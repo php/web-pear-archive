@@ -15,6 +15,6 @@
  <da>2008-03-21 17:54:22</da>
  <n>* Added Services_Digg_Exception::__toString() to override PEAR_Exception's HTML output</n>
  <f>20668</f>
- <g>https://pear.php.net/get/Services_Digg-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

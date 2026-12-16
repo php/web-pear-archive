@@ -23,6 +23,6 @@ Internal API has been refactored.
 Fix Bug #21182: Ignore invalid proc_close() exit code
 Fix Bug G#28:   Use --batch argument for key imports when no passphrase is provided.</n>
  <f>345474</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

@@ -20,6 +20,6 @@
   -- If you have a custom multi-file sniff, you can convert it into a standard sniff quite easily
   -- See CodeSniffer/Standards/Generic/Sniffs/Classes/DuplicateClassNameSniff.php for an example</n>
  <f>368940</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC1</g>
  <x xlink:href="package.1.5.0RC1.xml"/>
 </r>

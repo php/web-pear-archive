@@ -46,6 +46,6 @@ Features:
 - Fix wrong project links into documentation (README, ReleaseVersion)
   Thanks to Christian Roy to have noticed me.</n>
  <f>423443</f>
- <g>https://pear.php.net/get/HTML_Progress-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

@@ -59,6 +59,6 @@ open todo items:
   http://phplens.com/lens/adodb/docs-adodb.htm#ex11
 - add length handling to LOB reverse engineering</n>
  <f>88185</f>
- <g>https://pear.php.net/get/MDB2-2.0.3.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.3</g>
  <x xlink:href="package.2.0.3.xml"/>
 </r>

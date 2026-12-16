@@ -23,6 +23,6 @@ Since version 0.8.0 the package is able to treat XML documents similar to the si
 - Make unit tests compatible with current PHPUnit versions
 - Fix unit test failure introduced with #15602</n>
  <f>33362</f>
- <g>https://pear.php.net/get/XML_Serializer-0.21.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.21.0</g>
  <x xlink:href="package.0.21.0.xml"/>
 </r>

@@ -23,6 +23,6 @@
 * QA
 - add more unit tests to improve code coverage from 61 to 82%</n>
  <f>60461</f>
- <g>https://pear.php.net/get/PEAR_Info-1.9.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.9.1</g>
  <x xlink:href="package.1.9.1.xml"/>
 </r>

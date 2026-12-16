@@ -28,6 +28,6 @@
 - Add rib to FR (pierre)
 - Update all functions to be callable from the multiple method (pierre)</n>
  <f>9203</f>
- <g>https://pear.php.net/get/Validate-0.0.4.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.0.4</g>
  <x xlink:href="package.0.0.4.xml"/>
 </r>

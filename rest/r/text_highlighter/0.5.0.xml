@@ -34,6 +34,6 @@ a new class.
 - added renderers support (default HTML renderer and Console renderer are available)
 - removed PHPDoc tutorials. I am too lazy to maintain those XML files. See documentation in README</n>
  <f>53167</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

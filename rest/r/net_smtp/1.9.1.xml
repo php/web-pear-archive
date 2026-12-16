@@ -15,6 +15,6 @@
  <da>2020-06-06 18:48:31</da>
  <n>* Added .gitattributes for nicer packaging</n>
  <f>15146</f>
- <g>https://pear.php.net/get/Net_SMTP-1.9.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.9.1</g>
  <x xlink:href="package.1.9.1.xml"/>
 </r>

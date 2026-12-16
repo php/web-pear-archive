@@ -26,6 +26,6 @@ Put CVS revision in here
 Bump to 2006
 Cut out ?&gt; php tails</n>
  <f>16267</f>
- <g>https://pear.php.net/get/Net_Monitor-0.2.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.2.4</g>
  <x xlink:href="package.0.2.4.xml"/>
 </r>

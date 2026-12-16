@@ -68,6 +68,6 @@
 * fix Bug #6735: PEAR_PackageFile::fromTgzFile doesn't work with package.xml
                  not in root dir</n>
  <f>280249</f>
- <g>https://pear.php.net/get/PEAR-1.4.7.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.7</g>
  <x xlink:href="package.1.4.7.xml"/>
 </r>

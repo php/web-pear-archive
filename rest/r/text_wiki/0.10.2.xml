@@ -19,6 +19,6 @@
 * re-enabled 'newline' rule after changing the regex; use space-underscore at the end of a line to indicate a line break
 * 'paragraph' rule is a bit smarter now, it looks at the surrounding tokens to determine if it should be active or not</n>
  <f>36717</f>
- <g>https://pear.php.net/get/Text_Wiki-0.10.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.10.2</g>
  <x xlink:href="package.0.10.2.xml"/>
 </r>

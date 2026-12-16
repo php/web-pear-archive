@@ -16,6 +16,6 @@
  <da>2004-06-07 15:20:39</da>
  <n>+ Added public static generatePassword() methods to all File_Passwd_* classes except File_Passwd_Custom.</n>
  <f>22320</f>
- <g>https://pear.php.net/get/File_Passwd-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/File_Passwd-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>This is the initial independent release of the Crypt_CBC package.
       Some of the code probably needs to be PEAR-ified a bit more.</n>
  <f>2924</f>
- <g>https://pear.php.net/get/Crypt_CBC-0.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CBC-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

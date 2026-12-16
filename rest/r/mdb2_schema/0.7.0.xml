@@ -79,6 +79,6 @@ open todo items:
 - Implement &quot;WHERE column IS NULL&quot;
 - Add ability to parse a &quot;contents-only&quot; XML dump</n>
  <f>59701</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

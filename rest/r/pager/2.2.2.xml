@@ -29,6 +29,6 @@ Two modes available: &quot;Jumping&quot; and &quot;Sliding&quot; window style.
 - avoid duplicate vars in querystring when using 'extraVars' option (bug #1383)
   (thanks to pauluz at gazeta dot pl)</n>
  <f>16177</f>
- <g>https://pear.php.net/get/Pager-2.2.2.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.2.2</g>
  <x xlink:href="package.2.2.2.xml"/>
 </r>

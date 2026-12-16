@@ -54,6 +54,6 @@
 - Fixed bug #19871 : findExtendedClassName doesn't return FQCN on namespaced classes
 - Fixed bug #19879 : bitwise and operator interpreted as reference by value</n>
  <f>373553</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0RC2</g>
  <x xlink:href="package.1.5.0RC2.xml"/>
 </r>

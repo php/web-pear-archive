@@ -19,6 +19,6 @@ and custom formatted password files.
  <n>Renamed File_Passwd_*::generatePassword() to generatePasswd() to be consistent;
 introduced generatePassword() methods are still available for BC reasons.</n>
  <f>23200</f>
- <g>https://pear.php.net/get/File_Passwd-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/File_Passwd-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

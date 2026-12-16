@@ -35,6 +35,6 @@
 * implement Request #2914: Dynamic Include Path for run-tests command
 * make pear help listing more useful (put how-to-use info at the bottom of the listing)</n>
  <f>107207</f>
- <g>https://pear.php.net/get/PEAR-1.3.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.3.4</g>
  <x xlink:href="package.1.3.4.xml"/>
 </r>

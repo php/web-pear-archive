@@ -60,6 +60,6 @@
   * Implement Request #3647: &quot;pear package&quot; only includes one package.xml
   * Fix Bug #3677: Post-Install script message needs to display channel name</n>
  <f>243679</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a3</g>
  <x xlink:href="package.1.4.0a3.xml"/>
 </r>

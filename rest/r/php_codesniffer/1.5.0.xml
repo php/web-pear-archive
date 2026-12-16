@@ -40,6 +40,6 @@
 - Fixed bug #20131 : PHP errors in svnblame report, if there are files not under version control
 - Fixed bug #20133 : Allow &quot;HG: hg_id&quot; as value for @version tag</n>
  <f>403206</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

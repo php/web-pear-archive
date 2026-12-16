@@ -48,6 +48,6 @@ Fixed issues
    This behaviour has been changed. An empty tag cloud will now be displayed
    with text &quot;not enough data&quot; instead of returning an empty string.</n>
  <f>8905</f>
- <g>https://pear.php.net/get/HTML_TagCloud-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_TagCloud-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

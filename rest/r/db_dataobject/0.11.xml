@@ -29,6 +29,6 @@
 - new configuration option for whether to use insert id's and sequences.
 - Generator no creates boolean bit (mitchell perilstein)</n>
  <f>18891</f>
- <g>https://pear.php.net/get/DB_DataObject-0.11.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.11</g>
  <x xlink:href="package.0.11.xml"/>
 </r>

@@ -19,6 +19,6 @@
 * Fix for bug #12415 - Return value of makeRequest in formSubmit when doing a async request
 * Fix for bug #13113 - Opera, JavaScript and XMLSerializer</n>
  <f>203684</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

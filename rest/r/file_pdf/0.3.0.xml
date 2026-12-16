@@ -17,6 +17,6 @@
 * Fix underlined fonts (Bug #11447).
 * Workaround BC break in PHP 4.3.10 with some locales (Horde Bug #4094).</n>
  <f>30048</f>
- <g>https://pear.php.net/get/File_PDF-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_PDF-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

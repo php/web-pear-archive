@@ -22,6 +22,6 @@
 - Prevents iterating too much.
 - getResultsCount, getSearchTime and setOptions methods</n>
  <f>3213</f>
- <g>https://pear.php.net/get/Services_Google-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Google-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

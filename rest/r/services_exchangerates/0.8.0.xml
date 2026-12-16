@@ -22,6 +22,6 @@ Request #16628	Swap to XML_Serializer
 
 Bug #17110	Unit tests broken, 64 bit</n>
  <f>19176</f>
- <g>https://pear.php.net/get/Services_ExchangeRates-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ExchangeRates-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

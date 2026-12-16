@@ -28,6 +28,6 @@ Main features:
 - added relevant unit tests;
 - removed useless require_once's in some tests.</n>
  <f>30338</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

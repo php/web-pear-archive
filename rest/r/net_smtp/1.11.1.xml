@@ -15,6 +15,6 @@
  <da>2023-11-01 16:30:59</da>
  <n>* BugFix: Triggering deprecation warnings in error-log causes system failures because of changing the behavior in error reporting (#76)</n>
  <f>17392</f>
- <g>https://pear.php.net/get/Net_SMTP-1.11.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.11.1</g>
  <x xlink:href="package.1.11.1.xml"/>
 </r>

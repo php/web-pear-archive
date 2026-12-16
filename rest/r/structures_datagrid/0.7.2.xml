@@ -43,6 +43,6 @@ This concept is based on the .NET Framework DataGrid control and works very well
   number)
 - fixed handling of column attributes for the Smarty renderer</n>
  <f>22694</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

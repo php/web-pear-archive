@@ -18,6 +18,6 @@
  <da>2008-01-03 16:17:58</da>
  <n>- Request #12790 Account for all the CSS changes in the pearweb package [dufuz]</n>
  <f>57292</f>
- <g>https://pear.php.net/get/pearweb_index-1.16.12.tgz</g>
+ <g>https://pear.php.net/get/pearweb_index-1.16.12</g>
  <x xlink:href="package.1.16.12.xml"/>
 </r>

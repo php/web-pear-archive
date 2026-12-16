@@ -18,6 +18,6 @@ Bug #14680 Security issue due to seeding random number generator - jausions
 
 Bug #17757 using PCRE instead of ereg - olleolleolle</n>
  <f>43631</f>
- <g>https://pear.php.net/get/Payment_Process-0.6.8.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process-0.6.8</g>
  <x xlink:href="package.0.6.8.xml"/>
 </r>

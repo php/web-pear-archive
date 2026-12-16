@@ -36,6 +36,6 @@ Directory layout
 - Improved XML datasource test suite
 - Bug #17731 - avoid ereg</n>
  <f>50421</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.9.1dev1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.9.1dev1</g>
  <x xlink:href="package.0.9.1dev1.xml"/>
 </r>

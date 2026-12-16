@@ -17,6 +17,6 @@
 - new functions: gcd(), extendedGCD(), isPrime(), random(), randomPrime(), bitwise_leftRotate(), bitwise_rightRotate(), setPrecision(), toHex(), toBits() and equals()
 - PHP_Compat is now optional.  Store it in your include path if you require PHP4 support but otherwise it is unrequired.</n>
  <f>26138</f>
- <g>https://pear.php.net/get/Math_BigInteger-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Math_BigInteger-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -32,6 +32,6 @@ Full feature list:
  <n>* Fix regression: Allow time handlers to be invoked correctly [timdream]
 * Fixed old spelling mistakes in documentation [klemens]</n>
  <f>165935</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.11.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.11</g>
  <x xlink:href="package.1.1.11.xml"/>
 </r>

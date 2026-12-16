@@ -22,6 +22,6 @@ and custom formatted password files.
 * Fixed security bug in File_Passwd_Common::_auth(): one could be authenticated 
   with a substring of ones actual user name</n>
  <f>23932</f>
- <g>https://pear.php.net/get/File_Passwd-1.1.3.tgz</g>
+ <g>https://pear.php.net/get/File_Passwd-1.1.3</g>
  <x xlink:href="package.1.1.3.xml"/>
 </r>

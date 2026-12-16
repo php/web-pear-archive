@@ -19,6 +19,6 @@
 open todo items:
 - explore fast limit/offset emulation (Request #4544)</n>
  <f>23642</f>
- <g>https://pear.php.net/get/MDB2_Driver_mssql-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mssql-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

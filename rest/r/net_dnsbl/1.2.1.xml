@@ -17,6 +17,6 @@
 * Relicense from PHP License 3.0 to 3.01
 * Add usage example Nagios probe</n>
  <f>5190</f>
- <g>https://pear.php.net/get/Net_DNSBL-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNSBL-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

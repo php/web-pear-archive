@@ -33,6 +33,6 @@
   * update to docblocks
   * response parser: no static, OO'd all the way</n>
  <f>10962</f>
- <g>https://pear.php.net/get/Services_ProjectHoneyPot-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ProjectHoneyPot-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

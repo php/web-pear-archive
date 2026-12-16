@@ -29,6 +29,6 @@ PHP_UML:
  <da>2010-10-13 21:13:07</da>
  <n>* Fixed 3 bugs (with the instruction &quot;use&quot; in particular)</n>
  <f>507128</f>
- <g>https://pear.php.net/get/PHP_UML-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

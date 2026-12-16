@@ -37,6 +37,6 @@ the login data:
 * Fixed Bug #9286: Comparison of passwords and their hashes could give
   false positive.</n>
  <f>54204</f>
- <g>https://pear.php.net/get/Auth-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

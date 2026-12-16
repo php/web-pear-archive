@@ -71,6 +71,6 @@ examples
 - updated examples to use the new auth config layout due to using admin storage
 - tweaked error handling on init() call</n>
  <f>56589</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

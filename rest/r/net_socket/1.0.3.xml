@@ -21,6 +21,6 @@ byte-order ip addresses).
 Better solution for eof() on blocking sockets [#1427].
 Add select() implementation [#1428].</n>
  <f>4150</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

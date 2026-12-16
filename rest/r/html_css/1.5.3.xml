@@ -30,6 +30,6 @@ In addition, it shares the following with HTML_Common based classes:
  <n>* QA
 - prevent wrong usage of setSameStyle(); see bug #15690</n>
  <f>42114</f>
- <g>https://pear.php.net/get/HTML_CSS-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

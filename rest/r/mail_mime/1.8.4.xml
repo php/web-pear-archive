@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Request #19406: Allow to set individual attachment part headers [alec]
 * Fixed Bug #18982: Non-static method Mail_mimePart::encodeHeader() should not be called statically [alec]</n>
  <f>31117</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.4.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.4</g>
  <x xlink:href="package.1.8.4.xml"/>
 </r>

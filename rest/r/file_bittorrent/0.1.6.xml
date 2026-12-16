@@ -17,6 +17,6 @@
  <da>2005-02-22 10:02:44</da>
  <n>Fix for Bug #3532. Removed integer parsing where not neccessary.</n>
  <f>30815</f>
- <g>https://pear.php.net/get/File_Bittorrent-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

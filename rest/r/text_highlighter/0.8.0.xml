@@ -32,6 +32,6 @@ a new class.</d>
 
 * PHP7 compatibility: replace preg_replace with e modifier</n>
  <f>138657</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

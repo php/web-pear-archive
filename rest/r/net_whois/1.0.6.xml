@@ -15,6 +15,6 @@
  <da>2019-12-08 11:59:30</da>
  <n>* Fix compatibility with PHP 7.2 [vickersa1]</n>
  <f>6188</f>
- <g>https://pear.php.net/get/Net_Whois-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_Whois-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

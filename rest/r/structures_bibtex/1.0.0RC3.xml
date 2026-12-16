@@ -15,6 +15,6 @@
  <da>2007-01-25 15:25:03</da>
  <n>The third Release Candidate. Added a new feature as requested (Request #9878  	Unable to parse bibtex without authors being spit into an array)</n>
  <f>14919</f>
- <g>https://pear.php.net/get/Structures_BibTex-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Structures_BibTex-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

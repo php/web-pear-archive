@@ -21,6 +21,6 @@
  <da>2002-12-06 05:46:00</da>
  <n>- bug fix release - dsn was not set correctly</n>
  <f>17139</f>
- <g>https://pear.php.net/get/DB_DataObject-0.9.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

@@ -22,6 +22,6 @@ well as some speed improvements.</d>
 - Command line tool to validate template files
 - Command line tool to generate php code from template files</n>
  <f>18051</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

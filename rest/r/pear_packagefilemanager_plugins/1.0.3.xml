@@ -25,6 +25,6 @@ This package is to be used with PackageFileManager v1 and v2 and can't be used o
 * Import PEAR_PackageFileManager_Git from pear.vardump.org.
 * Make unit tests portable, resilient, work</n>
  <f>20952</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Plugins-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Plugins-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <da>2009-08-03 00:16:37</da>
  <n>fix Bug #48753: go-pear.bat / phar not working</n>
  <f>1209668</f>
- <g>https://pear.php.net/get/pearweb_phars-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

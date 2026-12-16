@@ -35,6 +35,6 @@ There are three changes to note:
    Rather than use 'require &quot;DB/DBA/DBA.php&quot;;' use 'require &quot;DBA.php&quot;;'
    Much simpler!</n>
  <f>11070</f>
- <g>https://pear.php.net/get/DBA-0.9.tgz</g>
+ <g>https://pear.php.net/get/DBA-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

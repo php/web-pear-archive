@@ -17,6 +17,6 @@
  <da>2008-06-12 05:53:11</da>
  <n>* Implemented private flag for torrents. See PEAR Bug #14013.</n>
  <f>71421</f>
- <g>https://pear.php.net/get/File_Bittorrent2-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent2-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

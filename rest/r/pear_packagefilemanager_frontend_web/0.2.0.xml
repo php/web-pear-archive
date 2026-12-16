@@ -21,6 +21,6 @@ Since 0.1.0:
   define this constant only if you want to change skin (css) of frontend easily
 - new entry fields on Dependencies tab to support &quot;group&quot; feature (see tag of package.xml version 2.0)</n>
  <f>22160</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend_Web-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend_Web-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

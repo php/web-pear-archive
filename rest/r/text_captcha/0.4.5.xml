@@ -15,6 +15,6 @@
  <da>2013-01-26 12:10:24</da>
  <n>+ fixed bug #18890 for good: remove recommended Image_Text version number from package definition (Christian)</n>
  <f>14205</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.4.5.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.4.5</g>
  <x xlink:href="package.0.4.5.xml"/>
 </r>

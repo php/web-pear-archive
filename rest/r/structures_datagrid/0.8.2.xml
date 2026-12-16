@@ -23,6 +23,6 @@ This concept is based on the .NET Framework DataGrid control and works very well
   in a fatal PHP error
   (thanks to Markus Ernst, derernst at gmx dot ch)</n>
  <f>26187</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

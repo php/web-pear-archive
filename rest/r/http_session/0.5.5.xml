@@ -21,6 +21,6 @@ isExpired(), isIdled() and others.</d>
 - fixed bug #9602: createPackageXml.php is installed in package dir
 - implemented request #9607: get() / set() by reference, added methods getRef() / setRef()</n>
  <f>12477</f>
- <g>https://pear.php.net/get/HTTP_Session-0.5.5.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.5.5</g>
  <x xlink:href="package.0.5.5.xml"/>
 </r>

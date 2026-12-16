@@ -16,6 +16,6 @@
  <da>2004-09-14 12:13:43</da>
  <n>* Wrong order of NT-Hash/LM-Hash when using addAccount()/modAccount()</n>
  <f>4917</f>
- <g>https://pear.php.net/get/File_SMBPasswd-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/File_SMBPasswd-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

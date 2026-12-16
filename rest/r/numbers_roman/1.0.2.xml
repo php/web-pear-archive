@@ -20,6 +20,6 @@ styles and conversion for and to numbers up to 5 999 999</d>
 - Fix bug: toRoman() used $this although it's static
 - Add unit tests</n>
  <f>6210</f>
- <g>https://pear.php.net/get/Numbers_Roman-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Roman-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

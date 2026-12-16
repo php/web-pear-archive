@@ -17,6 +17,6 @@
 * All objects can be viewed now
 * Object with classes that aren't available in PHP don't crash the app any more</n>
  <f>6053</f>
- <g>https://pear.php.net/get/Gtk2_VarDump-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_VarDump-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

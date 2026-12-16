@@ -23,6 +23,6 @@
 
 - implement request #14543 : Beautify output with some additional links</n>
  <f>59008</f>
- <g>https://pear.php.net/get/PEAR_Info-1.9.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.9.0</g>
  <x xlink:href="package.1.9.0.xml"/>
 </r>

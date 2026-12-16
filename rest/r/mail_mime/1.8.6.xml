@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
 * Bug #19497: Attachment filename is cut on slash character [alec]
 * Bug #19665: Add Mail-Reply-To and Mail-Followup-To to structured recipient headers list [alec]</n>
  <f>31823</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.6.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.6</g>
  <x xlink:href="package.1.8.6.xml"/>
 </r>

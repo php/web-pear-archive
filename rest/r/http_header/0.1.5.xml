@@ -22,6 +22,6 @@ provided that handle special cases (i.e. HTTP_Header_Cache).
 * changed HTTP_HEADER_STATUS_* content by Davey Shafik
 * added getStatusType() and getStatusText() by Davey Shafik</n>
  <f>7319</f>
- <g>https://pear.php.net/get/HTTP_Header-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

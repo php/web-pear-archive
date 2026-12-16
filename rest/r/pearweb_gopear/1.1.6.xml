@@ -18,6 +18,6 @@ You can download go-pear from http://pear.php.net/go-pear
  <da>2011-03-10 19:46:09</da>
  <n>* Only direct people towards go-pear.phar if they are running PHP 5.1+ on the CLI oppose to in web installer mode.</n>
  <f>24949</f>
- <g>https://pear.php.net/get/pearweb_gopear-1.1.6.tgz</g>
+ <g>https://pear.php.net/get/pearweb_gopear-1.1.6</g>
  <x xlink:href="package.1.1.6.xml"/>
 </r>

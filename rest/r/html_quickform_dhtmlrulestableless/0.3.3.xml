@@ -19,6 +19,6 @@
  <n>- Bug #12166: form names containing dashes ('-') caused JavaScript errors
   (thanks to Jeff MacDonald)</n>
  <f>6396</f>
- <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

@@ -25,6 +25,6 @@
            - Fixed a connection bug whith LDAP V3 only servers
            - clearer sanitizing of the host config parameter</n>
  <f>33903</f>
- <g>https://pear.php.net/get/Net_LDAP-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

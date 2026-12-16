@@ -22,6 +22,6 @@ Nmap is available from http://nmap.org/</d>
  <da>2008-10-13 06:16:14</da>
  <n>- Removed the @access tags not necessary in PHP5</n>
  <f>19450</f>
- <g>https://pear.php.net/get/Net_Nmap-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Nmap-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

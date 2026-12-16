@@ -31,6 +31,6 @@
 - PROPFIND now returns null resources for resources locked
   but not yet created (Bug #8570)</n>
  <f>27025</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

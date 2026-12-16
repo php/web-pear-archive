@@ -18,6 +18,6 @@
  <da>2013-05-16 18:37:29</da>
  <n>- Fixed regression in handling of default (not set) timeout (Bug #19949)</n>
  <f>5644</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.12.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.12</g>
  <x xlink:href="package.1.0.12.xml"/>
 </r>

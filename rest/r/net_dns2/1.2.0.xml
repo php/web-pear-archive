@@ -24,6 +24,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - added an option to use JSON to serialize the cache data rather than using the PHP serialize function. JSON is much faster, but loses the class definition, and becomes a stdClass object.
 - fixed a handful of cases where I was using double quotes where a single quote would be fine.</n>
  <f>61217</f>
- <g>https://pear.php.net/get/Net_DNS2-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

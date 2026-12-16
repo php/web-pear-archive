@@ -26,6 +26,6 @@ Bugs
 ----
 #6543 - Generator broke due to MDB changes.</n>
  <f>55800</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.2</g>
  <x xlink:href="package.1.8.2.xml"/>
 </r>

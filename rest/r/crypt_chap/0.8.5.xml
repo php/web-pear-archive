@@ -22,6 +22,6 @@ For MS-CHAP the mhash extension must be loaded.
  <n>* Added LAN-Manager support
 * Generate MS-CHAPv1 response-packet</n>
  <f>8449</f>
- <g>https://pear.php.net/get/Crypt_CHAP-0.8.5.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CHAP-0.8.5</g>
  <x xlink:href="package.0.8.5.xml"/>
 </r>

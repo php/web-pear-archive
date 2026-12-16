@@ -28,6 +28,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
 - Added Var_Dump::displayInit() method to initialise the singleton object used by the display() method.
 - Code cleanup.</n>
  <f>9792</f>
- <g>https://pear.php.net/get/Var_Dump-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

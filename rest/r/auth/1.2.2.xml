@@ -38,6 +38,6 @@ the login data:
 * Added new MDB storage container written by Lorenzo Alberton
 * Added new Container for SAMBA password files (SMBPasswd)</n>
  <f>21992</f>
- <g>https://pear.php.net/get/Auth-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

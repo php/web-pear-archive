@@ -26,6 +26,6 @@ trivial to build a validation system for web publishing.</d>
 * Increase PEAR Installer dependency to 1.5.4
 * Bug #17339  PHP Strict Standards</n>
  <f>13598</f>
- <g>https://pear.php.net/get/Services_W3C_HTMLValidator-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Services_W3C_HTMLValidator-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -25,6 +25,6 @@
 * Bug #16427   Email Validation not working for check_domain (amir)
 * Bug #16811   Should determine whether Net/IDNA.php is available less &quot;destructively&quot; (kguest)</n>
  <f>20771</f>
- <g>https://pear.php.net/get/Validate-0.8.3.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.3</g>
  <x xlink:href="package.0.8.3.xml"/>
 </r>

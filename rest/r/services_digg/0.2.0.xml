@@ -28,6 +28,6 @@
 * Fixed a problem with forwarding all HTTP headers blindly in Services_Digg_Proxy
 * Fixed Services_Digg_Proxy to throw an exception if curl_exec() returns false</n>
  <f>15798</f>
- <g>https://pear.php.net/get/Services_Digg-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -21,6 +21,6 @@
 - Bug fix: Incorrect definition for short options on command line.(Simon Mundy)
 - Bug fix: incorrect new life after ending curly brace inside double quotes new line (Simon Mundy)</n>
  <f>28123</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.0.6.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.0.6</g>
  <x xlink:href="package.0.0.6.xml"/>
 </r>

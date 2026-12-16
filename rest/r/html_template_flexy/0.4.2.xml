@@ -40,6 +40,6 @@ Features:
  <n>Bug fixes
   - removed PEAR_ERROR_DIE from catching forms with no elements</n>
  <f>42093</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

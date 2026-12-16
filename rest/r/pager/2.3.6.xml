@@ -19,6 +19,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
  <da>2006-02-03 07:38:07</da>
  <n>- fixed bug #6680: error with fileName parameter having an extra &quot;%&quot; character</n>
  <f>26964</f>
- <g>https://pear.php.net/get/Pager-2.3.6.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.6</g>
  <x xlink:href="package.2.3.6.xml"/>
 </r>

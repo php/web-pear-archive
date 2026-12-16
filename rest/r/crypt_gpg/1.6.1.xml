@@ -21,6 +21,6 @@ This package requires PHP version 5.4.8 or greater.</d>
 Update list of hash algorithm names
 Add option to ignore signature verification errors on decrypt.</n>
  <f>346378</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

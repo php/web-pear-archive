@@ -30,6 +30,6 @@ a new class.
  <da>2004-10-08 00:50:14</da>
  <n>- fixed HTML renderer to work correctly with IE (bug reported by Laurent Laville)</n>
  <f>53201</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

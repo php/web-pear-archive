@@ -18,6 +18,6 @@
 - Fonts are loaded from data dir if they exist there
 - Examples</n>
  <f>23592</f>
- <g>https://pear.php.net/get/Text_Figlet-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Figlet-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

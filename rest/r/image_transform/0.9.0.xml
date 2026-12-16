@@ -29,6 +29,6 @@ It provides :
  <da>2005-07-15 02:31:08</da>
  <n>Fixes quite a lot of problems, but still far from stable. GD driver should be much better. ImageMagick is the best driver, especially to deal with transparent and alpha-channel images. Due to the size of the images, the tests are not packaged, use CVS instead.</n>
  <f>25624</f>
- <g>https://pear.php.net/get/Image_Transform-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Transform-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

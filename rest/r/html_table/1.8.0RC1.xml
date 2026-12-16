@@ -24,6 +24,6 @@ For auto filling of data and such then check out http://pear.php.net/package/HTM
  <n>- added support for multiple tbody parts in tables
   (using patches by Kristofer Nelson)</n>
  <f>16971</f>
- <g>https://pear.php.net/get/HTML_Table-1.8.0RC1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.8.0RC1</g>
  <x xlink:href="package.1.8.0RC1.xml"/>
 </r>

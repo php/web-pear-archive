@@ -30,6 +30,6 @@ using RFC2047 and/or RFC2231.</d>
 Implemented Features:
  * #17518: addTo() method [alec]</n>
  <f>31292</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

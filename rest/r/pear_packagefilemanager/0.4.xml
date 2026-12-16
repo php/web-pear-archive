@@ -33,6 +33,6 @@ Features include
 - new option allows specifying the doctype,
   default is &quot;http://pear.php.net/dtd/package-1.0&quot;</n>
  <f>68022</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-0.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

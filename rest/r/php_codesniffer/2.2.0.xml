@@ -76,6 +76,6 @@
 - Fixed bug #452 : Ruleset exclude-pattern for specific sniff code ignored when using CLI --ignore option
 - Fixed bug #20482 : Scope indent sniff can get into infinite loop when processing a parse error</n>
  <f>460611</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

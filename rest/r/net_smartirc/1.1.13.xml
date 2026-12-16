@@ -31,6 +31,6 @@ Full feature list:
  <da>2018-05-09 09:57:04</da>
  <n>* Corrected return value of isConnected() to match docs [garrettw]</n>
  <f>166028</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.13.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.13</g>
  <x xlink:href="package.1.1.13.xml"/>
 </r>

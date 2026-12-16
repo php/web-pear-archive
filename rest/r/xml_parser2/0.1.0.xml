@@ -21,6 +21,6 @@ Furthermore its now possible to split the parser from the handler object, so you
 Introduce exceptions
 Drop PEAR dependency</n>
  <f>11385</f>
- <g>https://pear.php.net/get/XML_Parser2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

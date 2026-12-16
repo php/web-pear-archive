@@ -18,6 +18,6 @@
  <da>2002-07-04 19:26:00</da>
  <n>Further cleanups to the API (especially for sending the types of to be fetched data);added initial pgsql manager class; formatting and eol fixes</n>
  <f>105386</f>
- <g>https://pear.php.net/get/MDB-0.9.8.tgz</g>
+ <g>https://pear.php.net/get/MDB-0.9.8</g>
  <x xlink:href="package.0.9.8.xml"/>
 </r>

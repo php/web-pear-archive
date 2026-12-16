@@ -24,6 +24,6 @@
  <n>0.1.2-alpha
 * Correct warnings raised by Zend Code Analyzer (thanks to Christophe Gesche's codecheck script)</n>
  <f>36528</f>
- <g>https://pear.php.net/get/File_MARC-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

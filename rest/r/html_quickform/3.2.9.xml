@@ -34,6 +34,6 @@ Features:
 * Fix to bug #10754 broke 'compare' rules with '!=' operators
   (see bug #11229)</n>
  <f>101392</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.9.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.9</g>
  <x xlink:href="package.3.2.9.xml"/>
 </r>

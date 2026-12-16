@@ -20,6 +20,6 @@ based on an array that the callbacks have to return.
 added HTTP_Server_Request
 improved example</n>
  <f>5882</f>
- <g>https://pear.php.net/get/HTTP_Server-0.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Server-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

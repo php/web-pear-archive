@@ -23,6 +23,6 @@
 - Fix Select defaults back to * after an fetch
 - Fix Update with NULL values</n>
  <f>26341</f>
- <g>https://pear.php.net/get/DB_DataObject-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

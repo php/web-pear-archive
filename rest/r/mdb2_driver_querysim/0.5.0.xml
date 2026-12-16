@@ -22,6 +22,6 @@
 open todo items:
 - add ability to reference multiple results set files for different queries</n>
  <f>12792</f>
- <g>https://pear.php.net/get/MDB2_Driver_querysim-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_querysim-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

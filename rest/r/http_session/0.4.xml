@@ -20,6 +20,6 @@ isExpired(), isIdled() and others.
  <da>2003-03-08 14:58:00</da>
  <n>Fixed errors in the DB storage container (thanks to Graeme Merrall)</n>
  <f>8587</f>
- <g>https://pear.php.net/get/HTTP_Session-0.4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

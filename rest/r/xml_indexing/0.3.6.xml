@@ -20,6 +20,6 @@ XML files.
  <n>* Added a convenient fetchArray() method to the XML_Indexing_Reader class. 
   New dependency : XML_Serializer</n>
  <f>11487</f>
- <g>https://pear.php.net/get/XML_Indexing-0.3.6.tgz</g>
+ <g>https://pear.php.net/get/XML_Indexing-0.3.6</g>
  <x xlink:href="package.0.3.6.xml"/>
 </r>

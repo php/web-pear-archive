@@ -21,6 +21,6 @@ Don't use with PHP's on-the-fly output compression, because files may be sent co
 * Don't return a PEAR_Error if download is cached (spotted by Andreas Korthaus)
 * Added error constants</n>
  <f>5533</f>
- <g>https://pear.php.net/get/HTTP_Download-0.5.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

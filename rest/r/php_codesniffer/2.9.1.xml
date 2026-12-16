@@ -17,6 +17,6 @@
 - Fixed bug #1448 : Generic.Classes.OpeningBraceSameLine doesn't detect comment before opening brace
   -- Thanks to Juliette Reinders Folmer for the patch</n>
  <f>526111</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.9.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.9.1</g>
  <x xlink:href="package.2.9.1.xml"/>
 </r>

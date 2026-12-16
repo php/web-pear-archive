@@ -16,6 +16,6 @@
  <n>* bugfix: Net_CheckIP2 changed API so we had to update
 * bump up Net_CheckIP2 version requirement</n>
  <f>8978</f>
- <g>https://pear.php.net/get/Services_ProjectHoneyPot-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Services_ProjectHoneyPot-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

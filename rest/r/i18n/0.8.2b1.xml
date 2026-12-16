@@ -19,6 +19,6 @@ Localizing Numbers, DateTime and currency is also possible.
  <da>2002-11-22 18:58:00</da>
  <n>- added DateTime, Number, Currency</n>
  <f>24070</f>
- <g>https://pear.php.net/get/I18N-0.8.2b1.tgz</g>
+ <g>https://pear.php.net/get/I18N-0.8.2b1</g>
  <x xlink:href="package.0.8.2b1.xml"/>
 </r>

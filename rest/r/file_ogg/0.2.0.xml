@@ -17,6 +17,6 @@
  <da>2005-11-03 09:16:43</da>
  <n>There have been a few API changes since the last release, so if your system depends on this package, please ensure it isn't left broken.  The license has now been changed to LGPL.</n>
  <f>9287</f>
- <g>https://pear.php.net/get/File_Ogg-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_Ogg-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

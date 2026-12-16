@@ -18,6 +18,6 @@
 * Function render rule for Plain now outputs the function text
 * Tighten render rule in Latex now properly outputs nothing</n>
  <f>42153</f>
- <g>https://pear.php.net/get/Text_Wiki-0.23.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.23.1</g>
  <x xlink:href="package.0.23.1.xml"/>
 </r>

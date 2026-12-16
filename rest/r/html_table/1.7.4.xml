@@ -27,6 +27,6 @@ $thead-&gt;setAttributes(array('id' =&gt; 'example')); (similar for $foot and $t
 (thanks to Pavel Dobes, dobes at lnx dot cz)
 - this package is now licensed under the New BSD license</n>
  <f>15004</f>
- <g>https://pear.php.net/get/HTML_Table-1.7.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.7.4</g>
  <x xlink:href="package.1.7.4.xml"/>
 </r>

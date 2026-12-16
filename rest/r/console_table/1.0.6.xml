@@ -17,6 +17,6 @@
  <da>2007-01-19 17:31:40</da>
  <n>* Add support for multi-line headers (Request #8615).</n>
  <f>7200</f>
- <g>https://pear.php.net/get/Console_Table-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

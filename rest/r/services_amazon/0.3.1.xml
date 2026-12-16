@@ -29,6 +29,6 @@ Services_Amazon examples:
 * Fixed XSS issue
 * Cleaned up some code</n>
  <f>15449</f>
- <g>https://pear.php.net/get/Services_Amazon-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

@@ -33,6 +33,6 @@ Features include
  <n>* PHP 7 compliance
 * Make unit tests portable, resilient, work</n>
  <f>43342</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

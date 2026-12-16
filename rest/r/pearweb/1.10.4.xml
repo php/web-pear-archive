@@ -20,6 +20,6 @@
 * Implement Feature #10380: announce new constitution on front page [cellog]
 Also, fix fatal error in some cases if user is not pear.dev karma user</n>
  <f>899589</f>
- <g>https://pear.php.net/get/pearweb-1.10.4.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.10.4</g>
  <x xlink:href="package.1.10.4.xml"/>
 </r>

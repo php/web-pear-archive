@@ -16,6 +16,6 @@
  <n>+ implemented feature request #19790: add license file (Christian)
  + fixed bug #18890: increase recommended Image_Text version number (Christian)</n>
  <f>14187</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.4.4.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.4.4</g>
  <x xlink:href="package.0.4.4.xml"/>
 </r>

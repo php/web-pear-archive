@@ -20,6 +20,6 @@
 	Fix url creation in javascript allowing server urls to contain parameters
 	Added a flag to turn off sending a Content-Length header</n>
  <f>63021</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.2.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.2.5</g>
  <x xlink:href="package.0.2.5.xml"/>
 </r>

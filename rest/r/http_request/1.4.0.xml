@@ -37,6 +37,6 @@ Proxy Authentication, SSL, file uploads etc.</d>
   is given (bug #8662)
 * Moved to package.xml version 2.0</n>
  <f>15262</f>
- <g>https://pear.php.net/get/HTTP_Request-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

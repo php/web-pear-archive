@@ -16,6 +16,6 @@
  <n>* Bug 14975 - Unit test failures - &quot;Killzero&quot; isn't rendered
 * Bug 15087 - Unit tests should skip if pear size isn't installed</n>
  <f>16377</f>
- <g>https://pear.php.net/get/PEAR_Size-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Size-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -25,6 +25,6 @@ Bug #17455 Add check for Social Security Number
 
 Added test for all checks (ccc, cif, dni, ssn and postalCode)</n>
  <f>4079</f>
- <g>https://pear.php.net/get/Validate_ES-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_ES-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

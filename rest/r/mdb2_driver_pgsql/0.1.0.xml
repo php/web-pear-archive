@@ -22,6 +22,6 @@
 - ensure SQL injection protection in all _quote() methods (was missing in
   some decimal, float, time, date and timestamp implementations)</n>
  <f>15498</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2008-10-04 12:41:43</da>
  <n>Fix PEAR bug #14733 in getLimits().  Thanks to Michal Dvoracek (lampacz).</n>
  <f>20484</f>
- <g>https://pear.php.net/get/Net_Vpopmaild-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Vpopmaild-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

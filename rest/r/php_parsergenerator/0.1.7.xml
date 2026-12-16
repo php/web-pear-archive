@@ -46,6 +46,6 @@ Bug #17381 infinite loop in __destruct of generated parser - jespino
 
 Bug #17382 Empty action causes undefined function - jespino</n>
  <f>278212</f>
- <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.7.tgz</g>
+ <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.7</g>
  <x xlink:href="package.0.1.7.xml"/>
 </r>

@@ -18,6 +18,6 @@
  <n>* Fixed File_Bittorrent2_Decode::getAnnounceList() not returning announce list.
 * Added option to File_Bittorrent2_Decode::getInfoHash() to return raw info_hash.</n>
  <f>72450</f>
- <g>https://pear.php.net/get/File_Bittorrent2-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent2-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

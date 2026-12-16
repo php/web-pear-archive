@@ -16,6 +16,6 @@
  <da>2003-05-19 18:23:00</da>
  <n>Added public method for ensuring that getimagesize() was successful and extracted APP header data via the isValid() method.</n>
  <f>3489</f>
- <g>https://pear.php.net/get/Image_IPTC-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Image_IPTC-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

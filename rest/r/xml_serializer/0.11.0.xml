@@ -29,6 +29,6 @@ Unserializer:
 - added new option 'forceEnum'
 - replaced double quotes with single quotes</n>
  <f>13647</f>
- <g>https://pear.php.net/get/XML_Serializer-0.11.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.11.0</g>
  <x xlink:href="package.0.11.0.xml"/>
 </r>

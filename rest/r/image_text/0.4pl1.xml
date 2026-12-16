@@ -20,6 +20,6 @@
  <n>Bugfixing release.
 		          * Fixed color handling (using array format with key's 0,1,2 (optionally) 3).</n>
  <f>12351</f>
- <g>https://pear.php.net/get/Image_Text-0.4pl1.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.4pl1</g>
  <x xlink:href="package.0.4pl1.xml"/>
 </r>

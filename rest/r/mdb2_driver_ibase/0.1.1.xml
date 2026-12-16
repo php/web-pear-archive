@@ -18,6 +18,6 @@
  <n>- fixed LOB management and package dependencies
 - fully tested</n>
  <f>16899</f>
- <g>https://pear.php.net/get/MDB2_Driver_ibase-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_ibase-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

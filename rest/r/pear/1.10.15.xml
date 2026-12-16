@@ -39,6 +39,6 @@
  <n>* PR #132: cleanup uneeded test
 * PR #135: Fix PHP Deprecated: Calling get_class() without arguments</n>
  <f>293432</f>
- <g>https://pear.php.net/get/PEAR-1.10.15.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.15</g>
  <x xlink:href="package.1.10.15.xml"/>
 </r>

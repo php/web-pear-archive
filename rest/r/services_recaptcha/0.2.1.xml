@@ -30,6 +30,6 @@ http://mailhide.recaptcha.net/apikey</d>
  <n>* added support for the new &quot;custom_translations&quot; reCAPTCHA option (+ tests)
 * comments cleanup</n>
  <f>10371</f>
- <g>https://pear.php.net/get/Services_ReCaptcha-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_ReCaptcha-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

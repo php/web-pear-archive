@@ -65,6 +65,6 @@
 - interbase driver: added missing getTypeDeclaration() method
 - fixed bug in extension detection</n>
  <f>213875</f>
- <g>https://pear.php.net/get/MDB-1.1.4RC2.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.4RC2</g>
  <x xlink:href="package.1.1.4RC2.xml"/>
 </r>

@@ -31,6 +31,6 @@ a new class.
  <n>- fixed Bug #3060 : Wrong render with HL_NUMBERS_TABLE option
 - fixed Bug #3063 : Output buffer is not cleared before rendering in HTML renderer</n>
  <f>55103</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

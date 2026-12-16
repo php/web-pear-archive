@@ -54,6 +54,6 @@ open todo items:
 - this driver needs a serious update as it's currently unmaintained/untested
 - ensure that all primary/unique/foreign key handling is only in the contraint methods</n>
  <f>13721</f>
- <g>https://pear.php.net/get/MDB2_Driver_fbsql-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_fbsql-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

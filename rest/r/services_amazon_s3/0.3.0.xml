@@ -27,6 +27,6 @@ Features:
  * Implemented Request #14751. Add S3 object copy method.
  * Implemented Request #16517. Make object iterator populate the eTag,    lastModified and size properties.</n>
  <f>29421</f>
- <g>https://pear.php.net/get/Services_Amazon_S3-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_S3-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

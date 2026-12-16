@@ -48,6 +48,6 @@ DB is compatible with PHP 5.</d>
  <n>* E_STRICT compliance, require PHP 5.
 * Fix array to string conversion in connect() when class does not exist.</n>
  <f>131870</f>
- <g>https://pear.php.net/get/DB-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/DB-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

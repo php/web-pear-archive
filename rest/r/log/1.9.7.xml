@@ -18,6 +18,6 @@ All stock handlers now provide stubbed open() and close() method.
 The composite handler now tracks the success of its child handlers' operations.
 The composite handler's log() method now opens its child handlers if they're not already open.</n>
  <f>38592</f>
- <g>https://pear.php.net/get/Log-1.9.7.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.7</g>
  <x xlink:href="package.1.9.7.xml"/>
 </r>

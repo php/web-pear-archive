@@ -16,6 +16,6 @@
  <n>* Fixed the version of the release. Follow the convention for Package2.
 * Fixed Bug #18917: URL2.php moved to ./Net/Net (davidc)</n>
  <f>11325</f>
- <g>https://pear.php.net/get/Net_URL2-2.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.0.0</g>
  <x xlink:href="package.2.0.0.xml"/>
 </r>

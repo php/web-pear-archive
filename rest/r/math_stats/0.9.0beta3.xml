@@ -26,6 +26,6 @@ a single resulting value.
 Changed also the geometricMean() method to work with the new productN() and
 product() methods. Unit tests have been unaffected by the change.</n>
  <f>19917</f>
- <g>https://pear.php.net/get/Math_Stats-0.9.0beta3.tgz</g>
+ <g>https://pear.php.net/get/Math_Stats-0.9.0beta3</g>
  <x xlink:href="package.0.9.0beta3.xml"/>
 </r>

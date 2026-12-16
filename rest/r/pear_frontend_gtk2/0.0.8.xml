@@ -22,6 +22,6 @@
 * Building php extensions works now
 * Fixed crash when channel didn't exist any more</n>
  <f>37488</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.0.8.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.0.8</g>
  <x xlink:href="package.0.0.8.xml"/>
 </r>

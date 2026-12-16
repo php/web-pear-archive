@@ -19,6 +19,6 @@ The Services_Ebay class provides a unified method to use all objects.
  <da>2004-10-30 09:29:21</da>
  <n>first public release in PEAR, this is still in devel state, beware that anything might change.</n>
  <f>32179</f>
- <g>https://pear.php.net/get/Services_Ebay-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Ebay-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

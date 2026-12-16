@@ -27,6 +27,6 @@ which shows which functions require which version and CLI output script</d>
 that cover all versions 1.4.x
   see http://pear.laurent-laville.org/PHP_CompatInfo for more format to download.</n>
  <f>95793</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

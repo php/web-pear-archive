@@ -34,6 +34,6 @@ resource in $options['size'] for both GET and PUT
 and the mimetype in $options['mimetype'] and modification 
 date in $options['mtime'] for GET.</n>
  <f>16932</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-0.99.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-0.99</g>
  <x xlink:href="package.0.99.xml"/>
 </r>

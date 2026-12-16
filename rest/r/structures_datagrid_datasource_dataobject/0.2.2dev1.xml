@@ -22,6 +22,6 @@ Directory layout
 - bug #13199: support DB_DataObject getters in addition to pure camel-case ones
   (thanks to Mads Lie Jensen)</n>
  <f>7050</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DataObject-0.2.2dev1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DataObject-0.2.2dev1</g>
  <x xlink:href="package.0.2.2dev1.xml"/>
 </r>

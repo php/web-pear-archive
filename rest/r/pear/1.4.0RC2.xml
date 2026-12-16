@@ -47,6 +47,6 @@
   * fix Bug #5412: if a package has no dependencies, no validation against
     installed package deps</n>
  <f>268243</f>
- <g>https://pear.php.net/get/PEAR-1.4.0RC2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0RC2</g>
  <x xlink:href="package.1.4.0RC2.xml"/>
 </r>

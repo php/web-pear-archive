@@ -17,6 +17,6 @@
  <n>Previous bug fixed worked, but required PHP 4.2.0.  The class has been changed
       to allow for more backwards compatability (back to 4.0.2)</n>
  <f>2991</f>
- <g>https://pear.php.net/get/Crypt_CBC-0.3.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CBC-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

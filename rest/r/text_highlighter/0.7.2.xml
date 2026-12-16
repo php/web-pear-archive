@@ -31,6 +31,6 @@ a new class.</d>
 Bug #18304 Bug in CPP highlighting
 Bug #14560 yields warnings from E_STRICT</n>
  <f>139104</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

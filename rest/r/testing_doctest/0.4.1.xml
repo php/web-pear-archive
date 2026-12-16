@@ -26,6 +26,6 @@ There are several advantages in using Testing_DocTest:
  <n>* fixed bug #16371: installation to wrong location
 * fixed bug #16372 phpdt confused by &quot;{$var}&quot; notation</n>
  <f>18520</f>
- <g>https://pear.php.net/get/Testing_DocTest-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Testing_DocTest-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

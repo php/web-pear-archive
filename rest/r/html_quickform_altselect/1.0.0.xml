@@ -15,6 +15,6 @@
  <da>2007-10-31 11:09:46</da>
  <n>- Added the ability to apply HTML attributes to all the option elements by using '_qf_all' in the associative array for the attributes parameter.</n>
  <f>9270</f>
- <g>https://pear.php.net/get/HTML_QuickForm_altselect-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_altselect-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

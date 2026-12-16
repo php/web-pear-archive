@@ -32,6 +32,6 @@ Main features:
 * fixed bug #16330: nested subCommands help output not quite right
 * implemented request #16332: add support for optional arguments in XML (patch by gauthierm, thanks)</n>
  <f>37554</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

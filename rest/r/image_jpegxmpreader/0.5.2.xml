@@ -21,6 +21,6 @@ and/or provide additional information as XMP.</d>
  <n>Automatically built QA release
 Bug #15229 Fatal error for files without XMP data - boutell</n>
  <f>3861</f>
- <g>https://pear.php.net/get/Image_JpegXmpReader-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Image_JpegXmpReader-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

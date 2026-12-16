@@ -34,6 +34,6 @@ Features:
 * Email validation rules accept 4 chars extensions (.info, .name, ...)
 * Fixed bug in applyFilter()</n>
  <f>35855</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.6.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.6</g>
  <x xlink:href="package.2.6.xml"/>
 </r>

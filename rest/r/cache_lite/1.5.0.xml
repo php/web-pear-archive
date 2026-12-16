@@ -26,6 +26,6 @@ Bug fixed :
 - bug #4236 : fread PHP warning on zero length read (because of the change
 of fread() behaviour in PHP) (thanks to rick dot overman at gmail dot com)</n>
  <f>21034</f>
- <g>https://pear.php.net/get/Cache_Lite-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

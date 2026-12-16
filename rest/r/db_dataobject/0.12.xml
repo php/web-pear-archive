@@ -24,6 +24,6 @@
 - Adds the ability to get PEAR Connection and result objects
   getDatabaseConnection() and getDatabaseResult() (jason rust)</n>
  <f>19137</f>
- <g>https://pear.php.net/get/DB_DataObject-0.12.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.12</g>
  <x xlink:href="package.0.12.xml"/>
 </r>

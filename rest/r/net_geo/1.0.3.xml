@@ -19,6 +19,6 @@ localizer extension.
  <da>2006-03-28 16:33:17</da>
  <n>Removed the PHP5 dependency, and added the Package &quot;XML_Serializer&quot; dependency.</n>
  <f>7612</f>
- <g>https://pear.php.net/get/Net_Geo-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Geo-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

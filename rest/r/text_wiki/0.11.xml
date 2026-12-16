@@ -20,6 +20,6 @@
 * 'image' rule now supports linking to wiki pages
 * removed package docs in favor of linking to the inline docs</n>
  <f>27293</f>
- <g>https://pear.php.net/get/Text_Wiki-0.11.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.11</g>
  <x xlink:href="package.0.11.xml"/>
 </r>

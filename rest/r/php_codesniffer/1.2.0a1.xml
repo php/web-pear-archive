@@ -119,6 +119,6 @@
 - Fixed bug #15231 : Notice: Uninitialized string offset: 0 in FileCommentSniff.php on line 555
 - Fixed bug #15336 : Notice: Undefined offset: 2 in /usr/share/php/PHP/CodeSniffer/File.php on line</n>
  <f>280301</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0a1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0a1</g>
  <x xlink:href="package.1.2.0a1.xml"/>
 </r>

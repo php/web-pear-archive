@@ -17,6 +17,6 @@
 * Fixed #16782 Issue with HTTP_OAuth_Consumer::sendRequest() not including GET parameters
 * Added unit tests for bugs.</n>
  <f>49223</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

@@ -27,6 +27,6 @@
   like +, *, or {0,1}
 - disallow (?R), this can't work in a multi-regex lexer generator, unfortunately</n>
  <f>46641</f>
- <g>https://pear.php.net/get/PHP_LexerGenerator-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_LexerGenerator-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

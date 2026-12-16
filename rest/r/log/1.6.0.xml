@@ -17,6 +17,6 @@
  <n>- The SQL handler now uses sequences instead of timestamps as unique identifiers.
 - The time format used by the file handler is now configurable.</n>
  <f>10736</f>
- <g>https://pear.php.net/get/Log-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/Log-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

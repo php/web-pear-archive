@@ -23,6 +23,6 @@
     Bug Fixes
         #17862 - quote boundary preg_split code</n>
  <f>11380</f>
- <g>https://pear.php.net/get/Mail_mimeDecode-1.5.4.tgz</g>
+ <g>https://pear.php.net/get/Mail_mimeDecode-1.5.4</g>
  <x xlink:href="package.1.5.4.xml"/>
 </r>

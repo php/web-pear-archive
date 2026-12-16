@@ -34,6 +34,6 @@
 - Fixed bug #15722 : &quot;declare(encoding = 'utf-8');&quot; leads to &quot;Missing file doc comment&quot;
 - Fixed bug #15910 : Object operator indention not calculated correctly</n>
  <f>282807</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0RC1</g>
  <x xlink:href="package.1.2.0RC1.xml"/>
 </r>

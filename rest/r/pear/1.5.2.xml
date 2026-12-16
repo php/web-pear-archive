@@ -55,6 +55,6 @@
 * Fix Bug #10516: unlinking of files needs extra check [cellog]
 * Fix Bug #10554: no unit test for pear install package#sub if package is installed [cellog]</n>
  <f>291323</f>
- <g>https://pear.php.net/get/PEAR-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

@@ -28,6 +28,6 @@ Bug Fixes:
   #------ php4.2 compatibility should work as advertised in last realease
   #------ Generator didnt have DB loaded due to lazy load changes.</n>
  <f>44629</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

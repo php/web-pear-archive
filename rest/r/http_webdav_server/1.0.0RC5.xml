@@ -43,6 +43,6 @@ Bug #13920 http_LOCK() expects string, requires int 	hholzgra
 - added handling for Microsoft specific 'lastaccessed' and 'ishidden'
 - Fix for $uri variable gets set wrongly (PEAR Bug #10614)</n>
  <f>31440</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC5.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC5</g>
  <x xlink:href="package.1.0.0RC5.xml"/>
 </r>

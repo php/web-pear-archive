@@ -30,6 +30,6 @@
         #6495  - missing body in decoded object
         #11537 - better decode and multi-line support</n>
  <f>11119</f>
- <g>https://pear.php.net/get/Mail_mimeDecode-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/Mail_mimeDecode-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

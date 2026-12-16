@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
 * Fix Bug 21205: Invalid encoding of headers with quoted multibyte strings in non-unicode charset [dfukagaw28]
 * Fix Bug 21098: Discrepancy in handling of empty (but set) plain text part [alec]</n>
  <f>36336</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.1</g>
  <x xlink:href="package.1.10.1.xml"/>
 </r>

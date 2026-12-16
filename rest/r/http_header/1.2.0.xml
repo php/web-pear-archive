@@ -20,6 +20,6 @@ It also provides methods for checking Status types.
  <n>* Fixed Bug #5830 - only variables can be passed by reference
 * Changed license to BSD</n>
  <f>10440</f>
- <g>https://pear.php.net/get/HTTP_Header-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

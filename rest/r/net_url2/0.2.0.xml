@@ -17,6 +17,6 @@
 Much better support for resolving relative URLs.
 WARNING: Method and property names has changed to reflect the terminology used in the RFC - THIS RELEASE IS NOT BACKWARDS COMPATIBLE WITH VERSION 0.1.0.</n>
  <f>7114</f>
- <g>https://pear.php.net/get/Net_URL2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

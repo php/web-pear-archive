@@ -45,6 +45,6 @@
 * Add --showdiff to &quot;pear run-tests&quot; to print diff for failed tests [tyrael]
 * Fix channel.xml downloading from https if it did not change [cweiske]</n>
  <f>289962</f>
- <g>https://pear.php.net/get/PEAR-1.10.0dev1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.0dev1</g>
  <x xlink:href="package.1.10.0dev1.xml"/>
 </r>

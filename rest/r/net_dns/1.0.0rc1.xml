@@ -17,6 +17,6 @@
  <n>Fixed all pending bugs
 Ensured php5 compatibility</n>
  <f>26267</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.0rc1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.0rc1</g>
  <x xlink:href="package.1.0.0rc1.xml"/>
 </r>

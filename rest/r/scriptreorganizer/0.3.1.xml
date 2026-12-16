@@ -47,6 +47,6 @@ ANN: Currently only 'pure' PHP code can be reorganized. Look into the folder &lt
 
 - ext.dependencies.php: removed from package.xml, its only needed for the local API documentation</n>
  <f>240561</f>
- <g>https://pear.php.net/get/ScriptReorganizer-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/ScriptReorganizer-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

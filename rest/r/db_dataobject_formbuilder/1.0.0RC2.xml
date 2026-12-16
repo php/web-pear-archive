@@ -18,6 +18,6 @@
 * Fixed a bug in SubFormFB which broke some linkNewValue forms
 * Fixed issue with the encoding type of a form when a sub-form has a file element</n>
  <f>59265</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

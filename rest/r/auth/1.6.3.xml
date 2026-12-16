@@ -35,6 +35,6 @@ the login data:
  <n>Automatically built QA release
 Bug #17691 PATCH: Using explode instead of split - doconnor</n>
  <f>56099</f>
- <g>https://pear.php.net/get/Auth-1.6.3.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.6.3</g>
  <x xlink:href="package.1.6.3.xml"/>
 </r>

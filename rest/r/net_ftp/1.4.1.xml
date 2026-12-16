@@ -19,6 +19,6 @@ for example the view of a progress bar.</d>
  <da>2020-09-24 17:25:19</da>
  <n>* Fix regex for lsMatch on unix</n>
  <f>35453</f>
- <g>https://pear.php.net/get/Net_FTP-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/Net_FTP-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

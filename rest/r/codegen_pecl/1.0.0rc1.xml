@@ -40,6 +40,6 @@ PECL extension.
 
 - added test generation for class member functions</n>
  <f>70300</f>
- <g>https://pear.php.net/get/CodeGen_PECL-1.0.0rc1.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_PECL-1.0.0rc1</g>
  <x xlink:href="package.1.0.0rc1.xml"/>
 </r>

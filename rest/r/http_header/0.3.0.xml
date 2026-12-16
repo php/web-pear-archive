@@ -19,6 +19,6 @@ It also provides methods for checking Status types (i.e. HTTP_Header::isError())
  <n>* refactored HTTP_Header_Cache
 * fixed typos in HTTP_Header::dateToTimestamp()</n>
  <f>7463</f>
- <g>https://pear.php.net/get/HTTP_Header-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

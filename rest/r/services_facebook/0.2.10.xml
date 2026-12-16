@@ -15,6 +15,6 @@
  <da>2010-03-10 00:32:47</da>
  <n>* Fixed the casting of IDs to integers. Fixes #17186</n>
  <f>82204</f>
- <g>https://pear.php.net/get/Services_Facebook-0.2.10.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.2.10</g>
  <x xlink:href="package.0.2.10.xml"/>
 </r>

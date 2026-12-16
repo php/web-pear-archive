@@ -20,6 +20,6 @@ which shows which functions require which version and CLI output script
 can be found in the examples dir. Moved parseFolder() to parseDir().
 parseFolder() has been aliased to parseDir().</n>
  <f>97048</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

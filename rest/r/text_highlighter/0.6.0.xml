@@ -31,6 +31,6 @@ a new class.
  <n>[-] fixed #2588 : Missing nbsp in first line
 [+] new, much faster, highlighting engine</n>
  <f>54984</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

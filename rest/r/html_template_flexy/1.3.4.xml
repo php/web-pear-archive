@@ -60,6 +60,6 @@ Features:
        ****** - PHP4 parse error in Flexy compiler      
        ****** - flexy:toJSON incorrectly created variables using json_encode (PHP5 only)</n>
  <f>127544</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.3.4</g>
  <x xlink:href="package.1.3.4.xml"/>
 </r>

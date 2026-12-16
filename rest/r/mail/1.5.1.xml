@@ -17,6 +17,6 @@
 * BugFix: Dynamic properties deprecation (initialized several undefined variables) #22 #26
 * BugFix: Problem with giving port to constructor in smtpmx.php #26</n>
  <f>23704</f>
- <g>https://pear.php.net/get/Mail-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

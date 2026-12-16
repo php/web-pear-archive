@@ -16,6 +16,6 @@
  <n>Fixed bug #10499 - AtomElement's xpath is NULL (thanks to Teo Hui Ming)
  Fixed bug #10501 -- atom getLink() should query links without rel in special case (thanks to Teo Hui Ming)</n>
  <f>76878</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

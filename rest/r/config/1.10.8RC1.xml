@@ -24,6 +24,6 @@
   This fix has the potential to break other things as it is a big change to the
   PHPArray backend. Please test.</n>
  <f>30738</f>
- <g>https://pear.php.net/get/Config-1.10.8RC1.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.8RC1</g>
  <x xlink:href="package.1.10.8RC1.xml"/>
 </r>

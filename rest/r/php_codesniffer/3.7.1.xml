@@ -16,6 +16,6 @@
  <n>- Fixed bug #3609: Methods/constants with name empty/isset/unset are always reported as error
   -- Thanks to Juliette Reinders Folmer (@jrfnl) for the patch</n>
  <f>792639</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.7.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.7.1</g>
  <x xlink:href="package.3.7.1.xml"/>
 </r>

@@ -34,6 +34,6 @@
 - fixed issue with free() returning void
 - added missing supported parameter to prepare() signature</n>
  <f>26027</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

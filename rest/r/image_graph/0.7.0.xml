@@ -44,6 +44,6 @@ Image_Graph is compatible with both PHP4 and PHP5.
 * Fixed issue with markers not rotating along with plot when using setStartingAngle()
 * Fixed trivial dataset so that it is possible to use 'id' as key when populating dataset in constructor</n>
  <f>362844</f>
- <g>https://pear.php.net/get/Image_Graph-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

@@ -41,6 +41,6 @@ Other features and changes
   * Added array type hinting to $data parameter in all elements' constructors
   * Fixed copypasted PHPDoc in several places</n>
  <f>158563</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

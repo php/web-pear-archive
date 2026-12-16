@@ -15,6 +15,6 @@
  <da>2013-07-05 01:00:14</da>
  <n>- Fix EHLO response handling for HELO-only servers.</n>
  <f>13077</f>
- <g>https://pear.php.net/get/Net_SMTP-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

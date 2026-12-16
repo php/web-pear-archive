@@ -31,6 +31,6 @@ http://mailhide.recaptcha.net/apikey</d>
 * make sure explode() splits the validate response in two tokens only,
 * Services_ReCaptcha has now documentation in docbook format.</n>
  <f>10727</f>
- <g>https://pear.php.net/get/Services_ReCaptcha-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ReCaptcha-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

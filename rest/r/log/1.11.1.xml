@@ -16,6 +16,6 @@
  <n>- Log::_getBacktraceVars() no longer produces notices. (Bug 14398)
 - Log::_extractMessage() now uses var_export() instead of print_r(). (Bug 14430)</n>
  <f>41712</f>
- <g>https://pear.php.net/get/Log-1.11.1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.11.1</g>
  <x xlink:href="package.1.11.1.xml"/>
 </r>

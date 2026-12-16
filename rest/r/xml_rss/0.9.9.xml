@@ -28,6 +28,6 @@ release of version 1.0.0.
 * Fixed bug #3871
 * Added unit tests</n>
  <f>4852</f>
- <g>https://pear.php.net/get/XML_RSS-0.9.9.tgz</g>
+ <g>https://pear.php.net/get/XML_RSS-0.9.9</g>
  <x xlink:href="package.0.9.9.xml"/>
 </r>

@@ -88,6 +88,6 @@ to use it too!)
           eg. &lt;a href=&quot;{_(http://www.example.com)_}&quot;&gt;.....
   #3003   {var} replaced with %s - fixed by removing all string merging code.</n>
  <f>104834</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

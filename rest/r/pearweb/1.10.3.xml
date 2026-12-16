@@ -18,6 +18,6 @@
 * Implement Feature #10322: Explain allowed chars in patch name [mj]
 * Implement Feature #10351: Don't show edit/delete links in roadmap view [mj]</n>
  <f>899017</f>
- <g>https://pear.php.net/get/pearweb-1.10.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.10.3</g>
  <x xlink:href="package.1.10.3.xml"/>
 </r>

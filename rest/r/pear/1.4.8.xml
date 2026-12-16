@@ -51,6 +51,6 @@ caused crashes in many places due to improper error handling
 * fix Bug #7015: install a package.tgz with unknown channel, fatal error in PEAR/Registry.php
 * fix Bug #7020: tests/PEAR_Registry/api1_1/test_getChannelValidator.phpt crashes PEAR</n>
  <f>283109</f>
- <g>https://pear.php.net/get/PEAR-1.4.8.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.8</g>
  <x xlink:href="package.1.4.8.xml"/>
 </r>

@@ -31,6 +31,6 @@ PHP_UML:
 * XMI is now a &quot;full&quot; input format, just like PHP
 * various bugfixes (namespaces in PHP class generation, for eg)</n>
  <f>518993</f>
- <g>https://pear.php.net/get/PHP_UML-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

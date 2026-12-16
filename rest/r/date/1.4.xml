@@ -39,6 +39,6 @@ to convert date strings between Gregorian and Human calendar formats.
 - add tests to release package
 - Fix notices and mins calc in to toUTCbyOffset()</n>
  <f>39002</f>
- <g>https://pear.php.net/get/Date-1.4.tgz</g>
+ <g>https://pear.php.net/get/Date-1.4</g>
  <x xlink:href="package.1.4.xml"/>
 </r>

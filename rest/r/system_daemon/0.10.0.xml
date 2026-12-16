@@ -31,6 +31,6 @@ spawning standalone daemons, and for example includes:
  * Pack and release r235 as 0.9.2-beta
  * Increased PHP 5.3 compatibility</n>
  <f>30344</f>
- <g>https://pear.php.net/get/System_Daemon-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

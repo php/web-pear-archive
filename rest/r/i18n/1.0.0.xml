@@ -21,6 +21,6 @@ Localizing Numbers, DateTime and currency is also implemented.</d>
 - Fix request #12507: de_CH by Bjoern Zapadlo
 - Stabilize after 7 years of beta, version 1.0.0.</n>
  <f>32600</f>
- <g>https://pear.php.net/get/I18N-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/I18N-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

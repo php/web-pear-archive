@@ -43,6 +43,6 @@ Other changes and fixes:
  * Curl adapter sent an extra 'sentHeaders' event and returned bogus 
    response status when server returned 100-Continue response (bug #15785)</n>
  <f>54197</f>
- <g>https://pear.php.net/get/HTTP_Request2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

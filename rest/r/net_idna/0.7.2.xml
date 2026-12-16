@@ -20,6 +20,6 @@
 #8387 Problem with encode Polish letters
 Converted to package.xml version 2.0</n>
  <f>42537</f>
- <g>https://pear.php.net/get/Net_IDNA-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/Net_IDNA-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

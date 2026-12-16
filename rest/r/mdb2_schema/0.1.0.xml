@@ -39,6 +39,6 @@ Also the following changes were made in the process:
 - added apiVersion()
 - use PEAR::raiseError()</n>
  <f>19444</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

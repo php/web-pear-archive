@@ -19,6 +19,6 @@ This concept is based on the .NET Framework DataGrid control and works very well
  <da>2005-01-26 16:32:19</da>
  <n>Fixed unexpected parse error</n>
  <f>25297</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

@@ -28,6 +28,6 @@
 * Removed XML_SVG driver which was included by mistake (SWF driver remains, but has several unimplemented features)
 * Added more tests</n>
  <f>144453</f>
- <g>https://pear.php.net/get/Image_Graph-0.3.0dev3.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.3.0dev3</g>
  <x xlink:href="package.0.3.0dev3.xml"/>
 </r>

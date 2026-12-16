@@ -25,6 +25,6 @@ Request #10026 	Add Support to Tag Bundles
 Bug #9634 	foreach error on empty array
 Bug #8528 	Invalid Response Code</n>
  <f>9302</f>
- <g>https://pear.php.net/get/Services_Delicious-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Delicious-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

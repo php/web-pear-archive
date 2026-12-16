@@ -32,6 +32,6 @@ Features:
 * Fix bug with select multiple for display and validation.
 * Textarea element now uses nl2br() instead of pre tags so it won't mess your layout.</n>
  <f>37492</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.8.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.8</g>
  <x xlink:href="package.2.8.xml"/>
 </r>

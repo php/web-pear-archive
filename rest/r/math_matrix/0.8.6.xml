@@ -30,6 +30,6 @@ Bug #14986 PHP5 Integration
 Bug #16838 subMatrix has an error where checking for the number of columns 	kguest
 Bug #16999 Support for PHP 5 	kguest</n>
  <f>21602</f>
- <g>https://pear.php.net/get/Math_Matrix-0.8.6.tgz</g>
+ <g>https://pear.php.net/get/Math_Matrix-0.8.6</g>
  <x xlink:href="package.0.8.6.xml"/>
 </r>

@@ -22,6 +22,6 @@ Features:
  <da>2004-04-28 16:38:26</da>
  <n>* update() was calling parse(), which no longer exists.</n>
  <f>5032</f>
- <g>https://pear.php.net/get/File_Fstab-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/File_Fstab-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

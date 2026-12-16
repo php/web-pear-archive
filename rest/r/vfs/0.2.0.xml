@@ -33,6 +33,6 @@ Reading, writing and listing of files are all supported, and there are both obje
 * Add read stream support to some backends (Horde Bug #5913)
 * Make the smb backend compatible with samba versions after samba-3.0.25-pre2 (felix.leimbach@gmx.net, Horde Bug #5931)</n>
  <f>45700</f>
- <g>https://pear.php.net/get/VFS-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/VFS-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

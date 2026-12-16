@@ -38,6 +38,6 @@ The following languages are supported:
  <da>2004-06-17 09:56:06</da>
  <n>New file for Lithuanian language. Fixed a class method finding (should work for PHP5 and PHP4 now).</n>
  <f>34412</f>
- <g>https://pear.php.net/get/Numbers_Words-0.8.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.8</g>
  <x xlink:href="package.0.8.xml"/>
 </r>

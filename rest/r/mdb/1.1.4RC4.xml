@@ -68,6 +68,6 @@ Other soon to follow.
 - added notes at the top of the driver regarding driver specfic issues
 - fixed typos in the mssql driver</n>
  <f>213786</f>
- <g>https://pear.php.net/get/MDB-1.1.4RC4.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.4RC4</g>
  <x xlink:href="package.1.1.4RC4.xml"/>
 </r>

@@ -25,6 +25,6 @@
  <n>* Fixed bug #16242 (arguments for createFresh in wrong order when calling Net_LDAP2_Entry::createFresh())
 * Fixed bug #16253 (strict checking of isError())</n>
  <f>86719</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.0</g>
  <x xlink:href="package.2.0.0.xml"/>
 </r>

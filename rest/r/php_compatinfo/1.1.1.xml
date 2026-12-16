@@ -28,6 +28,6 @@ which shows which functions require which version and CLI output script</d>
 * Quality Assurance
 - 'func_array.php' and 'const_array.php' files have now header comment block</n>
  <f>54470</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

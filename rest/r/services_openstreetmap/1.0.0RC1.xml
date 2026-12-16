@@ -21,6 +21,6 @@
 * Some refactoring and PHP 7 Compatibility work.
 * Various dependency updates - thanks to FireLizard.</n>
  <f>914924</f>
- <g>https://pear.php.net/get/Services_OpenStreetMap-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Services_OpenStreetMap-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

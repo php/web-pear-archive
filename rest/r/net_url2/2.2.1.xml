@@ -19,6 +19,6 @@
 * Fix: Travis PHP 5.2
 * Fix: Correct case of method call name</n>
  <f>20010</f>
- <g>https://pear.php.net/get/Net_URL2-2.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.2.1</g>
  <x xlink:href="package.2.2.1.xml"/>
 </r>

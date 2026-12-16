@@ -38,6 +38,6 @@ If no further bugs are found this branch will be turned to stable.
 - Fixed Bug #1114: bug fix 561 flawed; single-quoting fields errors in pgsql reported by Andy Crain
 + The TreeMenu output driver now supports all params supported by PEAR::HTML_TreeMenu</n>
  <f>46989</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.3.4.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.3.4</g>
  <x xlink:href="package.1.3.4.xml"/>
 </r>

@@ -24,6 +24,6 @@ HTTP_Session2 introduces new methods such as isNew(), useCookies(), setExpire(),
  * Implement Feature #13855: Sample in documentation incorrect [till]
  * Implement Feature #13864: Minor documentation inaccuracies [till]</n>
  <f>16362</f>
- <g>https://pear.php.net/get/HTTP_Session2-0.7.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session2-0.7.3</g>
  <x xlink:href="package.0.7.3.xml"/>
 </r>

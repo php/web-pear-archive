@@ -26,6 +26,6 @@ setOutLine(), setShadow(), setScript().
 -added support for comparisons in formulas.
 -added support for strings in formulas.</n>
  <f>46397</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.2.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

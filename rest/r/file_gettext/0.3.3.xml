@@ -16,6 +16,6 @@
  <da>2004-12-29 03:45:29</da>
  <n>* Fixed Bug #3044 (double quotes in PO file strings not properly un/escaped)</n>
  <f>4864</f>
- <g>https://pear.php.net/get/File_Gettext-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/File_Gettext-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

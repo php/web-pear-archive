@@ -29,6 +29,6 @@ Bug fixes:
  - Fixed bug #225, error in writeUrl() (jamesn at tocquigny dot com)
  - Fixed bug #59, retval undefined for writeRow() (Bertrand)</n>
  <f>54593</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.6.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.6</g>
  <x xlink:href="package.0.6.xml"/>
 </r>

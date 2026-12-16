@@ -20,6 +20,6 @@
 
 * Fixed bug #2295: Timer.php: undefined index &quot;Stop&quot; on line 208.</n>
  <f>5968</f>
- <g>https://pear.php.net/get/Benchmark-1.2.2beta1.tgz</g>
+ <g>https://pear.php.net/get/Benchmark-1.2.2beta1</g>
  <x xlink:href="package.1.2.2beta1.xml"/>
 </r>

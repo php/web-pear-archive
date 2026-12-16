@@ -23,6 +23,6 @@ Nmap is available from http://nmap.org/</d>
  <n>QA release
 Bug #20224	PEAR package.xml incorrect entry for Stats.php</n>
  <f>27500</f>
- <g>https://pear.php.net/get/Net_Nmap-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Nmap-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

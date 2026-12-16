@@ -22,6 +22,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
   [bugs #2908, #3043 and #3212]
 - added 'currentPage' option (patch by Kendrick Vargas)</n>
  <f>20031</f>
- <g>https://pear.php.net/get/Pager-2.2.5.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.2.5</g>
  <x xlink:href="package.2.2.5.xml"/>
 </r>

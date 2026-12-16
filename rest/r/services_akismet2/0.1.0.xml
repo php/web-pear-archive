@@ -26,6 +26,6 @@ This package is derived from the miPHP Akismet class written by Bret Kuhns for u
  * Fluent interface for base class and comment.
  * Enhanced exceptions.</n>
  <f>10566</f>
- <g>https://pear.php.net/get/Services_Akismet2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Akismet2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

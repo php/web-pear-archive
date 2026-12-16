@@ -21,6 +21,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
 - A lot of new unit tests
 - Cache Introduction (on the client and on the server side)</n>
  <f>48447</f>
- <g>https://pear.php.net/get/XML_RPC2-0.0.7.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-0.0.7</g>
  <x xlink:href="package.0.0.7.xml"/>
 </r>

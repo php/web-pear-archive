@@ -21,6 +21,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
  <da>2007-08-04 10:58:59</da>
  <n>* First stable release</n>
  <f>2154776</f>
- <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

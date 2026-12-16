@@ -18,6 +18,6 @@
  <n>Fixed Bug #5786 &quot;Error in producing SVG&quot;
 * Fixed Bug #5805 &quot;Canvas\Fonts\fontmap.txt is missing&quot;</n>
  <f>41836</f>
- <g>https://pear.php.net/get/Image_Canvas-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

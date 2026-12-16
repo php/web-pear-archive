@@ -34,6 +34,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
  <da>2005-05-28 23:27:36</da>
  <n>Add capability to manage package.xml version 2.0</n>
  <f>59588</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a1</g>
  <x xlink:href="package.1.6.0a1.xml"/>
 </r>

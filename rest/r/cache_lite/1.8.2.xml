@@ -17,6 +17,6 @@
  <n>- Bug #21003 &quot;PHP7: Cache_Lite has a deprecated constructor&quot;
 - Bug #21231 &quot;The each() function is deprecated in PHP7.2&quot;</n>
  <f>33873</f>
- <g>https://pear.php.net/get/Cache_Lite-1.8.2.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.8.2</g>
  <x xlink:href="package.1.8.2.xml"/>
 </r>

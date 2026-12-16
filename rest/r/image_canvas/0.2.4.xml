@@ -18,6 +18,6 @@
  <n>* Fixed a bug causing in Image_Canvas_SVG causing grouping to give a &quot;Missing argument...&quot; error (this rendered Image_Graph using SVG broken)
 * Fixed a bug causing rectangles not being displayed, if points were given in the wrong order</n>
  <f>42101</f>
- <g>https://pear.php.net/get/Image_Canvas-0.2.4.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.2.4</g>
  <x xlink:href="package.0.2.4.xml"/>
 </r>

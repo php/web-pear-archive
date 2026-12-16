@@ -36,6 +36,6 @@ PEAR_PackageFileManager is fully unit tested.</d>
  <da>2015-12-15 11:36:10</da>
  <n>* Correct instatllation directory</n>
  <f>38104</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

@@ -27,6 +27,6 @@ representation, without the need for an extension like DOMXML.
 * Added the ability to encapsulate all CDATA in &lt;![CDATA[]]&gt; Sections (see XML_Tree::useCdataSections()) or a specific
 node's CDATA using the new argument to XML_Tree_Node::XML_Tree_Node() and XML_Tree_Node::addChild())</n>
  <f>8729</f>
- <g>https://pear.php.net/get/XML_Tree-2.0RC1.tgz</g>
+ <g>https://pear.php.net/get/XML_Tree-2.0RC1</g>
  <x xlink:href="package.2.0RC1.xml"/>
 </r>

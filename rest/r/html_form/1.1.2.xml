@@ -22,6 +22,6 @@ This package has been superceded by HTML_QuickForm.
  <n>* Remove foreign characters from package.xml so
   the package can be installed by PEAR 1.4.0.</n>
  <f>13605</f>
- <g>https://pear.php.net/get/HTML_Form-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Form-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

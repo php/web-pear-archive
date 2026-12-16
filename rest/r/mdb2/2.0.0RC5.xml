@@ -61,6 +61,6 @@ portability. Among other things MDB2 features:
 - support an arbitrary number of arguments in concat()
 - add property phpdoc comments to LOB.php</n>
  <f>88872</f>
- <g>https://pear.php.net/get/MDB2-2.0.0RC5.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0RC5</g>
  <x xlink:href="package.2.0.0RC5.xml"/>
 </r>

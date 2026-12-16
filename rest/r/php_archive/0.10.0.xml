@@ -26,6 +26,6 @@ Add support for:
    PHP_Archive does not on open for performance reasons)
  * file permissions (always set to 0555)</n>
  <f>68853</f>
- <g>https://pear.php.net/get/PHP_Archive-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

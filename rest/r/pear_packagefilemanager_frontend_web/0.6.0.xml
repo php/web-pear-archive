@@ -27,6 +27,6 @@ It makes it easier for developers to create and maintain PEAR package.xml files 
 * improvements
 - upgraded dependency to PEAR_PackageFileManager_Frontend 0.7.0</n>
  <f>29921</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend_Web-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend_Web-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

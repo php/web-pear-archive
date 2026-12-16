@@ -52,6 +52,6 @@ VersionControl_SVN is tested against Subversion 1.6 and 1.7.</d>
  * Implement Feature #19472: Use Exceptions instead of PEAR_Error [mrook]
  * Implement Feature #19484: Use XMLReader instead of PEAR::XML_Parser [mrook]</n>
  <f>31044</f>
- <g>https://pear.php.net/get/VersionControl_SVN-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_SVN-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

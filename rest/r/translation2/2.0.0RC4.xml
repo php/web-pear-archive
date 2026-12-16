@@ -35,6 +35,6 @@ Currently, the following decorators are provided:
 - fixed some E_STRICT warnings
 - fixed getStringID()</n>
  <f>57073</f>
- <g>https://pear.php.net/get/Translation2-2.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0RC4</g>
  <x xlink:href="package.2.0.0RC4.xml"/>
 </r>

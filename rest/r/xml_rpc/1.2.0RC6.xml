@@ -17,6 +17,6 @@ It has support for HTTP transport, proxies and authentication.
  <da>2005-01-24 16:15:35</da>
  <n>- Don't put the protocol in the Host field of the POST data.  (danielc)</n>
  <f>18691</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC6.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC6</g>
  <x xlink:href="package.1.2.0RC6.xml"/>
 </r>

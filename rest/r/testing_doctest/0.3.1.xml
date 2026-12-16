@@ -27,6 +27,6 @@ There are several advantages in using Testing_DocTest:
 * renamed outputter to reporter;
 * reporter interface improvements.</n>
  <f>17494</f>
- <g>https://pear.php.net/get/Testing_DocTest-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Testing_DocTest-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

@@ -19,6 +19,6 @@ Bug #14163 Content-range is not processed (Hiroaki Kawai)
 
 Bug #14242 Uploaded file will be broken (Hiroaki Kawai)</n>
  <f>32419</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC6.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC6</g>
  <x xlink:href="package.1.0.0RC6.xml"/>
 </r>

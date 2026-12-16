@@ -29,6 +29,6 @@ Fixes
   option sequence_{tablename} = {column}:{sequence_name}
 * Dependancy on Date added. (it is used by the setter/getters)</n>
  <f>37899</f>
- <g>https://pear.php.net/get/DB_DataObject-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

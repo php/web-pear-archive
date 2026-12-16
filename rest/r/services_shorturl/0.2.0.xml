@@ -15,6 +15,6 @@
  <da>2011-04-01 17:36:34</da>
  <n>* Ken Guest updated the Bitly driver to work with v. 3 of their API, as well as added some validation</n>
  <f>8709</f>
- <g>https://pear.php.net/get/Services_ShortURL-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ShortURL-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

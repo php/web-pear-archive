@@ -36,6 +36,6 @@ In addition, it shares the following with HTML_Common based classes:
 - header comment blocks were updated (copyright dates, ...)
 - include a user-guide in html format (others format to download on http://pear.laurent-laville.org/HTML_CSS/docs)</n>
  <f>90629</f>
- <g>https://pear.php.net/get/HTML_CSS-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

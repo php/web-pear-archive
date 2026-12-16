@@ -30,6 +30,6 @@ Just grab the CVS sources or download the package and see if your language or lo
 + Started to localize I18Nv2_Country (currently english, german, italian and french are covered)
 + Started to localize I18Nv2_Language (currently english and german are covered)</n>
  <f>20318</f>
- <g>https://pear.php.net/get/I18Nv2-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/I18Nv2-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

@@ -21,6 +21,6 @@ Requires the Math_Vector package.
  <n>Initial released under PEAR. Reestructured the package so the main class
 contains both instance and class methods to make things simpler.</n>
  <f>12450</f>
- <g>https://pear.php.net/get/Math_Matrix-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Matrix-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

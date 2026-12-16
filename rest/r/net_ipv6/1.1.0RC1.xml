@@ -32,6 +32,6 @@ by Josh Peck (jmp @ joshpeck dot org).
 + add _bin2Ip()
 + add serveral constants for address types</n>
  <f>4837</f>
- <g>https://pear.php.net/get/Net_IPv6-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

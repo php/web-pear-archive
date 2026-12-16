@@ -43,6 +43,6 @@
 - Fixed bug #19799 : config folder is not created automatically
 - Fixed bug #19804 : JS Tokenizer wrong /**/ parsing</n>
  <f>374020</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

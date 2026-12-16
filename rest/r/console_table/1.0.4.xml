@@ -17,6 +17,6 @@
  <da>2006-04-08 03:48:19</da>
  <n>* Add support for multi-line cells (koto at webworkers dot pl, Request #7017).</n>
  <f>6348</f>
- <g>https://pear.php.net/get/Console_Table-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

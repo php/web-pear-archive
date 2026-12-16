@@ -76,6 +76,6 @@ contact the package maintainers.
 - updateElementAttr() works correctly if passed an array of actual element 
   objects, also handles the case of multiple elements with the same name.</n>
  <f>88941</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.2</g>
  <x xlink:href="package.3.2.2.xml"/>
 </r>

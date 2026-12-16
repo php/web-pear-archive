@@ -30,6 +30,6 @@
 - fix Bug #9007: yymore does not honor return value &quot;true&quot; to change state
 - implement Request #8879: lexer not picking longest match</n>
  <f>50978</f>
- <g>https://pear.php.net/get/PHP_LexerGenerator-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_LexerGenerator-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

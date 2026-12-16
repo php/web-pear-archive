@@ -36,6 +36,6 @@ Implemented Features:
  * Feature #13969: Big attachments support [alec]
  * Changed default value of text_encoding to quoted-printable [alec]</n>
  <f>29479</f>
- <g>https://pear.php.net/get/Mail_Mime-1.6.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.6.0RC1</g>
  <x xlink:href="package.1.6.0RC1.xml"/>
 </r>

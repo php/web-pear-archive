@@ -19,6 +19,6 @@
 * DPILink &amp; Dummy Processors updated to use new semantics.
 * A Common class was added, which contains utility functionality common to all Processors.</n>
  <f>19245</f>
- <g>https://pear.php.net/get/Payment_Process-0.5.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

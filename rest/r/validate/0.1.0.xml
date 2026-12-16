@@ -31,6 +31,6 @@
 - Fix a little bug in fr::rib
 - Add an usage sample in docs for the multiple method</n>
  <f>10050</f>
- <g>https://pear.php.net/get/Validate-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

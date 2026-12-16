@@ -43,6 +43,6 @@ Features:
 Features
   - method calls with literals at end can now use modifiers (:h/:u etc.)</n>
  <f>42046</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

@@ -21,6 +21,6 @@
 * Fixed elementNamePrefix/Postfix when collapsing crossLinks
 * crossLink and tripleLink header cells now use &quot;elementTableColumnLabel&quot; and &quot;elementTableRowLabel&quot; classes instead of hard-coding &quot;lightgrey&quot; as a background color for easy styling</n>
  <f>56903</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.17.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.17.2</g>
  <x xlink:href="package.0.17.2.xml"/>
 </r>

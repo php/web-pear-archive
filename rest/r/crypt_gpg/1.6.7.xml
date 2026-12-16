@@ -20,6 +20,6 @@ This package requires PHP version 5.4.8 or greater.</d>
  <n>[CVE-2022-24953] Insert the end-of-options marker before operation arguments [thomas-chauchefoin-sonarsource].
 Ignore tests/debug.log and .gitattributes itself.</n>
  <f>343957</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.7.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.7</g>
  <x xlink:href="package.1.6.7.xml"/>
 </r>

@@ -38,6 +38,6 @@ Features:
 * Fixed a bug in hidden.php preventing its value to be set under some conditions. (Arne Gellhaus)
 * In progress : fix bug with toArray() for the date element, use a layout object (templates), implement function validation for elements in group.</n>
  <f>37111</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.7</g>
  <x xlink:href="package.2.7.xml"/>
 </r>

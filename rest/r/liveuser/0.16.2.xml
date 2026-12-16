@@ -49,6 +49,6 @@
 - nuke error due to disconnecting on logout()
 - php 4.4 reference assignment fixes</n>
  <f>71039</f>
- <g>https://pear.php.net/get/LiveUser-0.16.2.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.2</g>
  <x xlink:href="package.0.16.2.xml"/>
 </r>

@@ -18,6 +18,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.
  <da>2005-10-15 16:36:02</da>
  <n>* Properly deal with empty values in struct's.</n>
  <f>24447</f>
- <g>https://pear.php.net/get/XML_RPC-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

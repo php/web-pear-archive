@@ -18,6 +18,6 @@
 * Implement Feature #10480: split channel.xml into its own package [cellog]
 * Implement Feature #10481: Adding link to manage notes in the developer menu [davidc]</n>
  <f>926980</f>
- <g>https://pear.php.net/get/pearweb-1.11.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.11.2</g>
  <x xlink:href="package.1.11.2.xml"/>
 </r>

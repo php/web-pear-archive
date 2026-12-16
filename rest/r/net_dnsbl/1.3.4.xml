@@ -19,6 +19,6 @@
 * Switch to PHP 5.x object style
 * Fix PEAR Coding Standard issues</n>
  <f>8398</f>
- <g>https://pear.php.net/get/Net_DNSBL-1.3.4.tgz</g>
+ <g>https://pear.php.net/get/Net_DNSBL-1.3.4</g>
  <x xlink:href="package.1.3.4.xml"/>
 </r>

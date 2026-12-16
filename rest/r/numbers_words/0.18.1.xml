@@ -54,6 +54,6 @@ The following languages are supported:
  <n>* Fixed bug #20435: Missing files in PEAR archive [kouber]
 * Fixed French plural handling for &quot;million&quot; and suffixes above [Olivier Brunel]</n>
  <f>72925</f>
- <g>https://pear.php.net/get/Numbers_Words-0.18.1.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.18.1</g>
  <x xlink:href="package.0.18.1.xml"/>
 </r>

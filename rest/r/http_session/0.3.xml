@@ -20,6 +20,6 @@ isExpired(), isIdled() and others.
  <da>2003-03-02 12:49:00</da>
  <n>Fixed PHP warnings with undefined variables being used (thanks for Alan T. Miller)</n>
  <f>8404</f>
- <g>https://pear.php.net/get/HTTP_Session-0.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

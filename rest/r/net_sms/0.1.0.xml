@@ -19,6 +19,6 @@
 * Fixed warnings in sms2email and clickatell drivers.
 * Added WIN driver.</n>
  <f>13128</f>
- <g>https://pear.php.net/get/Net_SMS-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMS-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

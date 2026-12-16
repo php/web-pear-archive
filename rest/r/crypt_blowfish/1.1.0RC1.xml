@@ -24,6 +24,6 @@
 * Catch initialization problem in constructor (Bug #7299)
 * Fix for XOR problem with floats on some systems (Bug #6159)</n>
  <f>18304</f>
- <g>https://pear.php.net/get/Crypt_Blowfish-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_Blowfish-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

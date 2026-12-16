@@ -24,6 +24,6 @@ Net_SMPP. It can be used to send SMS messages, among other things.
 Upgrade to package 2.0
 Upgrade to PHP5+</n>
  <f>5429</f>
- <g>https://pear.php.net/get/Net_SMPP_Client-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMPP_Client-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

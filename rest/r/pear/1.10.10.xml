@@ -50,6 +50,6 @@
 * PR #100: Honor PHP temp directory config
 * PR #101: Fix documentation: the `--force` is required</n>
  <f>293388</f>
- <g>https://pear.php.net/get/PEAR-1.10.10.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.10</g>
  <x xlink:href="package.1.10.10.xml"/>
 </r>

@@ -76,6 +76,6 @@ open todo items:
   handle case sensitivity with arbitrary operators
 - handle LOBs in buffered result sets (Request #8793)</n>
  <f>130865</f>
- <g>https://pear.php.net/get/MDB2-2.5.0b3.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.5.0b3</g>
  <x xlink:href="package.2.5.0b3.xml"/>
 </r>

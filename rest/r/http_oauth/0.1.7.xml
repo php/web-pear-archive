@@ -15,6 +15,6 @@
  <da>2010-01-28 06:35:37</da>
  <n>* Added check in HTTP_OAuth_Provider_Request::isValidSignature() to check if signature method exists in request</n>
  <f>49475</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.7.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.7</g>
  <x xlink:href="package.0.1.7.xml"/>
 </r>

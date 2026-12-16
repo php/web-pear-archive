@@ -34,6 +34,6 @@ the login data:
  <da>2010-10-25 15:25:33</da>
  <n>Fix baseinstalldir</n>
  <f>56048</f>
- <g>https://pear.php.net/get/Auth-1.6.4.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.6.4</g>
  <x xlink:href="package.1.6.4.xml"/>
 </r>

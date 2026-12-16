@@ -17,6 +17,6 @@ which shows which functions require which version and CLI output script</d>
  <da>2009-01-19 05:13:47</da>
  <n>No change since version 1.9.0RC1</n>
  <f>180340</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.9.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.9.0</g>
  <x xlink:href="package.1.9.0.xml"/>
 </r>

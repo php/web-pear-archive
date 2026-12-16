@@ -25,6 +25,6 @@ Features:
  <da>2011-07-06 20:47:46</da>
  <n>* Fixed Bug #18654 - Allow underscores in bucket names.</n>
  <f>31233</f>
- <g>https://pear.php.net/get/Services_Amazon_S3-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_S3-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

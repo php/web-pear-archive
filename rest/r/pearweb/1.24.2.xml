@@ -30,6 +30,6 @@
 Bug #17533 Releases and roles do not seem to work. 	doconnor
 Bug #17663 dead links on http://pear.php.net/channels/ 	doconnor</n>
  <f>524626</f>
- <g>https://pear.php.net/get/pearweb-1.24.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.24.2</g>
  <x xlink:href="package.1.24.2.xml"/>
 </r>

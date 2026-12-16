@@ -29,6 +29,6 @@
  <n>- fix bug #13817: Gifs and new books [doconnor]
 - fix bug #16289: error on release upload [doconnor]</n>
  <f>503805</f>
- <g>https://pear.php.net/get/pearweb-1.20.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.20.1</g>
  <x xlink:href="package.1.20.1.xml"/>
 </r>

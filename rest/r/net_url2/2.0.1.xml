@@ -19,6 +19,6 @@
 * Fixed Bug #19176: resolve() does not merge the path if the base path is empty
 * Fixed Bug #19315: removeDotSegments(&quot;0&quot;) not working</n>
  <f>12190</f>
- <g>https://pear.php.net/get/Net_URL2-2.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.0.1</g>
  <x xlink:href="package.2.0.1.xml"/>
 </r>

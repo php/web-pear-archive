@@ -20,6 +20,6 @@
 - MySource IncludeSystemSniff now recognises widget action classes
 - MySource IncludeSystemSniff now knows about unit test classes and changes rules accordingly</n>
  <f>284923</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.2.0RC3</g>
  <x xlink:href="package.1.2.0RC3.xml"/>
 </r>

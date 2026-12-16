@@ -16,6 +16,6 @@
  <da>2005-06-25 03:57:03</da>
  <n>Hopefully fix bugs #1456 #1057 and #3740</n>
  <f>7950</f>
- <g>https://pear.php.net/get/DB_ldap-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/DB_ldap-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

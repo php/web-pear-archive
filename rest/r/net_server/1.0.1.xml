@@ -18,6 +18,6 @@
  <n>- Fixing bug #8006: readEndCharacter size wasn't taken into account
   and stopped HTTP_Server functioning</n>
  <f>17481</f>
- <g>https://pear.php.net/get/Net_Server-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Server-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

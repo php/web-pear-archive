@@ -31,6 +31,6 @@ Please refer to the APIdocs TODO list for details on what is missing.
 * Parsing input commands: support for absolute file paths
 * ... and various smaller enhancements and bug fixes</n>
  <f>107143</f>
- <g>https://pear.php.net/get/File_Therion-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_Therion-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

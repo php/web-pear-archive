@@ -43,6 +43,6 @@
 * add bug summary statistics to package homepages, clearly showing
   packages with little or no attention to bugs</n>
  <f>2470066</f>
- <g>https://pear.php.net/get/pearweb-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -28,6 +28,6 @@ int(-1226396107) on 64 bit
 in PHP 5.1.  This is fixed in PHP 5.2.  This only affects CRCs.  The workaround
 found is to sprintf(&quot;%u&quot;, $crc)</n>
  <f>35378</f>
- <g>https://pear.php.net/get/PHP_Archive-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

@@ -25,6 +25,6 @@
  <da>2020-09-08 17:32:38</da>
  <n>* Improvements for compatibility with newer versions of PHP.</n>
  <f>9048</f>
- <g>https://pear.php.net/get/Validate_IE-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_IE-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

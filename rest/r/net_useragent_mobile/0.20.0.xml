@@ -29,6 +29,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Renamed from JPhone.php to Vodafone.php.
 - Added getModel() and getDeviceID() methods in NonMobile.php. These methods always return ''.</n>
  <f>26156</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.20.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.20.0</g>
  <x xlink:href="package.0.20.0.xml"/>
 </r>

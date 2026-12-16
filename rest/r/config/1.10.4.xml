@@ -28,6 +28,6 @@
     when parsing XML files (bug #2738)
     *added a new container for editing files of php constants, courtesy of philip ortel [me@phillipoertel.com] (devel)</n>
  <f>22925</f>
- <g>https://pear.php.net/get/Config-1.10.4.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.4</g>
  <x xlink:href="package.1.10.4.xml"/>
 </r>

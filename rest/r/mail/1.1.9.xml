@@ -17,6 +17,6 @@
  <n>- SMTP connections are now reset (RSET) when an error occurs. (Bug 5212)
 - The SMTP driver now exposes a disconnect() method which forcibly destroys the SMTP connection. (Bug 5372)</n>
  <f>16411</f>
- <g>https://pear.php.net/get/Mail-1.1.9.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.9</g>
  <x xlink:href="package.1.1.9.xml"/>
 </r>

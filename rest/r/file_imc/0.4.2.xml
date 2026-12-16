@@ -24,6 +24,6 @@ is the use of a factory pattern.  Again, see the examples.</d>
  * Fix Bug #18188: Patch:many undefined indexes, like TEL in
    File_IMC_Build_Vcard-&gt;addTelephone() [till]</n>
  <f>32175</f>
- <g>https://pear.php.net/get/File_IMC-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/File_IMC-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

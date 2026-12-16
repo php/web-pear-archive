@@ -20,6 +20,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <n>* PR #42: fix @return true... to @return bool true... on some functions
 * PR #46: use 775 default for mkdirs, to avoid world-write</n>
  <f>22302</f>
- <g>https://pear.php.net/get/Archive_Tar-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

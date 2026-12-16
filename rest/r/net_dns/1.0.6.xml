@@ -20,6 +20,6 @@ Bug #17867 fixed Net_DNS_Resolver:nextid() overflow
 Bug #17988 	Parse error: syntax error, unexpected T_STATIC
 Bug #17767 	Patch: Avoid deprecated socket_set_blocking</n>
  <f>32537</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

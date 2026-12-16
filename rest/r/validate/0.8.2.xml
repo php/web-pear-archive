@@ -30,6 +30,6 @@
 * Request #14791     Improve PHPCS Results [amir]
 * Removed Net_IDNA Dependency [davidc]</n>
  <f>20332</f>
- <g>https://pear.php.net/get/Validate-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

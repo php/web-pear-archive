@@ -16,6 +16,6 @@
  <n>Add an unmaintained category to the output of packages-closed-no-release
 Remove restrictions on orphan package list</n>
  <f>5451</f>
- <g>https://pear.php.net/get/pearweb_qa-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb_qa-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

@@ -75,6 +75,6 @@ open todo items:
 - add charset and collation support to field declaration in all drivers
 - handle LOBs in buffered result sets (Request #8793)</n>
  <f>119790</f>
- <g>https://pear.php.net/get/MDB2-2.4.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.4.1</g>
  <x xlink:href="package.2.4.1.xml"/>
 </r>

@@ -23,6 +23,6 @@ The Services_Ebay class provides a unified method to use all objects.
 - added addInternationalShippingServiceOption() (schst)
 - added missing space in Services_Ebay_Model_Item::__toString() (amt)</n>
  <f>36906</f>
- <g>https://pear.php.net/get/Services_Ebay-0.10.0alpha.tgz</g>
+ <g>https://pear.php.net/get/Services_Ebay-0.10.0alpha</g>
  <x xlink:href="package.0.10.0alpha.xml"/>
 </r>

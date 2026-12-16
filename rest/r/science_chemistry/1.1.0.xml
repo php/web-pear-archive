@@ -21,6 +21,6 @@ information on the Elements in the Periodic Table.
 Added toXYZ() methods, and made toString() aliases of those
 Added one more example for converting PDB to XYZ</n>
  <f>85881</f>
- <g>https://pear.php.net/get/Science_Chemistry-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Science_Chemistry-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

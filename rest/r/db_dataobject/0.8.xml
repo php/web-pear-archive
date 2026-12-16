@@ -31,6 +31,6 @@
 - experimental addJoin method (Stijn de Reede)
 - Allow active options array (eg. dynamic changing of database config) (Sergey Lipnevich)</n>
  <f>16891</f>
- <g>https://pear.php.net/get/DB_DataObject-0.8.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.8</g>
  <x xlink:href="package.0.8.xml"/>
 </r>

@@ -25,6 +25,6 @@ Features:
  <n>* Fix: if source template does not exist, do not load the 'prepared' one, throw an error instead.
   Thanks to Maxim Panasiuk for the report.</n>
  <f>19323</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

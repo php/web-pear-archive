@@ -23,6 +23,6 @@ In 0.3.0:
  * Add support for 'subject' field in SOAP headers to make requests    on behalf of third parties.
  * Add fluent-interface to setter methods.</n>
  <f>11620</f>
- <g>https://pear.php.net/get/Payment_PayPal_SOAP-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Payment_PayPal_SOAP-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

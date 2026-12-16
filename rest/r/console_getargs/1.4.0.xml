@@ -19,6 +19,6 @@ based on the given configuration.</d>
  <n>- Bug #21250 &quot;Not compatible with PHP 7&quot;
 - PR #3 &quot;fix for PHP 7.2&quot;</n>
  <f>18267</f>
- <g>https://pear.php.net/get/Console_Getargs-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Getargs-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

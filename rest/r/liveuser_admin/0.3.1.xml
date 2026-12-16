@@ -41,6 +41,6 @@
 - dont filter out subgroups from the previous level in
   _getGroupsWithHierarchy() (bug #4860)</n>
  <f>56645</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

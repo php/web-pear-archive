@@ -20,6 +20,6 @@
  <n>- First PEAR release
 - Fix display of non-errors</n>
  <f>7518</f>
- <g>https://pear.php.net/get/Gtk2_ExceptionDump-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_ExceptionDump-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

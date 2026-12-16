@@ -78,6 +78,6 @@ for the web interface
  [ 797066 ] HighlightParser stuffs whitespace in start of string in func
  [ 802891 ] Inline link text does not show up</n>
  <f>2656621</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

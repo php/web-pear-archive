@@ -29,6 +29,6 @@
 * Modified rule &quot;toc&quot; to pass through the source character-by-character instead of using str_replace (fixes bug where marked-up numbers would sometimes be mistaken for delimited token numbers)
 * Updated package documentation</n>
  <f>34020</f>
- <g>https://pear.php.net/get/Text_Wiki-0.8.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.8</g>
  <x xlink:href="package.0.8.xml"/>
 </r>

@@ -29,6 +29,6 @@
   use auto-email verification like pear.voter
 * implement Request #10197: add PHP version and API version to release REST</n>
  <f>891331</f>
- <g>https://pear.php.net/get/pearweb-1.9.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.9.0</g>
  <x xlink:href="package.1.9.0.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2010-08-03 01:32:43</da>
  <n>* UTF-7 XSS vulnerability fixed</n>
  <f>6935</f>
- <g>https://pear.php.net/get/HTML_Safe-0.10.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Safe-0.10.1</g>
  <x xlink:href="package.0.10.1.xml"/>
 </r>

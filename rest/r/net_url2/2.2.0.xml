@@ -16,6 +16,6 @@
  <da>2015-04-18 19:52:24</da>
  <n>* Changed composer autoloader to classmap, fixes include path pollution</n>
  <f>19908</f>
- <g>https://pear.php.net/get/Net_URL2-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

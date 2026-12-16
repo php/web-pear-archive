@@ -18,6 +18,6 @@
 * Fixed bug #1280
 * Fixed a bug returning &quot; , &quot;  when the password is not correct</n>
  <f>25854</f>
- <g>https://pear.php.net/get/Net_IMAP-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

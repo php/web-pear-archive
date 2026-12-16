@@ -22,6 +22,6 @@ isExpired(), isIdled() and others.</d>
 - replaced @ with isset() in set() and localName()
 - increased optional dependency for MDB2 to 2.0.1</n>
  <f>11438</f>
- <g>https://pear.php.net/get/HTTP_Session-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

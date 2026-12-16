@@ -105,6 +105,6 @@
   * split PEAR_PackageFile_v2 into two classes, read-only PEAR_PackageFile_v2, and read-write
     PEAR_PackageFile_v2_rw</n>
  <f>246544</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a9.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a9</g>
  <x xlink:href="package.1.4.0a9.xml"/>
 </r>

@@ -19,6 +19,6 @@ as well as for characteristic extraction from the graph topology.
  <n>Version 1.0.1 fixes a bug in Node::connectTo.
 Added end user documentation to the package.</n>
  <f>7060</f>
- <g>https://pear.php.net/get/Structures_Graph-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_Graph-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

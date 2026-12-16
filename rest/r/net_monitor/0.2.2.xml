@@ -16,6 +16,6 @@
  <da>2005-03-30 21:22:25</da>
  <n>Updated a dependencies to reflect new alert types.</n>
  <f>12701</f>
- <g>https://pear.php.net/get/Net_Monitor-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

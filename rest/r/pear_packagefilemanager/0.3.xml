@@ -33,6 +33,6 @@ Features include
 - changed behavior of dependencies/maintainers to be consistent, and allow
   re-working of existing values</n>
  <f>67968</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-0.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

@@ -19,6 +19,6 @@ which shows which functions require which version and CLI output script
  <n>Now detects PHP5 features (like exceptions, __clone, interfaces, abstract classes).
 PHP5 functions no longer marked as '-dev'.</n>
  <f>94809</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

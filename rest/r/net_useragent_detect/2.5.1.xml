@@ -23,6 +23,6 @@ version 1.3 of Horde.</d>
  <n>Request #14790 - PHPCS
 Request #16224 - IE8, Vista detection</n>
  <f>11750</f>
- <g>https://pear.php.net/get/Net_UserAgent_Detect-2.5.1.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Detect-2.5.1</g>
  <x xlink:href="package.2.5.1.xml"/>
 </r>

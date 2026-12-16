@@ -17,6 +17,6 @@
 Package 2.0
 Request #14532 TLS support for the Net_LMTP package</n>
  <f>6349</f>
- <g>https://pear.php.net/get/Net_LMTP-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_LMTP-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

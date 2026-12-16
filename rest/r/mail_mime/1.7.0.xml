@@ -28,6 +28,6 @@ using RFC2047 and/or RFC2231.</d>
    types in Content-Type header (also fixes problem with boundary parameter when Content-Type
    header was specified by user) [alec]</n>
  <f>31175</f>
- <g>https://pear.php.net/get/Mail_Mime-1.7.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.7.0</g>
  <x xlink:href="package.1.7.0.xml"/>
 </r>

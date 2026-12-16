@@ -21,6 +21,6 @@ This package requires the c-client extension.  To download the latest version of
  <n>This release addresses only bugs:
 2.) Bug in assignment of CID in Mail_IMAP::_declareParts, the member</n>
  <f>17232</f>
- <g>https://pear.php.net/get/Mail_IMAP-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAP-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

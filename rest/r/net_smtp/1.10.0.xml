@@ -15,6 +15,6 @@
  <da>2021-03-19 14:43:01</da>
  <n>* Add the starttls() method</n>
  <f>15350</f>
- <g>https://pear.php.net/get/Net_SMTP-1.10.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.10.0</g>
  <x xlink:href="package.1.10.0.xml"/>
 </r>

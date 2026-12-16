@@ -45,6 +45,6 @@
 * implement Request #12108: Add &quot;config&quot; (cfg) role [cellog]
 * implement Request #12147: Avoid compile-time strict warnings [cellog]</n>
  <f>298540</f>
- <g>https://pear.php.net/get/PEAR-1.7.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.7.0RC1</g>
  <x xlink:href="package.1.7.0RC1.xml"/>
 </r>

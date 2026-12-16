@@ -25,6 +25,6 @@ Net-Ldap layers itself on top of PHP's existing ldap extensions.
  <n>Many more bugfixes. Jan Wagner fixed the shift_entry function.
 Also a new Net_LDAP_Entry::modify function has been added that goes far making a simple way to modify entries.</n>
  <f>13817</f>
- <g>https://pear.php.net/get/Net_LDAP-0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

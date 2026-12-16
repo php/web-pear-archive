@@ -19,6 +19,6 @@ loaded.
  <da>2002-05-27 21:00:00</da>
  <n>* Auto-detect gzip'ed files</n>
  <f>8999</f>
- <g>https://pear.php.net/get/Archive_Tar-0.9.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

@@ -22,6 +22,6 @@
  <n>Fix for bug #717
            Fixed md5 error in previous release 1.2.1</n>
  <f>2620</f>
- <g>https://pear.php.net/get/HTML_Crypt-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Crypt-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

@@ -49,6 +49,6 @@ Fix compatibility issue with getCol() introduced
 in version 1.6.3: when query produced no results,
 DB_ERROR_TRUNCATED error was raised.  (danielc)</n>
  <f>91722</f>
- <g>https://pear.php.net/get/DB-1.6.4.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.4</g>
  <x xlink:href="package.1.6.4.xml"/>
 </r>

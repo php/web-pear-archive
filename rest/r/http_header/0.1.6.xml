@@ -21,6 +21,6 @@ methods for checking Status types (i.e. HTTP_Header::isError())
 * Fixed all HTTP_Header::isError (and similar) methods
 * Fixed HTTP_Header::sendStatusCode</n>
  <f>7556</f>
- <g>https://pear.php.net/get/HTTP_Header-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

@@ -40,6 +40,6 @@ Heavily modified file_put_contents for greater support
 A couple of bug fixes
 Added complete unit testing!</n>
  <f>8416</f>
- <g>https://pear.php.net/get/PHP_Compat-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

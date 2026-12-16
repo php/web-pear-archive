@@ -30,6 +30,6 @@ a new class.
  <da>2005-03-13 12:08:19</da>
  <n>Fixed Bug #3797 : Extra span close tag</n>
  <f>54936</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.3</g>
  <x xlink:href="package.0.6.3.xml"/>
 </r>

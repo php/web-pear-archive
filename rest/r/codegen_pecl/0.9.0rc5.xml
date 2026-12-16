@@ -20,6 +20,6 @@ PECL extension.
  <da>2005-08-04 09:09:44</da>
  <n>- implemeted new proto parser, activate with --experimental</n>
  <f>53896</f>
- <g>https://pear.php.net/get/CodeGen_PECL-0.9.0rc5.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_PECL-0.9.0rc5</g>
  <x xlink:href="package.0.9.0rc5.xml"/>
 </r>

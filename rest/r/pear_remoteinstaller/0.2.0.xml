@@ -27,6 +27,6 @@ remote* commands as if they were local.</d>
  <da>2005-11-08 22:28:32</da>
  <n>Update to new format needed by PEAR 1.4.3</n>
  <f>6902</f>
- <g>https://pear.php.net/get/PEAR_RemoteInstaller-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_RemoteInstaller-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

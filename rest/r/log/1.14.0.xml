@@ -17,6 +17,6 @@
 - Added visibility and (strict) type declarations
 - Moved to date()-style time formatting (strftime() is deprecated)</n>
  <f>47813</f>
- <g>https://pear.php.net/get/Log-1.14.0.tgz</g>
+ <g>https://pear.php.net/get/Log-1.14.0</g>
  <x xlink:href="package.1.14.0.xml"/>
 </r>

@@ -19,6 +19,6 @@ Site Summary (RSS) documents.</d>
 
 * Bug #21168: Cannot use string offset as an array</n>
  <f>8178</f>
- <g>https://pear.php.net/get/XML_RSS-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_RSS-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

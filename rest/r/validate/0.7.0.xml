@@ -24,6 +24,6 @@
 - date():
  * RFC822 date-time format compliant</n>
  <f>16841</f>
- <g>https://pear.php.net/get/Validate-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

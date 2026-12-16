@@ -21,6 +21,6 @@ This concept is based on the .NET Framework DataGrid control and works very well
 Moved setRendered method from XML renderer to XLS renderer
 Numerous documentation cleanups</n>
  <f>12400</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.5.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.5.3</g>
  <x xlink:href="package.0.5.3.xml"/>
 </r>

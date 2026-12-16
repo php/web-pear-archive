@@ -19,6 +19,6 @@ This package is derived from the miPHP Akismet class written by Bret Kuhns for u
  <da>2008-03-21 11:51:46</da>
  <n>Added CVS Id tags to file-level docblocks. No code changes since 0.5.0. Marked as package as RC1.</n>
  <f>11336</f>
- <g>https://pear.php.net/get/Services_Akismet-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Services_Akismet-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

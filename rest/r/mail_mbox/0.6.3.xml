@@ -16,6 +16,6 @@
  <da>2009-11-11 07:38:57</da>
  <n>- Fix bug: &quot;From &quot; lines were escaped midst of text, which violates the spec</n>
  <f>14331</f>
- <g>https://pear.php.net/get/Mail_Mbox-0.6.3.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mbox-0.6.3</g>
  <x xlink:href="package.0.6.3.xml"/>
 </r>

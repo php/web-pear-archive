@@ -35,6 +35,6 @@ and send them later (eg. every few minutes) by crontab or in other way.
 - Fixed: Mail_Queue_Container_mdb didn't accept a 'dsn' as option
 - PHP 5 fixes</n>
  <f>13413</f>
- <g>https://pear.php.net/get/Mail_Queue-1.1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

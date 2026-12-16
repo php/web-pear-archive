@@ -16,6 +16,6 @@
  <da>2004-11-19 14:35:20</da>
  <n>- Added collapseEmptyTags (patch by Sebastian Bergmann and Thomas Duffey)</n>
  <f>8178</f>
- <g>https://pear.php.net/get/XML_Util-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

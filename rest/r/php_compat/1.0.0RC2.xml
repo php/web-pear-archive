@@ -44,6 +44,6 @@ Functions:
 Removed the seperate files for STDIN/STDOUT/STDERR
 Removed the seperate files for FILE_USE_INCLUDE_PATH/FILE_APPEND</n>
  <f>11038</f>
- <g>https://pear.php.net/get/PHP_Compat-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

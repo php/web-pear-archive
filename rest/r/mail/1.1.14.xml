@@ -17,6 +17,6 @@
  <da>2006-10-11 16:33:53</da>
  <n>- Fix missing seperation between headers and body in the SMTP driver (Bug #8723).</n>
  <f>17537</f>
- <g>https://pear.php.net/get/Mail-1.1.14.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.14</g>
  <x xlink:href="package.1.1.14.xml"/>
 </r>

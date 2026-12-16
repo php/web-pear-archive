@@ -24,6 +24,6 @@ QA release
 Bug #3672 Error in sqrt()
 Bug #883 PEAR QA: improvement for get_class()-usage</n>
  <f>7506</f>
- <g>https://pear.php.net/get/Math_Integer-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Integer-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

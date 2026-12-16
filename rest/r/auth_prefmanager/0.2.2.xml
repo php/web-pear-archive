@@ -22,6 +22,6 @@ to obtain the user's id - including your own code.
  <n>New Feature: You can now choose whether to use the cache or not (Auth_PrefManager::useCache(true|false))
 Bugfix: When retrieving a preference it now checks if the query returns any rows, instead of checking the value.</n>
  <f>4047</f>
- <g>https://pear.php.net/get/Auth_PrefManager-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

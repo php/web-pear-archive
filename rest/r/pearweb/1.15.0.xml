@@ -43,6 +43,6 @@
 * Implement Feature #10829: Enhance Patch Upload process [cellog]
 * Implement Feature #10849: Remove DB_Storage [dufuz]</n>
  <f>951187</f>
- <g>https://pear.php.net/get/pearweb-1.15.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.15.0</g>
  <x xlink:href="package.1.15.0.xml"/>
 </r>

@@ -21,6 +21,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
  <da>2007-07-07 09:37:30</da>
  <n>* Changed the AllTests main class name to comply with the QA PEAR-wide unit test</n>
  <f>41642</f>
- <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

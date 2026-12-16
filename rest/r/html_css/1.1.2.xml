@@ -32,6 +32,6 @@ In addition, it shares the following with HTML_Common based classes:
 * QA
 User Guide 1.1.0 included in this release cover also versions 1.1.1 and 1.1.2 (bug fixes)</n>
  <f>104653</f>
- <g>https://pear.php.net/get/HTML_CSS-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

@@ -21,6 +21,6 @@ which shows which functions require which version and CLI output script</d>
 * changes
 - getallheaders() is detected as sapi_apache rather than sapi_aolserver</n>
  <f>150178</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.1</g>
  <x xlink:href="package.1.8.1.xml"/>
 </r>

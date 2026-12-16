@@ -23,6 +23,6 @@ PECL extension.
 - fixed CodeGen dependency entry
 - disabled #line output by default</n>
  <f>73418</f>
- <g>https://pear.php.net/get/CodeGen_PECL-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_PECL-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

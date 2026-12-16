@@ -26,6 +26,6 @@
 - Bug #8530: fixed an error in the generation of the sorting links
   (thanks to Anton, hire at ukr dot net)</n>
  <f>4398</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Smarty-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Smarty-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

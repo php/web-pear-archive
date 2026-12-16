@@ -43,6 +43,6 @@
 - Fixed bug #3694 : Generic.WhiteSpace.SpreadOperatorSpacingAfter does not ignore spread operator in PHP 8.1 first class callables
   -- Thanks to Juliette Reinders Folmer (@jrfnl) for the patch</n>
  <f>798574</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.7.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.7.2</g>
  <x xlink:href="package.3.7.2.xml"/>
 </r>

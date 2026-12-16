@@ -28,6 +28,6 @@
 * Fixed bug #5175 &quot;Unable to define IMAGE_GRAPH_SYSTEM_FONT_PATH outside of Config.php&quot;
 * Fixed Bug #5325 &quot;Image/Color.php compatibility with old PHP versions&quot;</n>
  <f>41715</f>
- <g>https://pear.php.net/get/Image_Canvas-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Image_Canvas-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

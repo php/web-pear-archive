@@ -30,6 +30,6 @@
   - Make attributes read-only (like 'type' attribute of &lt;input /&gt; tag)
   - Do some custom processing (update the element's value if its name changes)</n>
  <f>5272</f>
- <g>https://pear.php.net/get/HTML_Common2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

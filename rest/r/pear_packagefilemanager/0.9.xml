@@ -33,6 +33,6 @@ Features include
   auto-generates a changelog entry from the existing &lt;release&gt; tag if
   there never was a changelog</n>
  <f>70838</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-0.9.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

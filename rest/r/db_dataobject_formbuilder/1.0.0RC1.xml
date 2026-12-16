@@ -17,6 +17,6 @@
 
 * Fix a bug which caused nested linkNewValue forms and linkNewValue forms used in conjunction with elementNamePrefix/postfix not to insert a record</n>
  <f>58636</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

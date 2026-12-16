@@ -15,6 +15,6 @@
  <da>2008-04-09 05:58:09</da>
  <n>Fix rendering of multiline rows with cells that contain zeros (Bug #13629).</n>
  <f>8621</f>
- <g>https://pear.php.net/get/Console_Table-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

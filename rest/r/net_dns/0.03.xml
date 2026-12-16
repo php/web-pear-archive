@@ -16,6 +16,6 @@
  <da>2002-09-15 05:44:00</da>
  <n>Now has stable support of DNS queries, socket handling, and packet parsing/generating.  Any problems at this point should be considered bugs and should be reported ASAP.  Running this code with E_ALL should be acceptable -- any warnings generated should be submitted to eric@ypass.net.</n>
  <f>21260</f>
- <g>https://pear.php.net/get/Net_DNS-0.03.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-0.03</g>
  <x xlink:href="package.0.03.xml"/>
 </r>

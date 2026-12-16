@@ -27,6 +27,6 @@ events to listeners that do the response processing.
 * Added method enableHistory() allowing to enable/disable saving of history, 
   suggested by Matthew Feinberg</n>
  <f>6326</f>
- <g>https://pear.php.net/get/HTTP_Client-1.0.0beta1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Client-1.0.0beta1</g>
  <x xlink:href="package.1.0.0beta1.xml"/>
 </r>

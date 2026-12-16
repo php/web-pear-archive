@@ -31,6 +31,6 @@ spawning standalone daemons, and for example includes:
  * Pack and release r233 as 0.9.1-beta
  * Fixed bug: Strange behaviour (#16511) (thanks: John Jackson)</n>
  <f>37387</f>
- <g>https://pear.php.net/get/System_Daemon-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

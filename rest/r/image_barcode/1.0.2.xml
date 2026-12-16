@@ -20,6 +20,6 @@
  <da>2005-05-24 17:16:34</da>
  <n>- Added UPC-A barcode rendering (thanks to Jeffrey K. Brown)</n>
  <f>8714</f>
- <g>https://pear.php.net/get/Image_Barcode-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

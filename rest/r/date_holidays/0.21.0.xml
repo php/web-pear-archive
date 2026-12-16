@@ -20,6 +20,6 @@
 * Fix Bug #15360: Double error in Christian.php [doconnor]
 * Fix Bug #15676: Date_Holidays_EnglandWalse [kguest]</n>
  <f>37331</f>
- <g>https://pear.php.net/get/Date_Holidays-0.21.0.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.21.0</g>
  <x xlink:href="package.0.21.0.xml"/>
 </r>

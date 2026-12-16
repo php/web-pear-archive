@@ -21,6 +21,6 @@ fortune-mod programs (as well as other fortune interfaces).</d>
  <da>2007-07-05 11:33:12</da>
  <n>Refactored to use Iterator, Countable, and ArrayAccess, allowing in-place modification of fortune files and omitting the necessity for File_Fortune_Writer; also changed license to New BSD</n>
  <f>12244</f>
- <g>https://pear.php.net/get/File_Fortune-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/File_Fortune-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

@@ -42,6 +42,6 @@
 * Implement #20334: add &quot;metadata_dir&quot; configuration option [remicollet]
 * Add long option names to install-pear.php [remicollet]</n>
  <f>290636</f>
- <g>https://pear.php.net/get/PEAR-1.10.0dev2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.0dev2</g>
  <x xlink:href="package.1.10.0dev2.xml"/>
 </r>

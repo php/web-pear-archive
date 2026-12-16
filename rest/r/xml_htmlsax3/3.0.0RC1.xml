@@ -34,6 +34,6 @@
 * API break (minor): replaced XML_OPTION_FULL_ESCAPES with XML_OPTION_STRIP_ESCAPES - by default you now get back the complete escape sequence
 * Added some more examples</n>
  <f>19267</f>
- <g>https://pear.php.net/get/XML_HTMLSax3-3.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax3-3.0.0RC1</g>
  <x xlink:href="package.3.0.0RC1.xml"/>
 </r>

@@ -23,6 +23,6 @@ See http://poocl.la-grotte.org for a tutorial
 + Better error handling
 + Various bug fixes</n>
  <f>44050</f>
- <g>https://pear.php.net/get/File_Archive-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

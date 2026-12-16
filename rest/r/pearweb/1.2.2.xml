@@ -16,6 +16,6 @@
  <n>* fix Bug #9974: BBCode dependency
 * fix Bug #10014: package2.xml is never used</n>
  <f>2497240</f>
- <g>https://pear.php.net/get/pearweb-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

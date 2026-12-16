@@ -37,6 +37,6 @@ the login data:
 * Fixed Bug #10785: Notice when Auth::logout() called with a login callback
   defined but no user logged in. Suggested fix thanks to Sascha Grossenbacher.</n>
  <f>54138</f>
- <g>https://pear.php.net/get/Auth-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

@@ -37,6 +37,6 @@ Add addGlobalReplacement() function to add a replacement to every file
 Fix Bug #2367:
 warning when package has no files in package root dir</n>
  <f>44482</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

@@ -17,6 +17,6 @@
 Added phpunit 3.6 optional dep
 Bug #18343 Entities in file names decoded during packaging</n>
  <f>16179</f>
- <g>https://pear.php.net/get/XML_Util2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Util2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

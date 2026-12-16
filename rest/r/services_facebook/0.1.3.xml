@@ -16,6 +16,6 @@
  <n>* Added missing dependency for Validate.
 * Fixed a typo in a constant in Services_Facebook_Notifications.</n>
  <f>388969</f>
- <g>https://pear.php.net/get/Services_Facebook-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

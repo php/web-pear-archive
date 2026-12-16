@@ -27,6 +27,6 @@ font size for a given text box.
 * Fixed save() method accoriding to bug #1203: mega bug summary / with some wishes.
 * Added construct() method according to bug #1203 [Opn-&gt;Asn]: mega bug summary / with some wishes.</n>
  <f>12405</f>
- <g>https://pear.php.net/get/Image_Text-0.5.1beta.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.5.1beta</g>
  <x xlink:href="package.0.5.1beta.xml"/>
 </r>

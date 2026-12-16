@@ -15,6 +15,6 @@
  <da>2009-07-24 01:47:42</da>
  <n>- The class name is now reported correctly when the shortcut functions are used. (Bug #16452)</n>
  <f>44070</f>
- <g>https://pear.php.net/get/Log-1.11.5.tgz</g>
+ <g>https://pear.php.net/get/Log-1.11.5</g>
  <x xlink:href="package.1.11.5.xml"/>
 </r>

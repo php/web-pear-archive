@@ -16,6 +16,6 @@
  <da>2003-04-07 04:59:00</da>
  <n>- Perform data quoting in its own routine: quotedata()</n>
  <f>5625</f>
- <g>https://pear.php.net/get/Net_SMTP-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

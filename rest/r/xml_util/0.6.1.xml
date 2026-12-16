@@ -16,6 +16,6 @@
  <da>2004-06-27 14:19:56</da>
  <n>- Added check for tag name (either as local part or qualified name) in createTagFromArray() (bug #1083)</n>
  <f>7538</f>
- <g>https://pear.php.net/get/XML_Util-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

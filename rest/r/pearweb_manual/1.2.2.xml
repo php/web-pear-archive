@@ -16,6 +16,6 @@
  <da>2011-02-25 22:44:35</da>
  <n>- Fix bug #16627: HTTP_Request2 - &quot;latest&quot; docs not linked</n>
  <f>23223</f>
- <g>https://pear.php.net/get/pearweb_manual-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb_manual-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

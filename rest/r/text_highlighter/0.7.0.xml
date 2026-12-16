@@ -42,6 +42,6 @@ class names (request #7077)
 - fixed /= issue when highlighting javascript (bug #11160)
 - added sample CSS to the package (bug #11211)</n>
  <f>129483</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

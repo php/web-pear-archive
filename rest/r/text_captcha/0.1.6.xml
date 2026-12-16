@@ -16,6 +16,6 @@
  <da>2005-10-27 11:43:01</da>
  <n>+ fixed a bug in the sample (noticed by Nima Sadjadi)</n>
  <f>4080</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

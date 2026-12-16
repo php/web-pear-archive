@@ -18,6 +18,6 @@
  <n>Implement channels, support PEAR 1.4.0 (Greg Beaver)
     Tidy up logging a little.</n>
  <f>69762</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

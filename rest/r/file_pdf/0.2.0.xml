@@ -17,6 +17,6 @@
 * Fix font width calculation of comma character (Andrew Teixeira, Bug #9595).
 * Add getPageWidth() and getPageHeight() methods (Request #9267).</n>
  <f>29158</f>
- <g>https://pear.php.net/get/File_PDF-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/File_PDF-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

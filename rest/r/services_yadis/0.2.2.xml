@@ -17,6 +17,6 @@
 Bug #12973 Broken code in Yadis.php, lines 305-307
 Bug #12974 Fatal error: Call to undefined method Services_Yadis::_getHttpRequest()</n>
  <f>15428</f>
- <g>https://pear.php.net/get/Services_Yadis-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

@@ -21,6 +21,6 @@
 * Add method getTxt() to retrieve TXT records
 * Add TXT records to getDetails() return value</n>
  <f>5487</f>
- <g>https://pear.php.net/get/Net_DNSBL-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNSBL-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

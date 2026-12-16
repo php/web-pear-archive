@@ -16,6 +16,6 @@
  <n>- Added camelCase pear-compatible method aliases
 - get() returns false if the user cancelled</n>
  <f>3077</f>
- <g>https://pear.php.net/get/Gtk2_EntryDialog-0.0.3.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_EntryDialog-0.0.3</g>
  <x xlink:href="package.0.0.3.xml"/>
 </r>

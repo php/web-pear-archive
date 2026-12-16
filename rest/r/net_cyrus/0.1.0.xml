@@ -20,6 +20,6 @@
 * Modified connect to handle AuthMethod
 * Added createUser(), userExists(), deleteUser()</n>
  <f>4954</f>
- <g>https://pear.php.net/get/Net_Cyrus-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Cyrus-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

@@ -26,6 +26,6 @@ Fixed getMailById() in db.php.
 Added new container: Mail_Queue_Container_mdb - Storage driver for fetching mail
 queue data from a PEAR_MDB database.</n>
  <f>11428</f>
- <g>https://pear.php.net/get/Mail_Queue-1.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

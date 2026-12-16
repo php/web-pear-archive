@@ -26,6 +26,6 @@ $d-&gt;setCache(true, 'file', array('cache_dir'=&gt;'/tmp/cache/'));
 
 $defs = $d-&gt;define($keyword);</n>
  <f>5441</f>
- <g>https://pear.php.net/get/Net_Dict-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Dict-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

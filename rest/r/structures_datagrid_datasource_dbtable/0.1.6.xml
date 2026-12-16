@@ -16,6 +16,6 @@
  <n>- Security fix: users could manipulate the generated sorting queries
   (thanks to Sascha Grossenbacher)</n>
  <f>4461</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBTable-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBTable-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

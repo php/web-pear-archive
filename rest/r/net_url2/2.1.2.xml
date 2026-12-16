@@ -19,6 +19,6 @@
 * Fix: Correct earlier regex delimiter
 * New: Test with PHP 7 and HHVM on Travis CI</n>
  <f>19960</f>
- <g>https://pear.php.net/get/Net_URL2-2.1.2.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.1.2</g>
  <x xlink:href="package.2.1.2.xml"/>
 </r>

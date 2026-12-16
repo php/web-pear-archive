@@ -38,6 +38,6 @@
 - Fixed bug #809 : PHPCBF can break a require_once statement with a space before the open parenthesis
 - Fixed bug #813 : PEAR FunctionCallSignature checks wrong indent when first token on line is part of a multi-line string</n>
  <f>480157</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.5.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.5.0</g>
  <x xlink:href="package.2.5.0.xml"/>
 </r>

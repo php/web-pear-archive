@@ -19,6 +19,6 @@
 * The $rules property is completely changed, see the website for new format
 * Added setRuleConf() method to set rule configuration values (no longer Text_Wiki class properties)</n>
  <f>36569</f>
- <g>https://pear.php.net/get/Text_Wiki-0.10.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.10</g>
  <x xlink:href="package.0.10.xml"/>
 </r>

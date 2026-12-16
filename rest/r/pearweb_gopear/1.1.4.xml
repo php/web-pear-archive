@@ -19,6 +19,6 @@ You can download go-pear from http://pear.php.net/go-pear
  <n>- text/javascript for all &lt;script&gt; [clockwerx]
 - Fix bug #12910 - &lt;br&gt; begone! [clockwerx]</n>
  <f>24646</f>
- <g>https://pear.php.net/get/pearweb_gopear-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/pearweb_gopear-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

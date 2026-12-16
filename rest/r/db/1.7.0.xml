@@ -104,6 +104,6 @@ sqlite:
   + cannot join using column b - column not
     present in both tables</n>
  <f>124636</f>
- <g>https://pear.php.net/get/DB-1.7.0.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.0</g>
  <x xlink:href="package.1.7.0.xml"/>
 </r>

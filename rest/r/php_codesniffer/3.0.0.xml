@@ -32,6 +32,6 @@
 - Fixed bug #834 : PSR2.ControlStructures.SwitchDeclaration does not handle if branches with returns
   -- Thanks to Fabian Wiget for the patch</n>
  <f>522666</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0</g>
  <x xlink:href="package.3.0.0.xml"/>
 </r>

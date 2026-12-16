@@ -16,6 +16,6 @@
  <n>* Added support for version 2.0 of the Digg API
 * Added examples for version 2.0</n>
  <f>8815</f>
- <g>https://pear.php.net/get/Services_Digg2-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg2-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

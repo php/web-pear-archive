@@ -23,6 +23,6 @@
 * Fix Bug #8775: Error in package.xml
 * Fix Bug #14671: Security issue due to seeding random number generator [cweiske]</n>
  <f>5724</f>
- <g>https://pear.php.net/get/Auth_SASL-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Auth_SASL-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

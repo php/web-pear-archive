@@ -36,6 +36,6 @@
 * Don't check for existing methods in addToMap() if using a call handler in the server (Bug #5684).
 * Fix leaking of attachments from the last response into the next request of the client (Bug #5004).</n>
  <f>71862</f>
- <g>https://pear.php.net/get/SOAP-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

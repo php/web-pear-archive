@@ -15,6 +15,6 @@
  <da>2009-09-14 04:11:25</da>
  <n>* Fixed double encoding issue for consumer POST requests</n>
  <f>48421</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

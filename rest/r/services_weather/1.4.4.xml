@@ -25,6 +25,6 @@
 - Weatherdotcom.php
     o Set default forecast days to 5</n>
  <f>53108</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

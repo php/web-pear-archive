@@ -16,6 +16,6 @@
  <da>2005-12-09 10:17:12</da>
  <n>Added support for the &quot;meta&quot; tags in the &quot;head&quot; section of the NITF.</n>
  <f>6681</f>
- <g>https://pear.php.net/get/XML_NITF-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_NITF-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

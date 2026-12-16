@@ -21,6 +21,6 @@ Refactoring to use XML_Serializer, not XML_Tree.
 Bug #16753 Currencies_UN.php links to broken URL
 Require PHP5</n>
  <f>35418</f>
- <g>https://pear.php.net/get/Services_ExchangeRates-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ExchangeRates-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

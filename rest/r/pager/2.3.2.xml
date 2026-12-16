@@ -22,6 +22,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - added &quot;altFirst&quot; and &quot;altLast&quot; options to set the 
   &quot;title&quot; attribute of the first and last page links</n>
  <f>23581</f>
- <g>https://pear.php.net/get/Pager-2.3.2.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.2</g>
  <x xlink:href="package.2.3.2.xml"/>
 </r>

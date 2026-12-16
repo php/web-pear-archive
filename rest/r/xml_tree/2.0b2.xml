@@ -19,6 +19,6 @@ representation, without the need for an extension like DOMXML.
 - Added getElementsByTagName() (by Pierre)
 - Added a README.txt</n>
  <f>7349</f>
- <g>https://pear.php.net/get/XML_Tree-2.0b2.tgz</g>
+ <g>https://pear.php.net/get/XML_Tree-2.0b2</g>
  <x xlink:href="package.2.0b2.xml"/>
 </r>

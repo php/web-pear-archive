@@ -32,6 +32,6 @@
 - Added t_forach to Default filter. Puts a space after control statement.
 - Changed test suite to work with phpunit</n>
  <f>74408</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.15.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.15</g>
  <x xlink:href="package.0.1.15.xml"/>
 </r>

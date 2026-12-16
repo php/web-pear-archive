@@ -35,6 +35,6 @@ In addition, it shares the following with HTML_Common based classes:
 - include a new revision of User Guide (TDG).
   see http://pear.laurent-laville.org/HTML_CSS for more format to download.</n>
  <f>104282</f>
- <g>https://pear.php.net/get/HTML_CSS-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

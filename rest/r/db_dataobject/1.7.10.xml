@@ -23,6 +23,6 @@
  <n>Minor Bugfix release. 
 #3829 - joinAdd fix for database prefixing (yet again)</n>
  <f>49046</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.10.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.10</g>
  <x xlink:href="package.1.7.10.xml"/>
 </r>

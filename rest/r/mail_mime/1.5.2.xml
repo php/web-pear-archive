@@ -24,6 +24,6 @@ Starting with version 1.4.0, it also allows non US-ASCII chars in filenames, sub
  <n>* Fix Bug #11381: domain name is attached to content-id, trailing greater-than sign is
   not remove [cipri]</n>
  <f>22176</f>
- <g>https://pear.php.net/get/Mail_Mime-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

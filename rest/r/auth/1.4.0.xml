@@ -57,6 +57,6 @@ the login data:
 * Fix Bug #8735: Auth_Container_File::addUser() working on different instances
   of File_Passwrd object.</n>
  <f>52830</f>
- <g>https://pear.php.net/get/Auth-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

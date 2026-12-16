@@ -18,6 +18,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
  <n>0.6.0-beta
   * Add two flavours of JSON output from File_MARC_Record: toJSON() and toJSONHash()</n>
  <f>52794</f>
- <g>https://pear.php.net/get/File_MARC-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

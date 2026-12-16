@@ -17,6 +17,6 @@ but more basic str_replace routine.</d>
  <da>2007-04-09 02:53:00</da>
  <n>- bug #10395 - typo in method quickSearch doesn't allow function to work with PHP5</n>
  <f>9537</f>
- <g>https://pear.php.net/get/File_SearchReplace-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/File_SearchReplace-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

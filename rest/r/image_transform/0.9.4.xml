@@ -29,6 +29,6 @@ It provides :
  <n>QA Release
 - Fix bug #16070: Use Imagick3 on PHP5, not Imagick2 [fkrauthan, cweiske]</n>
  <f>588755</f>
- <g>https://pear.php.net/get/Image_Transform-0.9.4.tgz</g>
+ <g>https://pear.php.net/get/Image_Transform-0.9.4</g>
  <x xlink:href="package.0.9.4.xml"/>
 </r>

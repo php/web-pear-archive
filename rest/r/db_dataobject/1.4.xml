@@ -44,6 +44,6 @@ Updated note about overload..
     - getDatabaseConnection() does not return real connection
       (eg. it's read only!)</n>
  <f>34548</f>
- <g>https://pear.php.net/get/DB_DataObject-1.4.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.4</g>
  <x xlink:href="package.1.4.xml"/>
 </r>

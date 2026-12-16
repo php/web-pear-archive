@@ -16,6 +16,6 @@
  <da>2003-07-14 04:22:00</da>
  <n>- Fix warning in login() where the imap server does not have any Auth method suported</n>
  <f>25433</f>
- <g>https://pear.php.net/get/Net_IMAP-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

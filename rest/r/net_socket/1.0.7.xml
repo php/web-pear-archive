@@ -21,6 +21,6 @@
 - Fixing request #3327: Method for setting Socket's write buffer size
 - Add enableCrypto() for calling stream_socket_enable_crypto with PHP 5.1.0+</n>
  <f>5419</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

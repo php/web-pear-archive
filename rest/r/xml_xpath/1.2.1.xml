@@ -27,6 +27,6 @@ this class: http://sourceforge.net/projects/phpxpath
  <n>* fixed a long standing bug where the get_class() failed due to a case problem, causing all load() operations to fail in newer releases of PHP
 * changed state to devel</n>
  <f>18940</f>
- <g>https://pear.php.net/get/XML_XPath-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/XML_XPath-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

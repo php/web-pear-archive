@@ -22,6 +22,6 @@
 * Fixed identical bug in getFormatConf()
 * Removed parse rule 'Translatehtml' because it is Xhtml-specific -- placed its functionality in the Render/Xhtml.php class (use setFormatConf() to modify HTML translation tables)</n>
  <f>47952</f>
- <g>https://pear.php.net/get/Text_Wiki-0.23.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.23.0</g>
  <x xlink:href="package.0.23.0.xml"/>
 </r>

@@ -20,6 +20,6 @@ validity.</d>
  <n>QA Release
 * Fixed Bug #17800 fixed typo in check</n>
  <f>5981</f>
- <g>https://pear.php.net/get/Net_IPv4-1.3.4.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv4-1.3.4</g>
  <x xlink:href="package.1.3.4.xml"/>
 </r>

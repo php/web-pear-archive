@@ -19,6 +19,6 @@ IT IS USING PCRE, SO IS UNDER PCRE LIMITATIONS, see http://php.net/pcre</d>
  <n>* Url: in case of [url=...]description[/url] , description is now parsed (#9393, thanks laurent from invisibleray)
 * List: secured recursion risk but the simple #7908 is causing the state of the package to be kept alpha.</n>
  <f>16411</f>
- <g>https://pear.php.net/get/Text_Wiki_BBCode-0.0.4.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki_BBCode-0.0.4</g>
  <x xlink:href="package.0.0.4.xml"/>
 </r>

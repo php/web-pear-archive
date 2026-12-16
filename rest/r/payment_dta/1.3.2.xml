@@ -18,6 +18,6 @@
 [*] add DTAZV-&gt;setMaxAmount() (#16164, thanks to Daniel Wilhelm)
 ( [+] Added   [-] Fixed   [*] Improved   [!] Note )</n>
  <f>25223</f>
- <g>https://pear.php.net/get/Payment_DTA-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/Payment_DTA-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

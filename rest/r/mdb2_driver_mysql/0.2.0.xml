@@ -47,6 +47,6 @@
 - added 'mdbtype' to tableInfo() output that is generated from mapNativeDatatype()
 - changed 'len' to 'length' in tableInfo() output *BC BREAK*</n>
  <f>20551</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

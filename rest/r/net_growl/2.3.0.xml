@@ -26,6 +26,6 @@ Credits to:
 Bug fixes:
 - multibyte support for asian fonts [PEAR Bug#18589]</n>
  <f>353232</f>
- <g>https://pear.php.net/get/Net_Growl-2.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Growl-2.3.0</g>
  <x xlink:href="package.2.3.0.xml"/>
 </r>

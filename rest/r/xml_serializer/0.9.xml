@@ -29,6 +29,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
 XML_Unserializer:
 * removed bug with unserializing aggregated objects</n>
  <f>12592</f>
- <g>https://pear.php.net/get/XML_Serializer-0.9.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

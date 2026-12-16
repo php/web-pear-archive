@@ -23,6 +23,6 @@
 * Added basic support for any mechanism of the SCRAM family; with thanks to Jehan Pagès. [kguest]
 * crammd5 and digestmd5 mechanisms name deprecated in favour of IANA registered names 'cram-md5' and 'digest-md5'; with thanks to Jehan Pagès. [kguest]</n>
  <f>9076</f>
- <g>https://pear.php.net/get/Auth_SASL-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/Auth_SASL-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

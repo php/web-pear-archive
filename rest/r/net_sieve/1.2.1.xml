@@ -15,6 +15,6 @@
  <da>2010-04-19 10:40:59</da>
  <n>* Fix DIGEST-MD5 authentication with Dovecot (Stef Simoens, Bug #17320).</n>
  <f>13973</f>
- <g>https://pear.php.net/get/Net_Sieve-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

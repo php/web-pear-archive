@@ -16,6 +16,6 @@
  <da>2004-02-23 23:42:18</da>
  <n>* docs/index.php assigned a new Text_Wiki object by copy, causing transform() to fail.  Have updated to assign by reference.</n>
  <f>33698</f>
- <g>https://pear.php.net/get/Text_Wiki-0.8.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.8.2</g>
  <x xlink:href="package.0.8.2.xml"/>
 </r>

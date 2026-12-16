@@ -35,6 +35,6 @@ $attr = $ldap-&gt;utf8Decode( $entry-&gt;attributes() );
 - This means Net_LDAP_Util is useless right now, but will be extended in the future.
 - Jan did a complete overhaul of the phpdoc stuff. Everything seems to be fine now with phpDocumentor.</n>
  <f>22056</f>
- <g>https://pear.php.net/get/Net_LDAP-0.6.3.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.6.3</g>
  <x xlink:href="package.0.6.3.xml"/>
 </r>

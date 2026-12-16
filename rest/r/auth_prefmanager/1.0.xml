@@ -22,6 +22,6 @@ to obtain the user's id - including your own code.
  <n>* Added a getDefaultPref method.
 * Various bug fixes</n>
  <f>4162</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.0.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

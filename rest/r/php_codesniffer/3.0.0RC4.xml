@@ -22,6 +22,6 @@
 - Fixed bug #1333 : The new autoloader breaks some frameworks with custom autoloaders
 - Fixed bug #1334 : Undefined offset when explaining standard with custom sniffs</n>
  <f>517005</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0RC4</g>
  <x xlink:href="package.3.0.0RC4.xml"/>
 </r>

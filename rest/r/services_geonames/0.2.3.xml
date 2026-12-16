@@ -59,6 +59,6 @@ $geo = new Services_GeoNames();
 $geo-&gt;failoverServers[] = 'http://ws5.geonames.org';
 ?&gt;</n>
  <f>48820</f>
- <g>https://pear.php.net/get/Services_GeoNames-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Services_GeoNames-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

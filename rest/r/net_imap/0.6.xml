@@ -26,6 +26,6 @@
 - moved all redundant code to _genericCommand.
 - Removed cmdUid() we don't need it anymore.</n>
  <f>25218</f>
- <g>https://pear.php.net/get/Net_IMAP-0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-0.6</g>
  <x xlink:href="package.0.6.xml"/>
 </r>

@@ -22,6 +22,6 @@
  <n>QA release
 * Bug #18856: Authentication warnings because of wrong Auth_SASL::factory argument [kguest]</n>
  <f>9119</f>
- <g>https://pear.php.net/get/Auth_SASL-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Auth_SASL-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

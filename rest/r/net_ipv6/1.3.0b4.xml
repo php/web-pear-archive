@@ -21,6 +21,6 @@
  <n>fix #23755 _ip2Bin() incorrectly convert IPv4 mapped into binary
 fix #23756 Compressed netmasks incorrectly detected in isInNetmask()</n>
  <f>11437</f>
- <g>https://pear.php.net/get/Net_IPv6-1.3.0b4.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.3.0b4</g>
  <x xlink:href="package.1.3.0b4.xml"/>
 </r>

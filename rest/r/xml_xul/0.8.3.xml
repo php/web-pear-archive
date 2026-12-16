@@ -19,6 +19,6 @@ XML_XUL provides a API similar to DOM to create XUL applications. There is a PHP
 - fixed #2184, listbox element numbers
 - Resizable columns added</n>
  <f>28654</f>
- <g>https://pear.php.net/get/XML_XUL-0.8.3.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.8.3</g>
  <x xlink:href="package.0.8.3.xml"/>
 </r>

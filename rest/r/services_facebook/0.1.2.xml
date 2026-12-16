@@ -22,6 +22,6 @@
 * Applied patch for fix regarding PEAR Bug #14361.  Undefined variable in __get.
 * Fixed bug for undefined varible $url in Services_Facebook_Common::sendRequest(). Fixes #14349.</n>
  <f>388891</f>
- <g>https://pear.php.net/get/Services_Facebook-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

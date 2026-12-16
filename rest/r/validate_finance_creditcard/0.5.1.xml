@@ -16,6 +16,6 @@
  <da>2005-07-20 10:36:17</da>
  <n>- Added support for Eurocard/Mastercard. Can be referenced by &quot;EuroCard&quot; or &quot;EuroCard/MasterCard&quot; (case-insensitive)</n>
  <f>4888</f>
- <g>https://pear.php.net/get/Validate_Finance_CreditCard-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_Finance_CreditCard-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

@@ -21,6 +21,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <da>2003-09-04 08:48:00</da>
  <n>- Added support for DoCoMo's SH505i2, F672i.</n>
  <f>20631</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.13.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.13</g>
  <x xlink:href="package.0.13.xml"/>
 </r>

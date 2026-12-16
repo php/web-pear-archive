@@ -16,6 +16,6 @@
  <n>+ fixed bug #18300/18198: Figlet driver options not correctly passed to password generation (patch by green)
 + fixed JavaScript figlet generation (Christian)</n>
  <f>13213</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

@@ -25,6 +25,6 @@
   causing PHPArray container not to work correctly. See also #1556.
   Patch provided by m at tacker dotorg.</n>
  <f>17190</f>
- <g>https://pear.php.net/get/Config-1.10.2.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.2</g>
  <x xlink:href="package.1.10.2.xml"/>
 </r>

@@ -20,6 +20,6 @@ Fixed SVN layout
 Package 2.0
 BC break: require_once 'Math/Tuple.php' now, instead of Math/Vector/Tuple.php</n>
  <f>9314</f>
- <g>https://pear.php.net/get/Math_Vector-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Vector-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

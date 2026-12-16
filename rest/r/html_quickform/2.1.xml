@@ -31,6 +31,6 @@
 * Better handling of registered rules.
 * New regex for numeric validation.</n>
  <f>24525</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.1</g>
  <x xlink:href="package.2.1.xml"/>
 </r>

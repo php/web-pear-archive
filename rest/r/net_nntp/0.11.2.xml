@@ -18,6 +18,6 @@
 - Changed xmdXOver(),cmdXROver(),getOverview() and getReferencesOverview() into using only parameter: $range.
 - Fix whitespace in Net_NNTP_Client, Net_NNTP_Protocol_Client and Net_NNTP.</n>
  <f>25645</f>
- <g>https://pear.php.net/get/Net_NNTP-0.11.2.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-0.11.2</g>
  <x xlink:href="package.0.11.2.xml"/>
 </r>

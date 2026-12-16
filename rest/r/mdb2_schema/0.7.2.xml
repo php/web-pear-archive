@@ -49,6 +49,6 @@ open todo items:
 - Foreign keys support
 - Fulltext index support</n>
  <f>61822</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

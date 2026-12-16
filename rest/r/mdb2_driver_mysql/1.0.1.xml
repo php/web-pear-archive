@@ -27,6 +27,6 @@
 - some fixes regarding boolean reverse engineering
 - added listViews() and hide views in listTables()</n>
  <f>22240</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

@@ -19,6 +19,6 @@
 Match version number to PEAR
 Match license with PEAR</n>
  <f>1214844</f>
- <g>https://pear.php.net/get/pearweb_phars-1.9.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.9.1</g>
  <x xlink:href="package.1.9.1.xml"/>
 </r>

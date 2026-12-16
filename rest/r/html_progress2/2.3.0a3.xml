@@ -45,6 +45,6 @@ HTML_Progress2 2.3.0 requires now minimum PHP version 4.3.0 to work.
 * changes
 - improve multi-label system and allow more free combination</n>
  <f>479878</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.3.0a3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.3.0a3</g>
  <x xlink:href="package.2.3.0a3.xml"/>
 </r>

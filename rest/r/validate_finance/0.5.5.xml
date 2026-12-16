@@ -22,6 +22,6 @@
 - IBAN: dropped support for CS (Serbia and Montenegro) - no longer exists
 - IBAN: added support for IL (Israel), MC (Monaco), ME (Montenegro), MU (Mauritius), SM (San Marino), RS (Serbia)</n>
  <f>10027</f>
- <g>https://pear.php.net/get/Validate_Finance-0.5.5.tgz</g>
+ <g>https://pear.php.net/get/Validate_Finance-0.5.5</g>
  <x xlink:href="package.0.5.5.xml"/>
 </r>

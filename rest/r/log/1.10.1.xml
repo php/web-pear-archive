@@ -15,6 +15,6 @@
  <da>2008-05-03 15:26:15</da>
  <n>- The default value for the display handler's lineBreak configuration value wasn't being applied. (Bug 13436)</n>
  <f>41482</f>
- <g>https://pear.php.net/get/Log-1.10.1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.10.1</g>
  <x xlink:href="package.1.10.1.xml"/>
 </r>

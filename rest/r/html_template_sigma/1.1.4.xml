@@ -27,6 +27,6 @@ Features:
  <da>2005-11-05 08:32:19</da>
  <n>Fixed bug #5168: Prevent problems with template functions in included files</n>
  <f>27295</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

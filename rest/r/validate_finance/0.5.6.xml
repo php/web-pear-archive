@@ -19,6 +19,6 @@
  <n>QA release
 Bug #17412	Fatal error: Call to undefined method Validate_Finance_IBAN::iserror()</n>
  <f>10483</f>
- <g>https://pear.php.net/get/Validate_Finance-0.5.6.tgz</g>
+ <g>https://pear.php.net/get/Validate_Finance-0.5.6</g>
  <x xlink:href="package.0.5.6.xml"/>
 </r>

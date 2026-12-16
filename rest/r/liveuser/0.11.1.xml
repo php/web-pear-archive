@@ -37,6 +37,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
  <da>2004-04-28 16:30:38</da>
  <n>- minor fixes on the examples</n>
  <f>188518</f>
- <g>https://pear.php.net/get/LiveUser-0.11.1.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.11.1</g>
  <x xlink:href="package.0.11.1.xml"/>
 </r>

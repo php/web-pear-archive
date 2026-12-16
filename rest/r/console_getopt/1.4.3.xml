@@ -17,6 +17,6 @@ short and long options.</d>
  <n>* PR #4:  Fix PHP 7.4 deprecation: array/string curly braces access
 * PR #5:  fix phplint warnings</n>
  <f>5789</f>
- <g>https://pear.php.net/get/Console_Getopt-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

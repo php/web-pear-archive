@@ -19,6 +19,6 @@ It also provides methods for checking Status types.
  <n>* Don't append a question mark to redirection urls which have no query string
 * Fixed Header_Cache::isOlderThan() and Header_Cache::isCached() (finally)</n>
  <f>8854</f>
- <g>https://pear.php.net/get/HTTP_Header-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

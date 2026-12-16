@@ -34,6 +34,6 @@ their initial implementation)
    rawurlencode(), respectively
  * Added the 'charset' option for builtin 'h' and 'e' callbacks</n>
  <f>29040</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

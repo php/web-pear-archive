@@ -48,6 +48,6 @@
  <da>2002-11-25 11:42:00</da>
  <n>Fixed issue of metapear_test_db.schema being in the wrong dir</n>
  <f>150250</f>
- <g>https://pear.php.net/get/MDB-1.1.0pl1.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.0pl1</g>
  <x xlink:href="package.1.1.0pl1.xml"/>
 </r>

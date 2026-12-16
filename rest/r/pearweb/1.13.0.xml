@@ -33,6 +33,6 @@
 * Implement Feature #10359: Developer bugfix stats for last month [cellog]
 * Implement Feature #10368: Bug reporting stats [cellog]</n>
  <f>936521</f>
- <g>https://pear.php.net/get/pearweb-1.13.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.13.0</g>
  <x xlink:href="package.1.13.0.xml"/>
 </r>

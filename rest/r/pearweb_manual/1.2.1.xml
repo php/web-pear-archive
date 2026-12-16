@@ -17,6 +17,6 @@
  <n>find-documentation loads XML as XML and uses proper xpaths with namespaces.
 This finally fixes all the issues with automatic doc finding.</n>
  <f>23161</f>
- <g>https://pear.php.net/get/pearweb_manual-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_manual-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

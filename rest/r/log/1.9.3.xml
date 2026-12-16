@@ -16,6 +16,6 @@
  <n>The Observer code is now PHP 4.4 compliant. (Bug 5776)
 Log::factory(), Log::singleton(), and Log_observer::factory() now return null instead of false on failure.  This is more consistent with the model that these methods return object references.  Backwards compatibility is only violated if users were explicitly testing for a literal 'false' result.</n>
  <f>34792</f>
- <g>https://pear.php.net/get/Log-1.9.3.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.3</g>
  <x xlink:href="package.1.9.3.xml"/>
 </r>

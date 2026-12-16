@@ -41,6 +41,6 @@ Starting with version 1.4.0, it also allows non US-ASCII chars in filenames, sub
 Implemented Features:
  * Implement Feature #10438: Function (encodeHeader) for encoding of given header [alec]</n>
  <f>25309</f>
- <g>https://pear.php.net/get/Mail_Mime-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

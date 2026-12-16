@@ -24,6 +24,6 @@ For auto filling of data and such then check out http://pear.php.net/package/HTM
  <n>- removed unneeded check of HTML_Common version from the constructor
 - marked apiVersion() as deprecated</n>
  <f>14789</f>
- <g>https://pear.php.net/get/HTML_Table-1.7.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table-1.7.5</g>
  <x xlink:href="package.1.7.5.xml"/>
 </r>

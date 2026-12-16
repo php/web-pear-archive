@@ -48,6 +48,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
 - Fix #2568 LiveUser_Admin::setAdminAuthContainer() returns true on 
   failure</n>
  <f>177049</f>
- <g>https://pear.php.net/get/LiveUser-0.13.3.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.13.3</g>
  <x xlink:href="package.0.13.3.xml"/>
 </r>

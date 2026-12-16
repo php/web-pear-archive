@@ -24,6 +24,6 @@
  <da>2008-02-14 17:52:30</da>
  <n>* Package has been stable for a long time. Bumping the version number to 1.0.0 to mirror that fact.</n>
  <f>6784</f>
- <g>https://pear.php.net/get/Validate_IE-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_IE-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

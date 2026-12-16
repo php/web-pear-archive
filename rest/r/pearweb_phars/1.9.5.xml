@@ -17,6 +17,6 @@
  <da>2013-03-25 21:53:12</da>
  <n>Upgrade phar contents to latest versions and make them compatible with PHP 5.5.0beta1</n>
  <f>1356306</f>
- <g>https://pear.php.net/get/pearweb_phars-1.9.5.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.9.5</g>
  <x xlink:href="package.1.9.5.xml"/>
 </r>

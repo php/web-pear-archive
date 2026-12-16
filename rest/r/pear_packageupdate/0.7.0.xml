@@ -32,6 +32,6 @@
 - add credit, in header comment blocks, to Ian Eure for his function (example)
   to repackage PEAR_Errors for use with ErrorStack</n>
  <f>13260</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

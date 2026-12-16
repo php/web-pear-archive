@@ -18,6 +18,6 @@
  <da>2017-04-13 13:22:11</da>
  <n>* Bug #21178: $php_errormsg is deprecated in PHP 7.2</n>
  <f>6903</f>
- <g>https://pear.php.net/get/Net_Socket-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

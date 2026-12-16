@@ -19,6 +19,6 @@ Creates an object hierarchy from a DNS server response, which allows you to view
  <n>* BUGFIX #5339
 * BUGFIX #6107</n>
  <f>26800</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>* Added Services_Digg_Stories::getUpcomingDiggs()
 * Added Services_Digg_Stories::getUpcomingComments()</n>
  <f>20182</f>
- <g>https://pear.php.net/get/Services_Digg-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

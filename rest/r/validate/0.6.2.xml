@@ -29,6 +29,6 @@
 - Use &amp; as delimiter as £ is problematic if the script is saved utf8
 - Enhanced uri.phpt and email.phpt tests</n>
  <f>12528</f>
- <g>https://pear.php.net/get/Validate-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <da>2004-03-25 10:03:50</da>
  <n>* The 'center' rule was not included in the previous release; it is now.</n>
  <f>37658</f>
- <g>https://pear.php.net/get/Text_Wiki-0.10.4.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.10.4</g>
  <x xlink:href="package.0.10.4.xml"/>
 </r>

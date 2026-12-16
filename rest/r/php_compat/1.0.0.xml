@@ -51,6 +51,6 @@ Functions:
 
 Fixed behaviour of stripos/strripos - searches for whole needle (PHP5 behaviour).</n>
  <f>14037</f>
- <g>https://pear.php.net/get/PHP_Compat-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

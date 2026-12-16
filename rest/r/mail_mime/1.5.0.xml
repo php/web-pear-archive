@@ -23,6 +23,6 @@ Starting with version 1.4.0, it also allows non US-ASCII chars in filenames, sub
  <da>2007-06-17 17:27:43</da>
  <n>Split off Mail_MimeDecode</n>
  <f>21998</f>
- <g>https://pear.php.net/get/Mail_Mime-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

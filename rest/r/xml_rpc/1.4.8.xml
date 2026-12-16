@@ -17,6 +17,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
  <da>2006-04-16 11:41:03</da>
  <n>* Characters other than alpha-numeric, punctuation, SP, TAB, LF and CR break the XML parser, encode value via Base 64.  Bug 7376.</n>
  <f>30376</f>
- <g>https://pear.php.net/get/XML_RPC-1.4.8.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.4.8</g>
  <x xlink:href="package.1.4.8.xml"/>
 </r>

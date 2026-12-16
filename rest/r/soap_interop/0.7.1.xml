@@ -17,6 +17,6 @@ Supports Round 2 and Round 3 tests.
  <da>2002-12-02 00:39:00</da>
  <n>Minor fixes to make interop suite run without modifications.</n>
  <f>30019</f>
- <g>https://pear.php.net/get/SOAP_Interop-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/SOAP_Interop-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

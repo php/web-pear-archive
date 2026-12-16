@@ -16,6 +16,6 @@
  <n>- Fix #20496: discover() call misses $url parameter
 - Fix #20497: Encoded entities not decoded during discovery</n>
  <f>8115</f>
- <g>https://pear.php.net/get/Services_oEmbed-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_oEmbed-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

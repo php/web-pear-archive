@@ -29,6 +29,6 @@
 * Implement Feature #10322: Explain allowed chars in patch name [mj]
 * Implement Feature #10329: add &quot;resend account confirmation&quot; link for unconfirmed account bugs [cellog]</n>
  <f>895029</f>
- <g>https://pear.php.net/get/pearweb-1.10.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.10.1</g>
  <x xlink:href="package.1.10.1.xml"/>
 </r>

@@ -29,6 +29,6 @@ Features:
 - Fix bug #14676: Security issue due to seeding random number generator [cweiske]
 - Fix example</n>
  <f>7837</f>
- <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.10.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.10</g>
  <x xlink:href="package.1.0.10.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <da>2006-05-11 04:23:55</da>
  <n>+ Added renderDotFile() method that renders an existing DOT file.</n>
  <f>4843</f>
- <g>https://pear.php.net/get/Image_GraphViz-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Image_GraphViz-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

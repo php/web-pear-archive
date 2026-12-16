@@ -28,6 +28,6 @@ from either structure to another (from XML into DB).
  <da>2002-10-28 18:29:00</da>
  <n>- bugfix in getAllChildren[Ids], before it only worked for one level below</n>
  <f>35545</f>
- <g>https://pear.php.net/get/Tree-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

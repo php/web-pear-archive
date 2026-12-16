@@ -31,6 +31,6 @@ Bugfixes:
 * implemented conditionally unclosed empty tags for HTML compliance
 * fixed logic for doctype parsing</n>
  <f>9963</f>
- <g>https://pear.php.net/get/HTML_Page-2.0.0b3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Page-2.0.0b3</g>
  <x xlink:href="package.2.0.0b3.xml"/>
 </r>

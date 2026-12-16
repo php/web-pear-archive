@@ -27,6 +27,6 @@
                           This release should work quite fine, since it has been extensively debugged. But since I plan to make some
                           more improvements I can not promise a 100% stable API. The API should be fixed for about 95% now.</n>
  <f>12371</f>
- <g>https://pear.php.net/get/Image_Text-0.4.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

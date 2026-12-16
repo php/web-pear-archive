@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
 * Corrected soft line breaks handling to be RFC compliant [ixs]
 * Corrected line breaks for lines ending in dots and length more than 74 [ixs]</n>
  <f>40520</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.10.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.10</g>
  <x xlink:href="package.1.10.10.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2013-09-20 11:34:26</da>
  <n>Fix bug #20018 - nonstandard ports no longer ignored</n>
  <f>9350</f>
- <g>https://pear.php.net/get/Services_Libravatar-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Libravatar-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

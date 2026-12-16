@@ -35,6 +35,6 @@ usable API and are properly documented.
     o Added windGust to current weather array
     o Fixed typo in forecast array-key</n>
  <f>29205</f>
- <g>https://pear.php.net/get/Services_Weather-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

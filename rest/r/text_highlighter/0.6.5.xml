@@ -31,6 +31,6 @@ a new class.
  <n>- added Java highlighter
 - added &quot;ifdef&quot; and &quot;ifndef&quot; attributes to &lt;keywords&gt; tag. See README for details</n>
  <f>118481</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.5.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.5</g>
  <x xlink:href="package.0.6.5.xml"/>
 </r>

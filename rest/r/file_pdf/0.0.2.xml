@@ -21,6 +21,6 @@
 * Fixed typo in link() (Bug 1737).
 * Fixed save() method to actually save the whole document (Bug 1768).</n>
  <f>26390</f>
- <g>https://pear.php.net/get/File_PDF-0.0.2.tgz</g>
+ <g>https://pear.php.net/get/File_PDF-0.0.2</g>
  <x xlink:href="package.0.0.2.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2009-08-10 12:23:21</da>
  <n>* Fix Bug #16423: Path to php binary should not be hardcoded</n>
  <f>37874</f>
- <g>https://pear.php.net/get/Date_Holidays-0.21.4.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.21.4</g>
  <x xlink:href="package.0.21.4.xml"/>
 </r>

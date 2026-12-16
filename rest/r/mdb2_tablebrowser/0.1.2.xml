@@ -29,6 +29,6 @@ Bug #16560 Error message while creating the table browser
 Bug #16616  	Superfluous whitespace in MDB2/TableBrowser/Single.php
 Bug #16713  	space after file end</n>
  <f>14334</f>
- <g>https://pear.php.net/get/MDB2_TableBrowser-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2_TableBrowser-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

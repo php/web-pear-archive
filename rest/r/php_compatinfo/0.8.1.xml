@@ -23,6 +23,6 @@ which shows which functions require which version and CLI output script
 * Made it possible to use -f=FILE, -fFILE and -f FILE, same with -d in CLI script
 * Added whitespace after the CLI help output</n>
  <f>95733</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

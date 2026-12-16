@@ -26,6 +26,6 @@ isExpired(), isIdled() and others.
 - added container for MDB and MDB2 (thanks to Lorenzo Alberton)
 - added example for container usage</n>
  <f>10030</f>
- <g>https://pear.php.net/get/HTTP_Session-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

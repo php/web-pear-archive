@@ -32,6 +32,6 @@ XML_Unserializer:
 - fixed bug #5187: decode function should decode cdata instead of the element name
 - implemented request #3700: Treatment of whitespace can be influenced via an option</n>
  <f>21758</f>
- <g>https://pear.php.net/get/XML_Serializer-0.17.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.17.0</g>
  <x xlink:href="package.0.17.0.xml"/>
 </r>

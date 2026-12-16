@@ -22,6 +22,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 NB: We recommend that users of Pager &lt; 2.3.0 immediately upgrade the package,
 otherwise they might be susceptible to XSS attacks</n>
  <f>25072</f>
- <g>https://pear.php.net/get/Pager-2.3.3.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.3.3</g>
  <x xlink:href="package.2.3.3.xml"/>
 </r>

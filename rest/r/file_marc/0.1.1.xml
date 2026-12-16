@@ -26,6 +26,6 @@
   records to MARCXML format
 * Add File_MARCXML class for reading MARCXML records</n>
  <f>36530</f>
- <g>https://pear.php.net/get/File_MARC-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

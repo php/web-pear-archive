@@ -15,6 +15,6 @@
  <da>2009-01-27 13:05:54</da>
  <n>* Fixed curl timeout. Switched from Connection timeout to global request timeout.</n>
  <f>81417</f>
- <g>https://pear.php.net/get/Services_Facebook-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

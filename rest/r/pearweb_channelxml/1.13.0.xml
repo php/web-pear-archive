@@ -17,6 +17,6 @@
 - fix de mirror, make it use SSL to work
 - now handles the DTD for PEAR</n>
  <f>11179</f>
- <g>https://pear.php.net/get/pearweb_channelxml-1.13.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_channelxml-1.13.0</g>
  <x xlink:href="package.1.13.0.xml"/>
 </r>

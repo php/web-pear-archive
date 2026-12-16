@@ -33,6 +33,6 @@ Changed
  * Test suite now runs on Github Actions rather than on Travis
  * Updated Public Suffix List</n>
  <f>126988</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.5.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.5.0</g>
  <x xlink:href="package.2.5.0.xml"/>
 </r>

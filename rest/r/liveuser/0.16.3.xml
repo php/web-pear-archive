@@ -54,6 +54,6 @@
 - disconnect on logout() (bug #4928)
 - fixed bugs in storageFactory()</n>
  <f>70829</f>
- <g>https://pear.php.net/get/LiveUser-0.16.3.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.3</g>
  <x xlink:href="package.0.16.3.xml"/>
 </r>

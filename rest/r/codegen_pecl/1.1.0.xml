@@ -27,6 +27,6 @@ PECL extension.</d>
   types due to autoconf version conflicts
 - varargs support</n>
  <f>91997</f>
- <g>https://pear.php.net/get/CodeGen_PECL-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_PECL-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

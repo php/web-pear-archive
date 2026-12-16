@@ -22,6 +22,6 @@ be created with these objects.
 added XML_XUL::loadFile(),
 added XML_XUL_Parser class</n>
  <f>27311</f>
- <g>https://pear.php.net/get/XML_XUL-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/XML_XUL-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

@@ -21,6 +21,6 @@ interface for handling CSV files.
 - Code cleanup (vastly)
 + Implemented Request #1542 (File::relativePath(), File::realPath())</n>
  <f>11169</f>
- <g>https://pear.php.net/get/File-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/File-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

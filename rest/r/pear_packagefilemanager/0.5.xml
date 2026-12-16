@@ -32,6 +32,6 @@ Features include
 - Fixed bug in type=&quot;php&quot; dependency generation,
 - Fixed bug if the package.xml doesn't yet exist</n>
  <f>68436</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-0.5.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

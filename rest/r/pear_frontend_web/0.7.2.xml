@@ -25,6 +25,6 @@ This frontend's most valuable features are:
 + Bug #11487 recursive errors
 + Bug #12403 Incorrect path search for config.conf file</n>
  <f>52876</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

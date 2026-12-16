@@ -19,6 +19,6 @@ Added samples of feeds in farsi and japanese, with test cases
 Reworked xml:base support - now applies to all appropriate atom text constructs
 Reworked atom text construct handling to obey 'type' attribute</n>
  <f>33191</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-0.2.5alpha.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-0.2.5alpha</g>
  <x xlink:href="package.0.2.5alpha.xml"/>
 </r>

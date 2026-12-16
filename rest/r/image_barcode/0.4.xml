@@ -16,6 +16,6 @@
  <da>2003-01-21 12:05:00</da>
  <n>Added ean13 barcode type by Didier FOURNOUT (didier.fournout@nyc.fr)</n>
  <f>5070</f>
- <g>https://pear.php.net/get/Image_Barcode-0.4.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

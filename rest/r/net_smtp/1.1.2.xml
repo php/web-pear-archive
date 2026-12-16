@@ -16,6 +16,6 @@
  <da>2003-02-18 02:24:00</da>
  <n>- Correctly handle the case where the server's ESMTP response includes a SIZE keyword with no specific value.</n>
  <f>5345</f>
- <g>https://pear.php.net/get/Net_SMTP-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

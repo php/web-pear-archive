@@ -20,6 +20,6 @@
 * Authorize.net driver update.
 * Don't validate zip codes for non-US countries.</n>
  <f>20570</f>
- <g>https://pear.php.net/get/Payment_Process-0.5.7.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process-0.5.7</g>
  <x xlink:href="package.0.5.7.xml"/>
 </r>

@@ -28,6 +28,6 @@ PHP_UML:
  <da>2009-08-27 18:07:06</da>
  <n>* bug fixes (curlies inside string constants, setMatchPatterns and setIgnorePatterns)</n>
  <f>1000415</f>
- <g>https://pear.php.net/get/PHP_UML-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

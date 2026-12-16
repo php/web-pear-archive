@@ -42,6 +42,6 @@ new features still need a bit more tweaking.
 - an emty default tag now implies NULL for nullable columns and an empty string
   for NOT NULL columns</n>
  <f>29739</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

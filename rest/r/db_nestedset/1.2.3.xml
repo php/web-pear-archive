@@ -29,6 +29,6 @@ o It also features caching of SQL queries using PEAR::Cache
  <n>o Fixes a typo in _addSQL()
   Thanks to Rense Klinkenberg for sending patch</n>
  <f>23869</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

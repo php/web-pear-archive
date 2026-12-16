@@ -39,6 +39,6 @@
  <n>* PR #114: unsupported protocol - use --force to continue
 * PR #117: Add $this operator to _determineIfPowerpc calls</n>
  <f>293384</f>
- <g>https://pear.php.net/get/PEAR-1.10.13.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.13</g>
  <x xlink:href="package.1.10.13.xml"/>
 </r>

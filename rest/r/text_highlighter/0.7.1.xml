@@ -31,6 +31,6 @@ a new class.</d>
 - fixed bug #12284 (hex numbers not recognized in JS)
 - fixed bug #12085 (comments not recognized in CSS)</n>
  <f>137135</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

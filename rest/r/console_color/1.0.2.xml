@@ -17,6 +17,6 @@ control codes. print Console_Color::convert(&quot;%rHello World!%n&quot;); would
  <da>2007-01-26 17:26:48</da>
  <n>License file, MIT license</n>
  <f>4727</f>
- <g>https://pear.php.net/get/Console_Color-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Console_Color-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

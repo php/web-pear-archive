@@ -27,6 +27,6 @@
  <n>* Fix Bug #10644: Add patch when creating bug fails [cellog]
 * Fix Bug #10658: Error when removing all bugs from a roadmap [davidc]</n>
  <f>934805</f>
- <g>https://pear.php.net/get/pearweb-1.12.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.12.1</g>
  <x xlink:href="package.1.12.1.xml"/>
 </r>

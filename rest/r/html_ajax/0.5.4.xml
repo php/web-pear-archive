@@ -17,6 +17,6 @@
 * Fix for bug #13113 - Opera, JavaScript and XMLSerializer
 * Add a newline at the end of packed files</n>
  <f>203638</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.5.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.5.4</g>
  <x xlink:href="package.0.5.4.xml"/>
 </r>

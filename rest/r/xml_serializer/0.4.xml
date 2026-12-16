@@ -25,6 +25,6 @@ uses XML_Util to validate tagname
 serializer does not break on resources anymore
 added support for __sleep() and __wakeup()</n>
  <f>6532</f>
- <g>https://pear.php.net/get/XML_Serializer-0.4.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

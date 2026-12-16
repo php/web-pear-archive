@@ -21,6 +21,6 @@ Doc Bug #7655 Suggested Adjustments to Documentation
 Bug #7784 Auth::start() changes session id
 Bug #16742 Please move tests/ to docs/</n>
  <f>8579</f>
- <g>https://pear.php.net/get/Auth_HTTP-2.1.7.tgz</g>
+ <g>https://pear.php.net/get/Auth_HTTP-2.1.7</g>
  <x xlink:href="package.2.1.7.xml"/>
 </r>

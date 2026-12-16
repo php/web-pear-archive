@@ -23,6 +23,6 @@ isExpired(), isIdled() and others.</d>
 - added unit tests (PHP5)
 - CS fixes</n>
  <f>15343</f>
- <g>https://pear.php.net/get/HTTP_Session-0.5.6.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.5.6</g>
  <x xlink:href="package.0.5.6.xml"/>
 </r>

@@ -42,6 +42,6 @@ Both:
 * added option: overrideOptions that allows you to reset to defaults for one call of serialize or unserialize,
 * added some very small docs to defaultOptions arrays</n>
  <f>11669</f>
- <g>https://pear.php.net/get/XML_Serializer-0.8.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.8</g>
  <x xlink:href="package.0.8.xml"/>
 </r>

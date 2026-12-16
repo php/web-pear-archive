@@ -18,6 +18,6 @@
 - the new $Params parameters added allowing to control the parameter in the stroing prefix and postfix: ParameterPrefix and ParameterPostfix
 - added support class that allows to retrieve the UTF8 strings - TranslationUTF8</n>
  <f>10294</f>
- <g>https://pear.php.net/get/Translation-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/Translation-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

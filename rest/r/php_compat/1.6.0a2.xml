@@ -29,6 +29,6 @@
 * Implement Feature #13400: php_ini_loaded_file() [aidan]
 * Implement Feature #14687: htmlspecialchars missing 4th parameter [aidan]</n>
  <f>65576</f>
- <g>https://pear.php.net/get/PHP_Compat-1.6.0a2.tgz</g>
+ <g>https://pear.php.net/get/PHP_Compat-1.6.0a2</g>
  <x xlink:href="package.1.6.0a2.xml"/>
 </r>

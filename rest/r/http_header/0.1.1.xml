@@ -19,6 +19,6 @@ provided that handle special cases (i.e. HTTP_Header_Cache).
  <n>- added redirect, which takes care of additional GET vars too
 - added all HTTP1.1 code (thanks to Patrick O'Lone)</n>
  <f>5485</f>
- <g>https://pear.php.net/get/HTTP_Header-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

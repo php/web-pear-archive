@@ -31,6 +31,6 @@ BC break: clone() renamed to makeClone()
 Bug #15059 Parse error: syntax error, unexpected T_CLONE, expecting T_STRING
 Bug #885  	PEAR QA: improvement for get_class()-usage</n>
  <f>58961</f>
- <g>https://pear.php.net/get/Math_Quaternion-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Quaternion-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

@@ -21,6 +21,6 @@
 - new method getACLRights() to list the Rights any user has over a mailbox without been administrator (this is relative to the user's INBOX)
 - added a 3rd parameter to getMailboxes() to return an array with mailboxnames and mailbox attributes instead of an array of names</n>
  <f>25435</f>
- <g>https://pear.php.net/get/Net_IMAP-0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

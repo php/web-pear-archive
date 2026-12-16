@@ -27,6 +27,6 @@
  <da>2009-09-09 17:44:15</da>
  <n>Fixed Bug #16585 - Fix correct mime type for encode() - note use encodeUnsafe() to prevent headers being sent.</n>
  <f>8427</f>
- <g>https://pear.php.net/get/Services_JSON-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Services_JSON-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

@@ -21,6 +21,6 @@ Version 1.0.3 is functionally equivalent to 1.0.2 but with an updated package.xm
 * Add compatible tag for PEAR 1.5.0RC3-1.9.0 [saltybeagle]
 * Update package.xml</n>
  <f>30191</f>
- <g>https://pear.php.net/get/Structures_Graph-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_Graph-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

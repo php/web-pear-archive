@@ -18,6 +18,6 @@
 * Fixed bug where wrong 'Content-Length' header was sent if download gets gzipped
 * Suppress warning if sessions are used and download gets gzipped</n>
  <f>5721</f>
- <g>https://pear.php.net/get/HTTP_Download-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

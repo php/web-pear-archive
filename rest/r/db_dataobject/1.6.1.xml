@@ -24,6 +24,6 @@
 
 * fixed count() breaks when countWhat used.</n>
  <f>42691</f>
- <g>https://pear.php.net/get/DB_DataObject-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

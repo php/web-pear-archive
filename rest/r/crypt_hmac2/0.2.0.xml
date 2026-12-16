@@ -20,6 +20,6 @@ implemented MD5 and SHA1.</d>
 * Updated tests location inside directory hierarchy for easier running
 * Incorporates all proposal comments or conditional notes</n>
  <f>7402</f>
- <g>https://pear.php.net/get/Crypt_HMAC2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_HMAC2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

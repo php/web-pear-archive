@@ -19,6 +19,6 @@ It extends the existing functionality by providing a comprehensive solution for 
  <n>Initial (but fully functional) alpha  release. Check the extensive documentation and examples 
 (see End-user Documentation) for a quick start. This package requires PHP 5.</n>
  <f>14553</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

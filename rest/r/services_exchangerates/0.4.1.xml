@@ -19,6 +19,6 @@ supported depends on the exchange rate feed used).
  <da>2003-09-13 14:50:00</da>
  <n>* Fixed documentation install path</n>
  <f>8978</f>
- <g>https://pear.php.net/get/Services_ExchangeRates-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Services_ExchangeRates-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

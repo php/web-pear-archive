@@ -20,6 +20,6 @@ Don't use with PHP's on-the-fly output compression, because files may be sent co
  <n>* Fixed a minor typo
 * Removed the reference from HTTP_Download::setResource(&amp;$handle)</n>
  <f>5224</f>
- <g>https://pear.php.net/get/HTTP_Download-0.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

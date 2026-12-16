@@ -48,6 +48,6 @@ to false.
 open todo items:
 - enable use of read() for LOBs to read a LOB in chunks</n>
  <f>25665</f>
- <g>https://pear.php.net/get/MDB2_Driver_oci8-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_oci8-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

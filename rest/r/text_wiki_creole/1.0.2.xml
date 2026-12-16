@@ -16,6 +16,6 @@
  <n>QA Release
 Bug #15717 	Header shouldn't need a following empty line</n>
  <f>19795</f>
- <g>https://pear.php.net/get/Text_Wiki_Creole-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki_Creole-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

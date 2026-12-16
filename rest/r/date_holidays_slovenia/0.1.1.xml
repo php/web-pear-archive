@@ -15,6 +15,6 @@
  <da>2008-08-23 08:44:01</da>
  <n>Slight changes to testsuite so it works when installed rather than in developers environment.</n>
  <f>3490</f>
- <g>https://pear.php.net/get/Date_Holidays_Slovenia-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays_Slovenia-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

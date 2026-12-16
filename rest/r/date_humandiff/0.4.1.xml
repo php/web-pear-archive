@@ -17,6 +17,6 @@ A time difference of 65 seconds gets converted to &quot;a minute ago&quot;.</d>
  <da>2013-11-04 13:44:06</da>
  <n>- Make package.xml validate against xsd</n>
  <f>7146</f>
- <g>https://pear.php.net/get/Date_HumanDiff-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Date_HumanDiff-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

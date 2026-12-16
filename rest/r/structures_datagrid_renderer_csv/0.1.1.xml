@@ -16,6 +16,6 @@
  <n>- Bugfix: the delimiter is not append anymore to the last column (this delimiter
 wrongly indicated an additional column)</n>
  <f>2991</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -47,6 +47,6 @@ DB is compatible with PHP 5 and PHP 7.</d>
  <da>2015-11-23 15:25:01</da>
  <n>* Eliminate &quot;Redefining already defined constructor&quot;</n>
  <f>132112</f>
- <g>https://pear.php.net/get/DB-1.9.1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.9.1</g>
  <x xlink:href="package.1.9.1.xml"/>
 </r>

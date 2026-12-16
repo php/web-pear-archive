@@ -32,6 +32,6 @@
 * Moved download code into its own class
 * Fully unit tested the installer, packager, downloader, and PEAR_Common</n>
  <f>88846</f>
- <g>https://pear.php.net/get/PEAR-1.3b5.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.3b5</g>
  <x xlink:href="package.1.3b5.xml"/>
 </r>

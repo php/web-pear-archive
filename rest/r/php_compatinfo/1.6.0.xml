@@ -36,6 +36,6 @@ which shows which functions require which version and CLI output script</d>
 its now part of PEAR manual
 - API is near 95% unit tested with PHPUnit 3.x (see main suite: tests/AllTests.php)</n>
  <f>96079</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

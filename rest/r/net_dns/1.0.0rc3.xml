@@ -20,6 +20,6 @@ Creates an object hierarchy from a DNS server response, which allows you to view
   array with configuration values for the
   Net_DNS_Resolver() class</n>
  <f>26775</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.0rc3.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.0rc3</g>
  <x xlink:href="package.1.0.0rc3.xml"/>
 </r>

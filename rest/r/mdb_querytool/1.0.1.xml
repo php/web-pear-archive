@@ -31,6 +31,6 @@ written by Wolfram Kriesing and Paolo Panto (vision:produktion, wk@visionp.de).
 - fixed pass-by-reference error with PHP 5.1 (thanks to Dmitry Shirokov)
 - added new tests</n>
  <f>40068</f>
- <g>https://pear.php.net/get/MDB_QueryTool-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/MDB_QueryTool-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

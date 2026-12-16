@@ -18,6 +18,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
  <n>* Add include_once for PEAR if need to load xml extension.  Bug 7358.
 * Add dependency for xml extension in package file.  Bug 7358.</n>
  <f>30280</f>
- <g>https://pear.php.net/get/XML_RPC-1.4.7.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.4.7</g>
  <x xlink:href="package.1.4.7.xml"/>
 </r>

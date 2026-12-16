@@ -48,6 +48,6 @@ language code if required (i.e. a compiled index.tpl which is saved for english 
 * fix some windows issues
 * various smaller bugfixes</n>
  <f>55178</f>
- <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.4</g>
  <x xlink:href="package.1.7.4.xml"/>
 </r>

@@ -19,6 +19,6 @@ Fixed dir structure
 Bug #2787 getMedia method typo
 Bug #3084 	getDocData('copyright') returns null</n>
  <f>7635</f>
- <g>https://pear.php.net/get/XML_NITF-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/XML_NITF-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

@@ -28,6 +28,6 @@ Req #14989 Improve PHPCS results - firman
 Bug #15257 Fatal error: Call to undefined method
 Math_Numerical_RootFinding_Bisection::get - firman</n>
  <f>12303</f>
- <g>https://pear.php.net/get/Math_Numerical_RootFinding-1.1.0a2.tgz</g>
+ <g>https://pear.php.net/get/Math_Numerical_RootFinding-1.1.0a2</g>
  <x xlink:href="package.1.1.0a2.xml"/>
 </r>

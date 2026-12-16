@@ -32,6 +32,6 @@
 - mysql_insert_id() breaks if the prepared statement that was executed to
   generate the ID is deallocated before (Bug #8051)</n>
  <f>25948</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

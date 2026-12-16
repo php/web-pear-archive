@@ -49,6 +49,6 @@ Known bugs to be fixed in version 1.7.2:
  - Bug #13031 	PEAR fails to authenticate when doing upgrade-all on non-default channel
  - Bug #13033 	Signature to PEAR_REST_XX::listAll() changes between REST1.0 and 1.1</n>
  <f>302377</f>
- <g>https://pear.php.net/get/PEAR-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

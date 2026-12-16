@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Fix different boundary in headers and body when using headers() after get() [alec]
 * Removed phail.php script [alec]</n>
  <f>38355</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.6.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.6</g>
  <x xlink:href="package.1.10.6.xml"/>
 </r>

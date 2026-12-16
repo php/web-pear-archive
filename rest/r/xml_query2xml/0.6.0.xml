@@ -46,6 +46,6 @@ Minor changes:
   while(list($key, $value) = each($array))
 - now comes with 168 unit tests</n>
  <f>72638</f>
- <g>https://pear.php.net/get/XML_Query2XML-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

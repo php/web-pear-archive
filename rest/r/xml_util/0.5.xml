@@ -17,6 +17,6 @@
  <n>added support for multiline attributes in attributesToString(), createTag*() and createStartElement (requested by Yavor Shahpasov for XML_Serializer),
 added createComment</n>
  <f>6406</f>
- <g>https://pear.php.net/get/XML_Util-0.5.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-0.5</g>
  <x xlink:href="package.0.5.xml"/>
 </r>

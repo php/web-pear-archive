@@ -17,6 +17,6 @@
  <da>2006-08-13 18:33:38</da>
  <n>- bugfix for Date_Holidays::factoryISO3166(), which did return null instead of a PEAR_Error on failure (luckec)</n>
  <f>54899</f>
- <g>https://pear.php.net/get/Date_Holidays-0.16.1.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.16.1</g>
  <x xlink:href="package.0.16.1.xml"/>
 </r>

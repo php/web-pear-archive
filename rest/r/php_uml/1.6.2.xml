@@ -30,6 +30,6 @@ PHP_UML:
  <n>* fixed bug in the folder tree traversal
 * removed a useless html header in 'htmlnew' export causing a bug with recent xsltproc impl</n>
  <f>519030</f>
- <g>https://pear.php.net/get/PHP_UML-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

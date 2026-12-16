@@ -25,6 +25,6 @@ language negotiation or HTTP redirection.</d>
 * Bump to package.xml v2.0
 * Added failover JavaScript for redirect()</n>
  <f>8635</f>
- <g>https://pear.php.net/get/HTTP-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

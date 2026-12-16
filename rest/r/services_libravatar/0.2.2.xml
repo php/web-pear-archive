@@ -15,6 +15,6 @@
  <da>2012-09-20 13:48:47</da>
  <n>Catch invalid email addresses</n>
  <f>9286</f>
- <g>https://pear.php.net/get/Services_Libravatar-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Libravatar-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

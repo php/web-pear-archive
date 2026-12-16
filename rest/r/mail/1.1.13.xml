@@ -18,6 +18,6 @@
  <n>- Fix _sanitizeHeaders() so that it doesn't eat multiline headers. (Bug 8688, Bug 8699)
 - The sendmail backend now correctly writes a blank line between the headers and body text. (Bug 8543)</n>
  <f>17527</f>
- <g>https://pear.php.net/get/Mail-1.1.13.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.13</g>
  <x xlink:href="package.1.1.13.xml"/>
 </r>

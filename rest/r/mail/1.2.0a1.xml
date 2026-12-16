@@ -16,6 +16,6 @@
  <n>- Add addServiceExtensionParameter() to the SMTP driver (slusarz@curecanti.org, Bug #13764).
 - Add a method to obtain the Net_SMTP object from the SMTP driver (slusarz@curecanti.org, Bug #13766).</n>
  <f>20743</f>
- <g>https://pear.php.net/get/Mail-1.2.0a1.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.2.0a1</g>
  <x xlink:href="package.1.2.0a1.xml"/>
 </r>

@@ -17,6 +17,6 @@ control codes. $console = new Console_Color2(); print $console-&gt;convert(&quot
  <da>2011-12-18 09:29:12</da>
  <n>PHP5 syntax</n>
  <f>5143</f>
- <g>https://pear.php.net/get/Console_Color2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Console_Color2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

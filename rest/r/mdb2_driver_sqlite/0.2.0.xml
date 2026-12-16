@@ -50,6 +50,6 @@ open todo items:
   value when no existing data was replaced
 - the testnow and testsubstring tests fail</n>
  <f>17334</f>
- <g>https://pear.php.net/get/MDB2_Driver_sqlite-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_sqlite-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

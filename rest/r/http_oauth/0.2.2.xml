@@ -15,6 +15,6 @@
  <da>2010-12-29 21:17:31</da>
  <n>* Fixed #18162.  Added optional Cache_Lite dependency for new storage support</n>
  <f>54105</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

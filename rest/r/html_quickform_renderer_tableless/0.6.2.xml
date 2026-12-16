@@ -18,6 +18,6 @@
  <n>QA release
 - Bug #15402: &quot;id&quot; attribute missing on groups</n>
  <f>7054</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

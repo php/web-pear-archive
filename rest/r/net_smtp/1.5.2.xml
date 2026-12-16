@@ -16,6 +16,6 @@
  <n>- Avoid requesting immediate socket timeouts. (Bug 18335)
 - Added support for passing additional socket options. (Request 18418)</n>
  <f>12626</f>
- <g>https://pear.php.net/get/Net_SMTP-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

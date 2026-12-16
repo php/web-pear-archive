@@ -22,6 +22,6 @@ Bug #16467 Unit tests are broken - ashnazg
 
 Bug #17725 Patch Avoid deprecated eregi functions - olleolleolle</n>
  <f>16947</f>
- <g>https://pear.php.net/get/XML_Parser-1.3.3.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.3.3</g>
  <x xlink:href="package.1.3.3.xml"/>
 </r>

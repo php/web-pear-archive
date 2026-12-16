@@ -23,6 +23,6 @@ PEAR_PackageUpdate_Web is a HTML web front end for PPU.</d>
 
 PPU and its frontend have a website: please visit http://pear.laurent-laville.org/PEAR_PackageUpdate</n>
  <f>10054</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

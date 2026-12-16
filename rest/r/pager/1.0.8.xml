@@ -21,6 +21,6 @@ to it.
  <n>- Minor patch for script_name vs php_self (not included in v.1.0.7)
 - Prevent URL modification</n>
  <f>4880</f>
- <g>https://pear.php.net/get/Pager-1.0.8.tgz</g>
+ <g>https://pear.php.net/get/Pager-1.0.8</g>
  <x xlink:href="package.1.0.8.xml"/>
 </r>

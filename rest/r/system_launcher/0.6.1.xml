@@ -15,6 +15,6 @@
  <da>2013-01-02 21:33:45</da>
  <n>- Bugfix release fixing security flaw found by ulfharn https://github.com/pear/System_Launcher/issues/1.</n>
  <f>6436</f>
- <g>https://pear.php.net/get/System_Launcher-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/System_Launcher-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

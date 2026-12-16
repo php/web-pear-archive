@@ -28,6 +28,6 @@
 - Fixed shell error appearing on some systems when trying to find executable paths
 - Includes all changes from the 2.7.0 release</n>
  <f>503120</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.0.0RC1</g>
  <x xlink:href="package.3.0.0RC1.xml"/>
 </r>

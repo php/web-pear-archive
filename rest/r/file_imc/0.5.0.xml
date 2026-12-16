@@ -19,6 +19,6 @@ is the use of a factory pattern.  Again, see the examples.</d>
  <da>2012-08-15 14:41:16</da>
  <n>* various bug fixes and improvements by Brad Kent: https://github.com/pear/File_IMC/pull/5</n>
  <f>32082</f>
- <g>https://pear.php.net/get/File_IMC-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/File_IMC-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

@@ -19,6 +19,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <da>2019-12-04 07:13:46</da>
  <n>* Implement Feature #23861: Add option to disallow symlinks [mrook]</n>
  <f>21343</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.9.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.9</g>
  <x xlink:href="package.1.4.9.xml"/>
 </r>

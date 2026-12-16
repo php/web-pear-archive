@@ -18,6 +18,6 @@
  <n>* Added use of pear Cache::Function
                 * Added additional use of localizer API (see READ me for URL)</n>
  <f>6345</f>
- <g>https://pear.php.net/get/Net_Geo-1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Geo-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

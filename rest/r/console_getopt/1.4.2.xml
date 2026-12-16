@@ -16,6 +16,6 @@ short and long options.</d>
  <da>2019-03-18 08:52:28</da>
  <n>* Remove use of each(), which is removed in PHP 8</n>
  <f>5736</f>
- <g>https://pear.php.net/get/Console_Getopt-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

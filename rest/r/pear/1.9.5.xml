@@ -55,6 +55,6 @@ Bug fixes in 1.9.5.dev1:
 * Fix bug: let pear run-tests fail when there are failed tests [cweiske]
 * Prepare a test for bug #18056 / bug #18834 [avb]</n>
  <f>290006</f>
- <g>https://pear.php.net/get/PEAR-1.9.5.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.9.5</g>
  <x xlink:href="package.1.9.5.xml"/>
 </r>

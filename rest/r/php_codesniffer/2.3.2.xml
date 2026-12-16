@@ -21,6 +21,6 @@
 - Fixed bug #569 : Generic ScopeIndentSniff throws PHP notices in JS files
 - Fixed bug #570 : Phar class fatals in PHP less than 5.3</n>
  <f>467423</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.2</g>
  <x xlink:href="package.2.3.2.xml"/>
 </r>

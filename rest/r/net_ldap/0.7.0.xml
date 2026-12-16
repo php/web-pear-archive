@@ -32,6 +32,6 @@ The main changes are:
 
 Please note also that Net_LDAPs configuration changed slightly. Please see $_config in LDAP.php for the new parameters.</n>
  <f>33484</f>
- <g>https://pear.php.net/get/Net_LDAP-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

@@ -38,6 +38,6 @@
 * Minimum required PHP version is 7.1 (needed for nullable types)
 * Psalm version 6 is used for static analysis, fixed new-found issues</n>
  <f>176900</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.4.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.4.0</g>
  <x xlink:href="package.2.4.0.xml"/>
 </r>

@@ -43,6 +43,6 @@ the login data:
 * Fixed Bug #6808: Whenever Auth_Container_DB attempts to change the database 
   make sure the connection/DB object exists and is correct before attempting to</n>
  <f>37874</f>
- <g>https://pear.php.net/get/Auth-1.3.0r5.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.3.0r5</g>
  <x xlink:href="package.1.3.0r5.xml"/>
 </r>

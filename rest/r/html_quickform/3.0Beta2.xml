@@ -53,6 +53,6 @@ Features:
 - Added Spanish translation for date element (The PhP_KiD)
 - Added a setValue() method to static element (Jon Wood)</n>
  <f>60670</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.0Beta2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.0Beta2</g>
  <x xlink:href="package.3.0Beta2.xml"/>
 </r>

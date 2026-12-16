@@ -17,6 +17,6 @@
  <n>- Going beta (features not documented in the manual should still be considered experiemental)
 - Added the 'distributions' parameter to getNewGroups() and cmdNewGroups()</n>
  <f>25135</f>
- <g>https://pear.php.net/get/Net_NNTP-0.11.3.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-0.11.3</g>
  <x xlink:href="package.0.11.3.xml"/>
 </r>

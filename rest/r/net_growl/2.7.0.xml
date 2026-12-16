@@ -25,6 +25,6 @@ from your PHP application through network communication using UDP.</d>
 Bug fixes:
 - none</n>
  <f>686857</f>
- <g>https://pear.php.net/get/Net_Growl-2.7.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Growl-2.7.0</g>
  <x xlink:href="package.2.7.0.xml"/>
 </r>

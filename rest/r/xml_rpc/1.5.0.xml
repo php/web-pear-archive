@@ -19,6 +19,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
 
 The primary change from 1.4.8 is improved multi-byte support.  See the change log for complete information.</n>
  <f>31619</f>
- <g>https://pear.php.net/get/XML_RPC-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

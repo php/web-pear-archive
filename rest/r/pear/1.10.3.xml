@@ -38,6 +38,6 @@
  <da>2017-02-28 11:25:36</da>
  <n>* Bug #21188: Class 'PEAR_Proxy' not found</n>
  <f>291095</f>
- <g>https://pear.php.net/get/PEAR-1.10.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.3</g>
  <x xlink:href="package.1.10.3.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>- text/javascript for all &lt;script&gt; [clockwerx]
 - fix E_NOTICES [clockwerx]</n>
  <f>5220</f>
- <g>https://pear.php.net/get/pearweb_qa-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_qa-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

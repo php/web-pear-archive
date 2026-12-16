@@ -69,6 +69,6 @@ rather than only seeing them in the project root.
 * Req #12236: Allow RIC files in all directory [ashnazg|yunosh]
 * Req #19242: Allow images in tutorials [ashnazg|lapistano]</n>
  <f>1533985</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.5.0a1.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.5.0a1</g>
  <x xlink:href="package.1.5.0a1.xml"/>
 </r>

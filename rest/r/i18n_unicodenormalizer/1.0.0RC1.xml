@@ -23,6 +23,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
 * Testing with PHPUnit
 * Various fixes and enhancements</n>
  <f>2152450</f>
- <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/I18N_UnicodeNormalizer-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

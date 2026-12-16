@@ -25,6 +25,6 @@ Bug #16050 URL generation problem with query parameters - kguest
 
 Bug #17271 small tweaks required to get unit tests working w phpunit3 - kguest</n>
  <f>14005</f>
- <g>https://pear.php.net/get/Net_URL_Mapper-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Net_URL_Mapper-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

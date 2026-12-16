@@ -16,6 +16,6 @@
  <da>2006-09-18 01:30:45</da>
  <n>- Fixed .bat file for situation where php.ini cannot be found so include_path is not set</n>
  <f>51376</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-0.0.5.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-0.0.5</g>
  <x xlink:href="package.0.0.5.xml"/>
 </r>

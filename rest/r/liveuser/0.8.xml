@@ -61,6 +61,6 @@ and see the examples.
 - note: the Admin/Perm/DB_Medium and DB_Complex along with
   Admin/Auth/DB should be the most up-to-date</n>
  <f>103943</f>
- <g>https://pear.php.net/get/LiveUser-0.8.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.8</g>
  <x xlink:href="package.0.8.xml"/>
 </r>

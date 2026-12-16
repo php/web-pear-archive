@@ -32,6 +32,6 @@ Features include
  <da>2010-02-03 23:21:18</da>
  <n>Fix bug #16535: Mistyped variable name in usergeneratordir code [cweiske]</n>
  <f>38127</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

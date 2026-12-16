@@ -16,6 +16,6 @@
  <da>2004-03-23 15:28:07</da>
  <n>* Fix the DPI Processor's Result class, which was returning an error even when the transaction was approved.</n>
  <f>19514</f>
- <g>https://pear.php.net/get/Payment_Process-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Payment_Process-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

@@ -41,6 +41,6 @@ $ pear install Math_Matrix
 Included explicitely the optional dependency on the PHPUnit package version
 0.6.2 or older, as current versions of that package need PHP5.</n>
  <f>14485</f>
- <g>https://pear.php.net/get/Math_Matrix-0.8.5.tgz</g>
+ <g>https://pear.php.net/get/Math_Matrix-0.8.5</g>
  <x xlink:href="package.0.8.5.xml"/>
 </r>

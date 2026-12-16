@@ -18,6 +18,6 @@
 
  * Updated db_exists() to handle more driver types</n>
  <f>12469</f>
- <g>https://pear.php.net/get/DBA-1.0.tgz</g>
+ <g>https://pear.php.net/get/DBA-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

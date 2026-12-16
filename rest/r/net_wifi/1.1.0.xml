@@ -19,6 +19,6 @@
  <da>2009-10-20 21:55:52</da>
  <n>- Fix bug #16677: unknown information should be output to stderr or via Log package</n>
  <f>12061</f>
- <g>https://pear.php.net/get/Net_Wifi-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Wifi-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

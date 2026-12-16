@@ -26,6 +26,6 @@ It is highly configurable and can be easily extended.</d>
 Bug #23791  Undefined offset: 2 in /usr/share/php/Text/Wiki.php
 GitHub #3   Fix recursive call to constructor [rjsmelo]</n>
  <f>89906</f>
- <g>https://pear.php.net/get/Text_Wiki-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

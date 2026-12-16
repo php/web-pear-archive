@@ -34,6 +34,6 @@
 - Comment sniff errors about incorrect tag orders are now more descriptive (feature request #11693)
 - Fixed bug #11473 : Invalid CamelCaps name when numbers used in names</n>
  <f>179943</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

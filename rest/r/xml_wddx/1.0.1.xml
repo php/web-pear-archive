@@ -26,6 +26,6 @@ No support for recordsets is available at present in the PHP version of the dese
 Bugs Fixes
   #3930 - empty var tags should not be used on non-structs</n>
  <f>3911</f>
- <g>https://pear.php.net/get/XML_Wddx-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Wddx-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

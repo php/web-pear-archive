@@ -27,6 +27,6 @@ double-options:
 $options['options']['font_file']
 * dependency for Image_Text to version 0.7.0</n>
  <f>196145</f>
- <g>https://pear.php.net/get/Text_CAPTCHA-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Text_CAPTCHA-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

@@ -16,6 +16,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
  <da>2007-07-30 04:52:31</da>
  <n>- Added support for sslverify option in the http request</n>
  <f>49025</f>
- <g>https://pear.php.net/get/XML_RPC2-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

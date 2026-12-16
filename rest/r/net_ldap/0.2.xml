@@ -25,6 +25,6 @@ Net-Ldap layers itself on top of PHP's existing ldap extensions.
  <n>This release fixes a lot of bugs. It should work quite nicely now. 
 The tests/tests.php file has enough examples to get you started.</n>
  <f>9616</f>
- <g>https://pear.php.net/get/Net_LDAP-0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

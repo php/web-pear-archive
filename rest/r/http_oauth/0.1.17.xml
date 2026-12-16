@@ -15,6 +15,6 @@
  <da>2010-06-30 23:29:58</da>
  <n>* Fixed another bug with '+' to '%20'. This time HTTP_Request2's usage of http_build_query() makes spaces into '+' not '%20'</n>
  <f>51217</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.17.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.17</g>
  <x xlink:href="package.0.1.17.xml"/>
 </r>

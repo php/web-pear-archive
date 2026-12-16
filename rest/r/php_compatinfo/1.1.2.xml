@@ -21,6 +21,6 @@ related to script case sensitive problem.
 
 Now all scripts and extensions code used may be write in lowercase, uppercase, or mixed.</n>
  <f>54780</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

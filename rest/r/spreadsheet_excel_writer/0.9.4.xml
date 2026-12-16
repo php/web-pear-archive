@@ -18,6 +18,6 @@
  <da>2017-05-24 22:14:12</da>
  <n>QA release. Comes with support for newer PHP versions. Fixed irritating &quot;pass by reference&quot; errors.</n>
  <f>58480</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.9.4.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.9.4</g>
  <x xlink:href="package.0.9.4.xml"/>
 </r>

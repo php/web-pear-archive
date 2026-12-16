@@ -19,6 +19,6 @@ well as some speed improvements.</d>
  <n>- PHP 7 compatibility
 - Minimum PHP version raised to 5.4</n>
  <f>17946</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

@@ -40,6 +40,6 @@
 
 * PR #67:  fix warning during pecl list-all</n>
  <f>291106</f>
- <g>https://pear.php.net/get/PEAR-1.10.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.4</g>
  <x xlink:href="package.1.10.4.xml"/>
 </r>

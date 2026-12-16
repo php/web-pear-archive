@@ -30,6 +30,6 @@ spawning standalone daemons, and for example includes:
  <n>System_Daemon 0.6.1-alpha 2009-02-10 Kevin van Zonneveld &lt;kevin@vanzonneveld.net&gt;
  * Change identity AFTER chowning pidfile &amp; setting system settings</n>
  <f>29223</f>
- <g>https://pear.php.net/get/System_Daemon-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

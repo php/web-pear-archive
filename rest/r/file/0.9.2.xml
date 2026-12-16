@@ -17,6 +17,6 @@
  <da>2002-04-25 10:01:00</da>
  <n>Fixed bug apparent when using fopen wrappers</n>
  <f>8333</f>
- <g>https://pear.php.net/get/File-0.9.2.tgz</g>
+ <g>https://pear.php.net/get/File-0.9.2</g>
  <x xlink:href="package.0.9.2.xml"/>
 </r>

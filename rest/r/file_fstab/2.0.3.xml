@@ -25,6 +25,6 @@ Bug #17793 Avoid ereg, split
 Package 2.0
 SVN dir layout</n>
  <f>7084</f>
- <g>https://pear.php.net/get/File_Fstab-2.0.3.tgz</g>
+ <g>https://pear.php.net/get/File_Fstab-2.0.3</g>
  <x xlink:href="package.2.0.3.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>* fix Bug #10009: Two errors on developer map
 * do not generate API docs for the pearweb package</n>
  <f>2493644</f>
- <g>https://pear.php.net/get/pearweb-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

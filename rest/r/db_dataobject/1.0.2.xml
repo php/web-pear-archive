@@ -22,6 +22,6 @@
  <n>Minor Bugfix Release
 - Fix static Get call, case sensitivity properly.</n>
  <f>26400</f>
- <g>https://pear.php.net/get/DB_DataObject-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

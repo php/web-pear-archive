@@ -38,6 +38,6 @@ Bugs fixed:
 # Bug #6292 remove paragraph tags from around headings and hrs in Xhtml renderer
 # Preformatted Xhtml renderer now correctly escapes output</n>
  <f>65400</f>
- <g>https://pear.php.net/get/Text_Wiki-1.2.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-1.2.0RC2</g>
  <x xlink:href="package.1.2.0RC2.xml"/>
 </r>

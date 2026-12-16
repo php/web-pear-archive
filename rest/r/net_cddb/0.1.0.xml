@@ -21,6 +21,6 @@ for a given audio CD.
 * Fixed some remaining CS issues.
 * Fixed some minor doc-block issues.</n>
  <f>34404</f>
- <g>https://pear.php.net/get/Net_CDDB-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_CDDB-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

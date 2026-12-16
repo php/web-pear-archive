@@ -17,6 +17,6 @@ This package requires PHP 5.1.0 or greater, built with the SOAP extension enable
  <da>2008-08-28 17:46:36</da>
  <n>First PEAR release.</n>
  <f>10026</f>
- <g>https://pear.php.net/get/Payment_PayPal_SOAP-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Payment_PayPal_SOAP-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

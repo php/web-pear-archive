@@ -21,6 +21,6 @@
  <n>QA release
 * Fix bug #16624: open_basedir restriction warning in DigestMD5.php [till]</n>
  <f>5795</f>
- <g>https://pear.php.net/get/Auth_SASL-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Auth_SASL-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

@@ -22,6 +22,6 @@ font size for a given text box.
  <n>* Fixed bug #2182: problems displaying &quot;0&quot;
 * Fixed bug #2161: Notice</n>
  <f>12558</f>
- <g>https://pear.php.net/get/Image_Text-0.5.2beta1.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.5.2beta1</g>
  <x xlink:href="package.0.5.2beta1.xml"/>
 </r>

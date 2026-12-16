@@ -26,6 +26,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - changed Net_DNS2_RR::__construct() to use get_class() instead of get_called_class()
 - added a DNSSEC test to the testing suite.</n>
  <f>74836</f>
- <g>https://pear.php.net/get/Net_DNS2-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

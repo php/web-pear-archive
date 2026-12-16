@@ -33,6 +33,6 @@ Main features:
 * Allow multiple instances of the parser by making static variables private [Greg Oriol]
 * Add composer support</n>
  <f>40662</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

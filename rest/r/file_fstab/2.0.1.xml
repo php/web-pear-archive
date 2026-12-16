@@ -24,6 +24,6 @@ Features:
 * Change @type to (correct) @var
 * Flip @param type/value, they were reversed.</n>
  <f>6275</f>
- <g>https://pear.php.net/get/File_Fstab-2.0.1.tgz</g>
+ <g>https://pear.php.net/get/File_Fstab-2.0.1</g>
  <x xlink:href="package.2.0.1.xml"/>
 </r>

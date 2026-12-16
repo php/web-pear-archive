@@ -48,6 +48,6 @@ Changes and fixes:
 Note to Composer users: next package version will probably get rid of 'include-path'
 setting in composer.json favour of using autoloader.</n>
  <f>119717</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.3.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.3.0</g>
  <x xlink:href="package.2.3.0.xml"/>
 </r>

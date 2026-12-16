@@ -21,6 +21,6 @@
 * Implement Feature #12938: Driver for holidays in Romania requested [kguest]
 * Implement Feature #12978: Driver for Iceland requested [kguest]</n>
  <f>65218</f>
- <g>https://pear.php.net/get/Date_Holidays-0.18.0.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.18.0</g>
  <x xlink:href="package.0.18.0.xml"/>
 </r>

@@ -48,6 +48,6 @@ Features:
 - Fixed bug #493 (non-existant method in setConstants())
 - Fixed bug #209 (Flexy renderer broken with groups having '_' in names)</n>
  <f>88842</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.1</g>
  <x xlink:href="package.3.2.1.xml"/>
 </r>

@@ -30,6 +30,6 @@
 - __stringToUtf7():
  * new method added to do care about utf-7</n>
  <f>16198</f>
- <g>https://pear.php.net/get/Validate-0.6.4.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.6.4</g>
  <x xlink:href="package.0.6.4.xml"/>
 </r>

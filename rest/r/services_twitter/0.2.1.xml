@@ -15,6 +15,6 @@
  <da>2009-05-03 21:54:33</da>
  <n>* Allow $params to be passed to Services_Twitter_Search::query() (jstump)</n>
  <f>13976</f>
- <g>https://pear.php.net/get/Services_Twitter-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Twitter-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

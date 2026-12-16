@@ -23,6 +23,6 @@ to convert date strings between Gregorian and Human calendar formats.</d>
  <n>- Change license from PHP License to new BSD License
 - Bug #5715 fypo, missing s in $GLOBALS</n>
  <f>53535</f>
- <g>https://pear.php.net/get/Date-1.4.6.tgz</g>
+ <g>https://pear.php.net/get/Date-1.4.6</g>
  <x xlink:href="package.1.4.6.xml"/>
 </r>

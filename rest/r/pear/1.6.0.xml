@@ -64,6 +64,6 @@
 * implement xdebug code coverage generation with pear run-tests --coverage
   [dufuz]</n>
  <f>296465</f>
- <g>https://pear.php.net/get/PEAR-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

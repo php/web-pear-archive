@@ -20,6 +20,6 @@
  <da>2008-09-16 18:45:52</da>
  <n>take care of prefix length specification in an address, thanks to Jens Ott</n>
  <f>5536</f>
- <g>https://pear.php.net/get/Net_IPv6-1.1.0RC4.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.1.0RC4</g>
  <x xlink:href="package.1.1.0RC4.xml"/>
 </r>

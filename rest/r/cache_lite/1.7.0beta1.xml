@@ -26,6 +26,6 @@ Changes :
 Bugs fixed :
 - #6388 : add an explicit dependancy on PEAR package (for error handling) (thanks to moosh (at) php (dot) net)</n>
  <f>26554</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.0beta1.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.0beta1</g>
  <x xlink:href="package.1.7.0beta1.xml"/>
 </r>

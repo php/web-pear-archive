@@ -46,6 +46,6 @@
 - typo fix in error message (bug #3899)
 - fixed bug auth_user_id =&gt; authUserId in liveuser_user queries (bug #3964)</n>
  <f>64934</f>
- <g>https://pear.php.net/get/LiveUser-0.15.1.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.15.1</g>
  <x xlink:href="package.0.15.1.xml"/>
 </r>

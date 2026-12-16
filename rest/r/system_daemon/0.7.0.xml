@@ -32,6 +32,6 @@ spawning standalone daemons, and for example includes:
  * Added: optionally show the file where log() was called
  * Added: end-user documentation @ pear.php.net</n>
  <f>32933</f>
- <g>https://pear.php.net/get/System_Daemon-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

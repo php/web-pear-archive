@@ -17,6 +17,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
  <da>2011-05-07 17:36:54</da>
  <n>- fixed a bug in the autoload function; if you had another autoload function defined, and tried to load a class with an _ in the name, it would fail.</n>
  <f>56368</f>
- <g>https://pear.php.net/get/Net_DNS2-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

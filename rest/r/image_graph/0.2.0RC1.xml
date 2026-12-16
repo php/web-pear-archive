@@ -29,6 +29,6 @@
 - applied new directory-structure for package (as defined by the core-group)
 - added workarounds for better results with current Image_Text v0.2</n>
  <f>29372</f>
- <g>https://pear.php.net/get/Image_Graph-0.2.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.2.0RC1</g>
  <x xlink:href="package.0.2.0RC1.xml"/>
 </r>

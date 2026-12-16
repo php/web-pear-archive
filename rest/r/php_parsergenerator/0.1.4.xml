@@ -33,6 +33,6 @@
  <da>2006-12-15 23:03:47</da>
  <n>- fix Bug #9345: help output broken</n>
  <f>54440</f>
- <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

@@ -26,6 +26,6 @@ from html forms. Features:
 - Fix bug #19430: Unit tests are failing
 - Fix bug #20929: Breaks with PEAR 1.10.0dev2</n>
  <f>14043</f>
- <g>https://pear.php.net/get/HTTP_Upload-1.0.0b3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Upload-1.0.0b3</g>
  <x xlink:href="package.1.0.0b3.xml"/>
 </r>

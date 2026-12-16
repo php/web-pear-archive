@@ -19,6 +19,6 @@ which shows which functions require which version and CLI output script
  <da>2005-02-21 02:33:20</da>
  <n>Updated the versioning info for better PHP5 support. Be aware that detection of PHP5 scripts on PHP4 is not supposed to work - though it often does work.</n>
  <f>50718</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

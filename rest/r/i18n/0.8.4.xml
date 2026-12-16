@@ -20,6 +20,6 @@ Localizing Numbers, DateTime and currency is also implemented.
  <n>- optimize the translate routine in I18N_Messages_Translate
 - bugfix in DateTime which was sometimes translating strange things</n>
  <f>26929</f>
- <g>https://pear.php.net/get/I18N-0.8.4.tgz</g>
+ <g>https://pear.php.net/get/I18N-0.8.4</g>
  <x xlink:href="package.0.8.4.xml"/>
 </r>

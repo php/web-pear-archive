@@ -15,6 +15,6 @@
  <da>2007-05-07 16:02:21</da>
  <n>* Fix Bug #10973: package.xml does not replace '@data-dir@' [jeichorn]</n>
  <f>202390</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

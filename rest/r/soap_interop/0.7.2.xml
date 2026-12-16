@@ -17,6 +17,6 @@ Supports Round 2 and Round 3 tests.
  <da>2003-04-22 03:57:00</da>
  <n>Minor fixes over 0.7.1.</n>
  <f>31751</f>
- <g>https://pear.php.net/get/SOAP_Interop-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/SOAP_Interop-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

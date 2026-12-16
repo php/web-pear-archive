@@ -56,6 +56,6 @@ usable API and are properly documented.
 - metar-basic.php
     o Updated example to reflect recent changes</n>
  <f>45002</f>
- <g>https://pear.php.net/get/Services_Weather-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

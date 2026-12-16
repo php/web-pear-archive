@@ -17,6 +17,6 @@
  <n>- The mail handler now implements a destructor to ensure close() is called.
 - The syslog handler now requires $name to be a valid syslog facility.</n>
  <f>10185</f>
- <g>https://pear.php.net/get/Log-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

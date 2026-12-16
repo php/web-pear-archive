@@ -17,6 +17,6 @@
 - Fixing some potential undefined backtrace references. (Bug: 17738)
 - Adding `lineFormat` and `timeFormat` configuration variables to the syslog handler. (Request: 17753)</n>
  <f>45084</f>
- <g>https://pear.php.net/get/Log-1.12.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.2</g>
  <x xlink:href="package.1.12.2.xml"/>
 </r>

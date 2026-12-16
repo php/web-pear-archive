@@ -39,6 +39,6 @@ changed a bit, but not much.
 - Implement request #16307: No support for other document types than text [cweiske]
 - Implement request #16373: Rewrite output to support different storage models [cweiske]</n>
  <f>25855</f>
- <g>https://pear.php.net/get/OpenDocument-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/OpenDocument-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

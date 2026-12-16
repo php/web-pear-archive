@@ -19,6 +19,6 @@ prepare/execute statements.</d>
  <n>QA release:
 * Fixed Bug #3746 DB::assertExtension() not available anymore [dufuz]</n>
  <f>19476</f>
- <g>https://pear.php.net/get/DB_ldap2-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/DB_ldap2-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

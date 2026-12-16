@@ -43,6 +43,6 @@ language code if required (i.e. a compiled index.tpl which is saved for english 
   changing all the class names and file names
 - the XML-Root-Tag is not 'SimpleTemplate' any longer, now it is 'HTML_Template_Xipe'</n>
  <f>36862</f>
- <g>https://pear.php.net/get/HTML_Template_Xipe-1.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Xipe-1.7</g>
  <x xlink:href="package.1.7.xml"/>
 </r>

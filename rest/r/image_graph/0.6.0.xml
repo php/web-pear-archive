@@ -27,6 +27,6 @@ Image_Graph is compatible with both PHP4 and PHP5.
     * Fixed Bug #5035 &quot;Legend and graph color mismatch when using zeros in stacked bar&quot;
     * Fixed Bug #5066 &quot;Reference Notices&quot;</n>
  <f>351577</f>
- <g>https://pear.php.net/get/Image_Graph-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

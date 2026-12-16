@@ -21,6 +21,6 @@ Since version 0.8.0 the package is able to treat XML documents similar to the si
  <da>2009-06-12 04:17:55</da>
  <n>- Request #13564:  bool(false) is converted to empty string</n>
  <f>40245</f>
- <g>https://pear.php.net/get/XML_Serializer-0.20.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.20.0</g>
  <x xlink:href="package.0.20.0.xml"/>
 </r>

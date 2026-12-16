@@ -22,6 +22,6 @@ Proxy Authentication, SSL, file uploads etc.
 * Fixed #1433 (overwriting the variable name when adding multiple files 
   for upload).</n>
  <f>12208</f>
- <g>https://pear.php.net/get/HTTP_Request-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

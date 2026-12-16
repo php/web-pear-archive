@@ -20,6 +20,6 @@ checking a whole range of ports on a machine.
 opened them, instead of waiting for PHP to do this at the end of the
 script execution. (#23161)</n>
  <f>2553</f>
- <g>https://pear.php.net/get/Net_Portscan-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Portscan-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

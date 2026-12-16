@@ -23,6 +23,6 @@ Bug #2803  	compress() adds colon
 Bug #2802  	compress() doesn't compress correctly
 Thanks to cmoehrke at netviser dot de</n>
  <f>2534</f>
- <g>https://pear.php.net/get/Net_IPv6-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

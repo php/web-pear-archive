@@ -38,6 +38,6 @@ Only runs on *NIX systems, because Windows lacks of the pcntl ext.
  <n>Automatically built QA release
 Bug #9472 package not installable - cweiske</n>
  <f>12837</f>
- <g>https://pear.php.net/get/PHP_Fork-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_Fork-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

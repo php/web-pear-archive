@@ -161,6 +161,6 @@
 - Fixed bug #3277 : Nullable static return typehint causes whitespace error
 - Fixed bug #3284 : Unused parameter false positive when using array index in arrow function</n>
  <f>762998</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-3.6.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-3.6.0</g>
  <x xlink:href="package.3.6.0.xml"/>
 </r>

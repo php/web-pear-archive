@@ -15,6 +15,6 @@
  <da>2009-11-15 06:54:03</da>
  <n>* Removed XRI debugging that should not have been committed</n>
  <f>14711</f>
- <g>https://pear.php.net/get/Services_Yadis-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

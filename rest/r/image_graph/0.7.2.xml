@@ -39,6 +39,6 @@ Image_Graph is compatible with both PHP4 and PHP5.
 * Added possibility to specify padding on all edges of an element separately
 * Updated some API documentation entries</n>
  <f>368056</f>
- <g>https://pear.php.net/get/Image_Graph-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

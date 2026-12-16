@@ -76,6 +76,6 @@ Tweaks:
   * HTML_Template_Flexy_Element used with &lt;FORM&gt; tags, now honours override property
   * Minor reduction in size of parser Nodes</n>
  <f>100752</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

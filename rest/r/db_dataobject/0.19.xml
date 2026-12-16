@@ -55,6 +55,6 @@
   true or 1 means that you can write a PEAR::error handler to catch the errors and
   display a nice it's not working message</n>
  <f>24838</f>
- <g>https://pear.php.net/get/DB_DataObject-0.19.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.19</g>
  <x xlink:href="package.0.19.xml"/>
 </r>

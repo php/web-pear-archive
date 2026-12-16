@@ -16,6 +16,6 @@
  <n>* Set minimum PEAR version to 1.10.1
 * Change license to BSD-2 Clause</n>
  <f>14399</f>
- <g>https://pear.php.net/get/Net_SMTP-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

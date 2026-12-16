@@ -27,6 +27,6 @@ deflate encodings, redirects, monitoring the request progress with Observers...<
 * Bundled a separate LICENSE file (request #20175). Updated phrasing and links
   to mention 3-Clause BSD license the package actually uses.</n>
  <f>107339</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.2.1</g>
  <x xlink:href="package.2.2.1.xml"/>
 </r>

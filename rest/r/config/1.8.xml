@@ -25,6 +25,6 @@
 * Added float detection in Config_Container_PHPArray (Sylvinus Prodi)
 * Uses XML_Util in xml container for special entities translation, customizable linebreaks, indents, xml declaration</n>
  <f>16806</f>
- <g>https://pear.php.net/get/Config-1.8.tgz</g>
+ <g>https://pear.php.net/get/Config-1.8</g>
  <x xlink:href="package.1.8.xml"/>
 </r>

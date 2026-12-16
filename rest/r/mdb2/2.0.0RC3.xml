@@ -56,6 +56,6 @@ portability. Among other things MDB2 features:
   and modified the signature accordingly
 - removed no longer used MDB2::isManip()</n>
  <f>86703</f>
- <g>https://pear.php.net/get/MDB2-2.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0RC3</g>
  <x xlink:href="package.2.0.0RC3.xml"/>
 </r>

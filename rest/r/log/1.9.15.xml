@@ -15,6 +15,6 @@
  <da>2008-01-19 16:50:42</da>
  <n>- The Firebug handler now avoids more Javascript errors in IE. (Bug 12810)</n>
  <f>40963</f>
- <g>https://pear.php.net/get/Log-1.9.15.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.15</g>
  <x xlink:href="package.1.9.15.xml"/>
 </r>

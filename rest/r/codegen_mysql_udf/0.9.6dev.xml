@@ -30,6 +30,6 @@ changes since 0.9.5:
  - workaround for missing DROP FUNCTION IF EXISTS in tests
  - fixed php binary path substitution in udf-gen script</n>
  <f>28292</f>
- <g>https://pear.php.net/get/CodeGen_MySQL_UDF-0.9.6dev.tgz</g>
+ <g>https://pear.php.net/get/CodeGen_MySQL_UDF-0.9.6dev</g>
  <x xlink:href="package.0.9.6dev.xml"/>
 </r>

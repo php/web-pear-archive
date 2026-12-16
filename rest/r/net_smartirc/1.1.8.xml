@@ -32,6 +32,6 @@ Full feature list:
  <n>* Fix Bug #20522:	Bug in messagehandler.php on line 521 [garrettw]
 * Fix Bug #20524:	Bug in messagehandler.php on line 141 [garrettw]</n>
  <f>165318</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.8.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.8</g>
  <x xlink:href="package.1.1.8.xml"/>
 </r>

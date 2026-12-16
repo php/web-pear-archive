@@ -17,6 +17,6 @@ files in a MPEG format.</d>
  <da>2012-08-29 00:09:38</da>
  <n>Fix #19590 - install location</n>
  <f>36529</f>
- <g>https://pear.php.net/get/MP3_IDv2-0.1.8.tgz</g>
+ <g>https://pear.php.net/get/MP3_IDv2-0.1.8</g>
  <x xlink:href="package.0.1.8.xml"/>
 </r>

@@ -33,6 +33,6 @@ from PHP 3.01 to new BSD (give more freedom)
 * QA
 User Guide 1.2.0 included in this release cover all versions 1.x.x, 1.1.x, 1.2.x</n>
  <f>104934</f>
- <g>https://pear.php.net/get/HTML_CSS-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

@@ -30,6 +30,6 @@ http://pear.php.net/manual/en/package.filesystem.file-find.searchmethods.php
 
 + use filename.*. to match files with only one 'extension' (bug #5503)</n>
  <f>7750</f>
- <g>https://pear.php.net/get/File_Find-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/File_Find-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

@@ -23,6 +23,6 @@ This frontend's most valuable features are:
 * fix bug #13714 'package information' link on installing local file
 * for the open_basedir prisoners, don't allow PEAR to search for a temp dir (would use /tmp), see bug #13167</n>
  <f>53152</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.7.3</g>
  <x xlink:href="package.0.7.3.xml"/>
 </r>

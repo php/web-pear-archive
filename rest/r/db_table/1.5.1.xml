@@ -41,6 +41,6 @@ The DB_Table_Generator class auto-generates the php code necessary to create an 
   allows to set a fixed table name via the $table property in the DB_Table
   subclass</n>
  <f>116452</f>
- <g>https://pear.php.net/get/DB_Table-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

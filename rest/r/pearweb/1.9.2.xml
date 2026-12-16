@@ -17,6 +17,6 @@
 * Fix Bug #10268: Incorrect vote retrieval link [cellog]
 * Fix Bug #10270: roadmap versions should be sorted by release date [cellog]</n>
  <f>891474</f>
- <g>https://pear.php.net/get/pearweb-1.9.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.9.2</g>
  <x xlink:href="package.1.9.2.xml"/>
 </r>

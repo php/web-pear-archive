@@ -21,6 +21,6 @@
  <da>2002-08-21 14:05:00</da>
  <n>- Bug fix release - createTables used wrong argv</n>
  <f>14346</f>
- <g>https://pear.php.net/get/DB_DataObject-0.4.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

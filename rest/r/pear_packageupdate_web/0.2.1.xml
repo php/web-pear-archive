@@ -21,6 +21,6 @@ PEAR_PackageUpdate_Web is a HTML web front end for PPU.</d>
 * qa
 - pear installer dependency is 1.4.8 same as for PPU</n>
  <f>10179</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

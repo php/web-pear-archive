@@ -27,6 +27,6 @@
 ** Adds _createSubForm in the QuickForm renderer
 ** Multiple SubForms are allowed for each reverseLink</n>
  <f>61017</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

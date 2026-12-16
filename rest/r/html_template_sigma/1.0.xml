@@ -43,6 +43,6 @@ Other changes:
 * Option 'use_preg' was removed.
 * Stricter error checking when doing addBlockfile() with a prepared template.</n>
  <f>26626</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

@@ -42,6 +42,6 @@
   The most up-to-date documentation is now part of the new PEAR Manual.
 - Add unit test suites (for PHPUnit 3.2+) with code coverage closest to 100% (97.30)</n>
  <f>30923</f>
- <g>https://pear.php.net/get/HTML_QuickForm_advmultiselect-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_advmultiselect-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

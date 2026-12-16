@@ -23,6 +23,6 @@
  <n>* Fixed Bug #11184: Knock on problems from fix for Bug #10185. Thanks to
   Thomas Despoix and Carsten Wiedmann for helping me understand it properly.</n>
  <f>27939</f>
- <g>https://pear.php.net/get/Config-1.10.11.tgz</g>
+ <g>https://pear.php.net/get/Config-1.10.11</g>
  <x xlink:href="package.1.10.11.xml"/>
 </r>

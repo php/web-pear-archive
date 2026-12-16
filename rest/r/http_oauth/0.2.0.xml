@@ -19,6 +19,6 @@
 * Fixed #17567 (Changes to support OAuth Session 1.0 Draft 1)
 * Added additional error constants and maps in HTTP_OAuth_Provider_Response</n>
  <f>253232</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -59,6 +59,6 @@
 * fix Bug #12001: could not overwrite download_dir from environment variable? [hio]
 * fix Bug #12009: Registry.php another deadlocks in _lock [remicollet]</n>
  <f>297794</f>
- <g>https://pear.php.net/get/PEAR-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

@@ -75,6 +75,6 @@ Includes these Sourceforge items:
 - [1826342] Data-dependent endless(?) loop in parser [ashnazg]
 - [1733936] &quot;phpdoc&quot; does not return with error code &quot;0&quot; on success [ashnazg|blueyed]</n>
  <f>2423563</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

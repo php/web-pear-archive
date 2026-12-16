@@ -20,6 +20,6 @@ See http://poocl.la-grotte.org for a tutorial
 Bug #5095 (date of files when creating a zip archive)
 Fix a bug when using File_Archive::appender on non existing archives</n>
  <f>55201</f>
- <g>https://pear.php.net/get/File_Archive-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/File_Archive-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

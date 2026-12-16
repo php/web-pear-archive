@@ -28,6 +28,6 @@ observer, passing the notification as the sole argument.
 - observerRegistered()
 - getObservers()</n>
  <f>8833</f>
- <g>https://pear.php.net/get/Event_Dispatcher-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Event_Dispatcher-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

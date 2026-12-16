@@ -17,6 +17,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
  <da>2006-01-14 17:34:28</da>
  <n>* Have server send headers individualy as opposed to sending them all at once. Necessary due to changes PHP 4.4.2.</n>
  <f>29172</f>
- <g>https://pear.php.net/get/XML_RPC-1.4.5.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.4.5</g>
  <x xlink:href="package.1.4.5.xml"/>
 </r>

@@ -36,6 +36,6 @@ Bugs fixed:
 # Fixed various encoding issues with Xhtml/Wikilink URLs
 # Bug #7091 fixed variable substitution in Latex renderer (thanks randlem at bgsu dot edu)</n>
  <f>67925</f>
- <g>https://pear.php.net/get/Text_Wiki-1.2.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-1.2.0RC1</g>
  <x xlink:href="package.1.2.0RC1.xml"/>
 </r>

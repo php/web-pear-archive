@@ -44,6 +44,6 @@
 * Implement Feature #11244: documentation [davidc]
 * Implement Feature #8073: a@a is valid email [amir]</n>
  <f>19458</f>
- <g>https://pear.php.net/get/Validate-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

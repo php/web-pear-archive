@@ -36,6 +36,6 @@ Features:
 * bugs
 - fixed bug #5654 : 'Passing by reference' notice error under PHP 4.4.0</n>
  <f>645471</f>
- <g>https://pear.php.net/get/HTML_Progress-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

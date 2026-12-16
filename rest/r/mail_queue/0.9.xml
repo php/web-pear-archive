@@ -23,6 +23,6 @@ and send them later (eg. every few minutes) by crontab or in other way.
  <da>2002-09-22 15:47:00</da>
  <n>This is the initial release of the Mail_Queue package.</n>
  <f>8156</f>
- <g>https://pear.php.net/get/Mail_Queue-0.9.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

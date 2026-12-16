@@ -58,6 +58,6 @@ bug when using an array for the DSN.  Bugs 693 and
 Have modifyLimitQuery() deal with columns names
 which have spaces in them.  Bug 679.  (danielc)</n>
  <f>88815</f>
- <g>https://pear.php.net/get/DB-1.6.0RC5.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.0RC5</g>
  <x xlink:href="package.1.6.0RC5.xml"/>
 </r>

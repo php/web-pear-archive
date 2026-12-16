@@ -17,6 +17,6 @@
 Bug #15904 Invalid Bigblock chain with files &gt; 200MB
 Bug #17685 OLE doesn't save multistreams</n>
  <f>13981</f>
- <g>https://pear.php.net/get/OLE-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/OLE-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

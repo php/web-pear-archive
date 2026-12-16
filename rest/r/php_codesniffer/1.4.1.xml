@@ -55,6 +55,6 @@
 - Fixed bug #19685 : PSR2 catch-22 with empty third statement in for loop
 - Fixed bug #19687 : Anonymous functions inside arrays marked as indented incorrectly in PSR2</n>
  <f>367988</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

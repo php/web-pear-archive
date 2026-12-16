@@ -48,6 +48,6 @@
 - Require PHP 4.3.0+ to avoid internal cruft
 - Tidy summaries (trim and remove trailing dots)</n>
  <f>15320</f>
- <g>https://pear.php.net/get/PEAR_Command_Packaging-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Command_Packaging-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

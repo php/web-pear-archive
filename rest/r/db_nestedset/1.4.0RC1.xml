@@ -51,6 +51,6 @@ Bugs fixed in this release:
 - Bug #6405: Only variable references should be returned by reference
 - Bug #9890: dirname(__FILE__) should not be used for include/require</n>
  <f>50087</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.4.0RC1.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.4.0RC1</g>
  <x xlink:href="package.1.4.0RC1.xml"/>
 </r>

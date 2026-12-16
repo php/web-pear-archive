@@ -15,6 +15,6 @@
  <da>2009-10-29 07:17:20</da>
  <n>* Enabled existing XRI support (first pass)</n>
  <f>14701</f>
- <g>https://pear.php.net/get/Services_Yadis-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

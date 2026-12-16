@@ -22,6 +22,6 @@ Newton-Raphson, Fixed Point, Secant etc</d>
 * Added Matthew Fonda as package co-lead
 * This is first stable version release</n>
  <f>11742</f>
- <g>https://pear.php.net/get/Math_Numerical_RootFinding-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Numerical_RootFinding-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

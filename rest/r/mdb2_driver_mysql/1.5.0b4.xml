@@ -43,6 +43,6 @@
 open todo items:
 - use a trigger to emulate setting default now()</n>
  <f>47418</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-1.5.0b4.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-1.5.0b4</g>
  <x xlink:href="package.1.5.0b4.xml"/>
 </r>

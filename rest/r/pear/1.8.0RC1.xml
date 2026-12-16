@@ -42,6 +42,6 @@
 * Implemented Request #11230: better error message when mirror not in channel.xml file [dufuz]
 * Implemented Request #13150: Add support for following HTTP 302 redirects [dufuz]</n>
  <f>300607</f>
- <g>https://pear.php.net/get/PEAR-1.8.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.8.0RC1</g>
  <x xlink:href="package.1.8.0RC1.xml"/>
 </r>

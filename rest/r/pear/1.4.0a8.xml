@@ -95,6 +95,6 @@
   * add &quot;peardev&quot; command for those with memory_limit issue
   * make package-validate command work on packaged .tgz files</n>
  <f>245373</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a8.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a8</g>
  <x xlink:href="package.1.4.0a8.xml"/>
 </r>

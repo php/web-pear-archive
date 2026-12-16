@@ -36,6 +36,6 @@
   - File_Therion_BasicFormatter has basic formatting features and may serve as extension platform.
   - File_Therion_AddLineNumberFormatter as a small demo formatter, usable also for debug purposes.</n>
  <f>126816</f>
- <g>https://pear.php.net/get/File_Therion-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/File_Therion-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

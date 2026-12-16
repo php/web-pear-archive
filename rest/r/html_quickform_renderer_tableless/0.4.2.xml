@@ -17,6 +17,6 @@
  <da>2006-11-09 16:13:45</da>
  <n>- fixed handling of empty header elements (which resulted in invalid XHTML code)</n>
  <f>6442</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

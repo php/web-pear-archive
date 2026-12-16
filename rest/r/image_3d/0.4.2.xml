@@ -29,6 +29,6 @@ Request #14925	Improve PHPCS results
 
 Bug #18325	There is an m before the PHP opening tag</n>
  <f>130642</f>
- <g>https://pear.php.net/get/Image_3D-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/Image_3D-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

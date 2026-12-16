@@ -23,6 +23,6 @@ styles and conversion for and to numbers up to 5 999 999
   historically accurate fashion 
 - General fixes and code rewrite maintaining backward compatibility</n>
  <f>3778</f>
- <g>https://pear.php.net/get/Numbers_Roman-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Roman-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

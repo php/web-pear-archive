@@ -49,6 +49,6 @@ When installing with composer, files no longer contain 'require_once' calls
 and 'include-path' option is not used. The package is now 100% autoloader
 compatible, all classes reside in separate files.</n>
  <f>177215</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

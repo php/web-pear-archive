@@ -17,6 +17,6 @@
  <n>Bug fixed :
 - clean() bug with group (Thanks to Ondrej Jombik)</n>
  <f>19246</f>
- <g>https://pear.php.net/get/Cache_Lite-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

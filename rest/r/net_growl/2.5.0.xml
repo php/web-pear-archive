@@ -25,6 +25,6 @@ old or new Growl claw icons to match Mac icon.
 Bug fixes:
 - Require the autoloader in the test files so the class files will be found (Daniel Convissor)</n>
  <f>359601</f>
- <g>https://pear.php.net/get/Net_Growl-2.5.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Growl-2.5.0</g>
  <x xlink:href="package.2.5.0.xml"/>
 </r>

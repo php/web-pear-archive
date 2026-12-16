@@ -41,6 +41,6 @@ Type `sqs help &lt;command&gt;' to get the help for the specified command.</d>
  <da>2008-12-11 11:06:48</da>
  <n>First PEAR release.</n>
  <f>18739</f>
- <g>https://pear.php.net/get/Services_Amazon_SQS-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_SQS-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

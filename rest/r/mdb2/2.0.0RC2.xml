@@ -56,6 +56,6 @@ portability. Among other things MDB2 features:
 - phpdoc fixes in LOB.php, Iterator.php, Date.php and Extended.php
 - removed not required prev() and hasPrev() from the SeekableIterator implementation</n>
  <f>90674</f>
- <g>https://pear.php.net/get/MDB2-2.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0RC2</g>
  <x xlink:href="package.2.0.0RC2.xml"/>
 </r>

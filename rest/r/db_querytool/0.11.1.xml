@@ -32,6 +32,6 @@ SQL-Statements and execute them.
 * allow reuse of existing connection (bug #2007),
   thanks to eln at gmx dot net</n>
  <f>31614</f>
- <g>https://pear.php.net/get/DB_QueryTool-0.11.1.tgz</g>
+ <g>https://pear.php.net/get/DB_QueryTool-0.11.1</g>
  <x xlink:href="package.0.11.1.xml"/>
 </r>

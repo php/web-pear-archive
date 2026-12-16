@@ -19,6 +19,6 @@
  <da>2007-01-27 09:27:55</da>
  <n>- Don't show php errors when they are silenced using @</n>
  <f>7613</f>
- <g>https://pear.php.net/get/Gtk2_ExceptionDump-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_ExceptionDump-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

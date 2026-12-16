@@ -20,6 +20,6 @@
     #20027 - replace /e with preg_replace_callback
     #19762 - multipart/signed eating of new line, and expose sig_hdr etc.</n>
  <f>13258</f>
- <g>https://pear.php.net/get/Mail_mimeDecode-1.5.6.tgz</g>
+ <g>https://pear.php.net/get/Mail_mimeDecode-1.5.6</g>
  <x xlink:href="package.1.5.6.xml"/>
 </r>

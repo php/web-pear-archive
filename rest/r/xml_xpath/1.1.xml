@@ -37,6 +37,6 @@
  * better error reports generated and will continue to improve with the domxml extension
  * setNodeIndex() in result object removed</n>
  <f>16354</f>
- <g>https://pear.php.net/get/XML_XPath-1.1.tgz</g>
+ <g>https://pear.php.net/get/XML_XPath-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

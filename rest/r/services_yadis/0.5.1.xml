@@ -15,6 +15,6 @@
  <da>2011-01-01 22:24:51</da>
  <n>* Added Services_Yadis::validateURI() to get around strict warnings</n>
  <f>15098</f>
- <g>https://pear.php.net/get/Services_Yadis-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

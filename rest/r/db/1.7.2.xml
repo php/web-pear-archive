@@ -54,6 +54,6 @@ DB is compatible with both PHP 4 and PHP 5.
   queries if the query contains aggregation
   functions: AVG, COUNT, MAX, MIN, SUM.  Bug 3680.</n>
  <f>127242</f>
- <g>https://pear.php.net/get/DB-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

@@ -22,6 +22,6 @@
 - Updated the example fetchPage.php to use Net_Curl::create() as this is now best practice
 - Removed David Costa from maintainer list in package.xml</n>
  <f>6715</f>
- <g>https://pear.php.net/get/Net_Curl-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Curl-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

@@ -41,6 +41,6 @@ echo $renderer-&gt;toHtml();</d>
   for an id which is filled with the name of the header element (if given)
   (thanks to v8kf6x11fb5v06l at jetable dot org)</n>
  <f>4958</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

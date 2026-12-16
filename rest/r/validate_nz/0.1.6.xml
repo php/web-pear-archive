@@ -21,6 +21,6 @@
  <da>2011-03-01 03:24:31</da>
  <n>Updated phone number validation to reflect mobile operators; as per http://en.wikipedia.org/wiki/Telephone_numbers_in_New_Zealand#Mobile_Phones</n>
  <f>9792</f>
- <g>https://pear.php.net/get/Validate_NZ-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/Validate_NZ-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

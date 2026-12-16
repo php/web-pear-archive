@@ -89,6 +89,6 @@
     * Added selectCount() method to let you get a row-count
       on an existing query; patch provided by Ian Eure.</n>
  <f>28750</f>
- <g>https://pear.php.net/get/DB_Table-0.23.0.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-0.23.0</g>
  <x xlink:href="package.0.23.0.xml"/>
 </r>

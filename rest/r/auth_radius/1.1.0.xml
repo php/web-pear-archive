@@ -21,6 +21,6 @@ Drop php4
 Introduce exceptions
 Drop PEAR</n>
  <f>8619</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

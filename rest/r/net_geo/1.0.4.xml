@@ -19,6 +19,6 @@ localizer extension.
  <da>2006-03-29 10:21:37</da>
  <n>Corrected wrong include path for XML_Serializer package (used for hostip service)</n>
  <f>7655</f>
- <g>https://pear.php.net/get/Net_Geo-1.0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Geo-1.0.4</g>
  <x xlink:href="package.1.0.4.xml"/>
 </r>

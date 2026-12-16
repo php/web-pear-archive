@@ -27,6 +27,6 @@ Features:
  <n>- Fix #3381, notice in Matrix::fillTable().
 - Fix #3382, warning in Filler::factory().</n>
  <f>5388</f>
- <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.7</g>
  <x xlink:href="package.1.0.7.xml"/>
 </r>

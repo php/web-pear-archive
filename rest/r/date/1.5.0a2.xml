@@ -31,6 +31,6 @@ Bug #13615 America/Toronto time-zone is missing longname and dstlongname
 Bug #13545 Date_Span::set() doesn't work when passed an int and format
 Req #13488 Please rename Methods format2 and format3</n>
  <f>221803</f>
- <g>https://pear.php.net/get/Date-1.5.0a2.tgz</g>
+ <g>https://pear.php.net/get/Date-1.5.0a2</g>
  <x xlink:href="package.1.5.0a2.xml"/>
 </r>

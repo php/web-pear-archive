@@ -24,6 +24,6 @@ Bug #11066 	Background color overfills the GD Image
 Doc Bug #13377 	background_color missing in set()
 Request #16749 	Image to background</n>
  <f>59446</f>
- <g>https://pear.php.net/get/Image_Text-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Image_Text-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

@@ -23,6 +23,6 @@ Cool features:
  <n>Jump Action could perform a wrong redirect if $_SERVER['HTTPS'] contained
 'OFF' rather than 'off' (bug #16328)</n>
  <f>18142</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.10.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-1.0.10</g>
  <x xlink:href="package.1.0.10.xml"/>
 </r>

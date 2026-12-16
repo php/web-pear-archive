@@ -39,6 +39,6 @@ I have not tested the XmlRPC adapter on real server. Tests and feedback are welc
 - update unit test suites (for PHPUnit 3.2+) with code coverage closest to 100% (84.82)
 - fix E_STRICT error</n>
  <f>63451</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.1.0a1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.1.0a1</g>
  <x xlink:href="package.1.1.0a1.xml"/>
 </r>

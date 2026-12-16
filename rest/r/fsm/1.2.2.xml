@@ -17,6 +17,6 @@
  <n>Small documentation and code cleanups.
 setDefaultTransition() was incorrectly removing default transitions.</n>
  <f>5415</f>
- <g>https://pear.php.net/get/FSM-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/FSM-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

@@ -23,6 +23,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
 - request #13509: added 'prevImgEmpty' and 'nextImgEmpty' options to show a disabled
   prev/next page link when you are on the last/first page (cweiske)</n>
  <f>34794</f>
- <g>https://pear.php.net/get/Pager-2.4.6.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.6</g>
  <x xlink:href="package.2.4.6.xml"/>
 </r>

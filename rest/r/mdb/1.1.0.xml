@@ -50,6 +50,6 @@
 Added PHPUnit test suite (browser and cli)
 Minor bugfixes and API changes</n>
  <f>150257</f>
- <g>https://pear.php.net/get/MDB-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

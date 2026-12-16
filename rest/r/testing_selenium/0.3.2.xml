@@ -33,6 +33,6 @@ the Selenium RC Server.  (The Selenium Server is a Java application.)</d>
  <n>- Implemented Req #11523.
 - Changed doCommand method from private to protected.</n>
  <f>23562</f>
- <g>https://pear.php.net/get/Testing_Selenium-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Testing_Selenium-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

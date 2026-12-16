@@ -25,6 +25,6 @@ Bug fixes:
  - Fixed bug #781, insertBitmap ignores row height
  - Fixed bug #578, setVPageBreaks doesn't handle multiple value arrays (natel at tocquigny dot com)</n>
  <f>55402</f>
- <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.8.tgz</g>
+ <g>https://pear.php.net/get/Spreadsheet_Excel_Writer-0.8</g>
  <x xlink:href="package.0.8.xml"/>
 </r>

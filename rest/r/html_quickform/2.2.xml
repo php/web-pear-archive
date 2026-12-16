@@ -29,6 +29,6 @@
  <n>* Some fixes for file uploads.
 * Some fixes for hidden fields.</n>
  <f>24594</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.2</g>
  <x xlink:href="package.2.2.xml"/>
 </r>

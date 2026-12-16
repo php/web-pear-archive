@@ -95,6 +95,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
 - fixed a bug in readGroupRights() which would result in lower level's
   potentially overwriting higher levels</n>
  <f>188050</f>
- <g>https://pear.php.net/get/LiveUser-0.11.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.11.0</g>
  <x xlink:href="package.0.11.0.xml"/>
 </r>

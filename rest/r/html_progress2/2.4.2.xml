@@ -34,6 +34,6 @@ Bug #17728 Patch: using pcre functions to avoid deprecation warnings
 Bug #19005 remove error_reporting (for PEAR QA team)
 Update PHPUnit compatibility</n>
  <f>498238</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.4.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.4.2</g>
  <x xlink:href="package.2.4.2.xml"/>
 </r>

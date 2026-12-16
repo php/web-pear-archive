@@ -16,6 +16,6 @@
  <n>- Updated LICENSE to include &quot;new&quot; address of FSF. Fixes PEAR Bug #18571. Props to Remi Collet for reporting.
 - Updated links to LGPL in package.xml</n>
  <f>30426</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.11.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.11</g>
  <x xlink:href="package.1.7.11.xml"/>
 </r>

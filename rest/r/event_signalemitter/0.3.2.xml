@@ -19,6 +19,6 @@
 Bug #14512 dispatcher.php throws Notice about incorrect Array to String
 conversation - cweiske</n>
  <f>3485</f>
- <g>https://pear.php.net/get/Event_SignalEmitter-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Event_SignalEmitter-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

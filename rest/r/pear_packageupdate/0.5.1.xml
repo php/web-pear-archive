@@ -22,6 +22,6 @@ required at least PHP 4.3.0 due to usage of functions: get_include_path, file_ge
 
 * add optional dependency to web/html frontend</n>
  <f>12030</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>* BC BREAK: Use Gtk2_VarDump::display() now instead using the constructor,
   since this doesn't show the window or start the main loop anymore.</n>
  <f>6196</f>
- <g>https://pear.php.net/get/Gtk2_VarDump-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_VarDump-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

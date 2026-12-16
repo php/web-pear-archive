@@ -39,6 +39,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
 * news
 - package.xml and package2.xml are now ignored, by default, before the generateContents() call.</n>
  <f>84136</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b4</g>
  <x xlink:href="package.1.6.0b4.xml"/>
 </r>

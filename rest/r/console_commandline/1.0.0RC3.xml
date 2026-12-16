@@ -27,6 +27,6 @@ Main features:
 - changed behaviour when a StoreArray option is positioned at the end;
 - now use pfm (so removed package.php and package2.xml).</n>
  <f>25823</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

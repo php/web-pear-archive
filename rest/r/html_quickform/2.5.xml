@@ -35,6 +35,6 @@ In all cases, values won't be overriden by the other method anymore.
 * Fixes in rules for file uploads on maxsize, mime... when element is not required.
 * Added a new example for groups customization and validation.</n>
  <f>33026</f>
- <g>https://pear.php.net/get/HTML_QuickForm-2.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-2.5</g>
  <x xlink:href="package.2.5.xml"/>
 </r>

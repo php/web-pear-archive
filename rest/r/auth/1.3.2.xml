@@ -39,6 +39,6 @@ the login data:
   style passwords. Thanks to Stoyan Stefanov &lt;ssttoo at gmail dot com&gt; for
   pointing out this 3yr old bug.</n>
  <f>41766</f>
- <g>https://pear.php.net/get/Auth-1.3.2.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.3.2</g>
  <x xlink:href="package.1.3.2.xml"/>
 </r>

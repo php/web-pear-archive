@@ -24,6 +24,6 @@ events to listeners that do the response processing.
  <da>2003-06-05 13:55:00</da>
  <n>Initial PEAR release</n>
  <f>5886</f>
- <g>https://pear.php.net/get/HTTP_Client-0.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Client-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

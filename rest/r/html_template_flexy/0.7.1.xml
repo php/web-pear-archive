@@ -68,6 +68,6 @@ Bugs:
 Features:
   An attempt to create base Compile directory if it doesnt exist.</n>
  <f>57125</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

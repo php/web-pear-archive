@@ -21,6 +21,6 @@ svn dir layout
 Bug #7229 	package includes Extras/XML/Unserializer.php but doesn't give reference where t
 Bug #1294 	Call-time pass-by-reference has been deprecated</n>
  <f>7893</f>
- <g>https://pear.php.net/get/Net_Geo-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Geo-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

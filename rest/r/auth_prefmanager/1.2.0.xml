@@ -25,6 +25,6 @@ to obtain the user's id - including your own code.</d>
 * Fix Bug #9469. Attempts to use DB connection even if error generated
   while connecting.</n>
  <f>9800</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

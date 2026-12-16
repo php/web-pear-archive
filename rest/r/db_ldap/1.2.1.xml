@@ -17,6 +17,6 @@
 Bug #17721 Use preg_match instead of deprecated functions
 Bug #17771 Patch: Not an undefined constant, but a string</n>
  <f>10146</f>
- <g>https://pear.php.net/get/DB_ldap-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/DB_ldap-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

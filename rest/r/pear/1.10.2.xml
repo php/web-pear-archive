@@ -45,6 +45,6 @@
 * Pull Request #53: Add proper HTTPS proxy support through the CONNECT verb [youknow0]
 * Pull Request #58: Make method signatures compatible. [yunosh]</n>
  <f>291241</f>
- <g>https://pear.php.net/get/PEAR-1.10.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.2</g>
  <x xlink:href="package.1.10.2.xml"/>
 </r>

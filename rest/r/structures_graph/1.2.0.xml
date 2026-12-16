@@ -19,6 +19,6 @@ as well as for characteristic extraction from the graph topology.</d>
 * update phpunit tests
 * composer shows wrong license</n>
  <f>12507</f>
- <g>https://pear.php.net/get/Structures_Graph-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_Graph-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

@@ -26,6 +26,6 @@ Request #6163  	[Feature]-ptBRState - new file  	cweiske
 Bug #5050 State abbreviations wrong  	derick
 Corrected US states and added Norwegian Fylke and Kommuner</n>
  <f>8453</f>
- <g>https://pear.php.net/get/HTML_Select_Common-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Select_Common-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

@@ -28,6 +28,6 @@
   They allow changing the default value &quot;[1]&quot; to &quot;First&quot;, for instance.
   Same for last number. If they are not set, they default to the number.</n>
  <f>9137</f>
- <g>https://pear.php.net/get/Pager_Sliding-1.4.tgz</g>
+ <g>https://pear.php.net/get/Pager_Sliding-1.4</g>
  <x xlink:href="package.1.4.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <da>2004-07-11 13:15:46</da>
  <n>* XHTML renderer for URL rule no longer adds 'target=&quot;_blank&quot;' by default; this aids in minimal XHTML compliance, but will need a solution for specified targets for full compliance</n>
  <f>30675</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.7.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19.7</g>
  <x xlink:href="package.0.19.7.xml"/>
 </r>

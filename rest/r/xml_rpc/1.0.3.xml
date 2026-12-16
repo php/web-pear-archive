@@ -17,6 +17,6 @@ for PHP.  It has support for HTTP transport, proxies and authentication.
  <da>2002-05-20 11:33:00</da>
  <n>* fix bug when parsing responses with boolean types</n>
  <f>12111</f>
- <g>https://pear.php.net/get/XML_RPC-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

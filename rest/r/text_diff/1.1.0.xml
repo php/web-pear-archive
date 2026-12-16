@@ -17,6 +17,6 @@
 * Improve string engine if patch data has no header (PEAR Bug #14533).
 * Fix autodetection of diff type in string engine (PEAR Bug #14625).</n>
  <f>21698</f>
- <g>https://pear.php.net/get/Text_Diff-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Diff-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

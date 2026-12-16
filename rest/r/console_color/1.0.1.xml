@@ -17,6 +17,6 @@ control codes. print Console_Color::convert(&quot;%rHello World!%n&quot;); would
  <da>2006-11-16 09:42:42</da>
  <n>Update to package2.xml</n>
  <f>4267</f>
- <g>https://pear.php.net/get/Console_Color-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Console_Color-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

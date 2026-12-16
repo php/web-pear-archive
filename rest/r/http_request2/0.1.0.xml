@@ -29,6 +29,6 @@ HTTP_Request, with the following additional feature requests implemented:
     Observers (request #7633)
   * Added support for 'deflate' encoding (request #11246)</n>
  <f>27243</f>
- <g>https://pear.php.net/get/HTTP_Request2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

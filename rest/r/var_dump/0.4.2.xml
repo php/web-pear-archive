@@ -25,6 +25,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
  <da>2004-04-30 11:57:01</da>
  <n>- Fix the use of $this for PHP5 (patch by Paul M Jones, pmjones at ciaweb dot net)</n>
  <f>7405</f>
- <g>https://pear.php.net/get/Var_Dump-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

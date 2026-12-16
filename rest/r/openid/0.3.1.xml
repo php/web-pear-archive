@@ -15,6 +15,6 @@
  <da>2011-01-01 22:25:17</da>
  <n>* Fixes E_STRICT warnings, per GitHub issue #1</n>
  <f>92920</f>
- <g>https://pear.php.net/get/OpenID-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/OpenID-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

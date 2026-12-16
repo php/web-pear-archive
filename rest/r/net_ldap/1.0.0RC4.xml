@@ -26,6 +26,6 @@
 - Reintroduced $ldap parameter for $entry-&gt;update(), but it is not prefferred to use this way.
   The Parameter is there for perl interface compatibility</n>
  <f>45885</f>
- <g>https://pear.php.net/get/Net_LDAP-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

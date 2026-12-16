@@ -22,6 +22,6 @@ to obtain the user's id - including your own code.
  <n>Added support for serializing values before they're saved in the database, and then unserializing when retrieved.
 To use it set the &quot;serialize&quot; option to true.</n>
  <f>4798</f>
- <g>https://pear.php.net/get/Auth_PrefManager-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Auth_PrefManager-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

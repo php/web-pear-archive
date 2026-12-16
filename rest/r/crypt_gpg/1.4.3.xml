@@ -23,6 +23,6 @@ Fix Bug #21121: Searching for keys with pattern containing non-ascii characters.
 Fix Bug #21119: Parsing of user identifier without name.
 Added POSIX method to isRunning() consistent with terminate().</n>
  <f>346001</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

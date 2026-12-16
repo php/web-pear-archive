@@ -21,6 +21,6 @@
 - a little typo error on constant name PEAR_PACKAGEUPDATE_TYPE_MINOR, that produce
   an error if you use setMinimumReleaseType() method.</n>
  <f>50900</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

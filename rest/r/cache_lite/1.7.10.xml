@@ -15,6 +15,6 @@
  <da>2011-05-29 20:37:46</da>
  <n>- Fixed PEAR bug #18569. Props to Rustem Alimovm for reporting.</n>
  <f>30348</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.10.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.10</g>
  <x xlink:href="package.1.7.10.xml"/>
 </r>

@@ -24,6 +24,6 @@
  <da>2010-02-16 17:23:42</da>
  <n>* fixed package (package.xml was unclean so 2.0.8 wouldnt install)</n>
  <f>88931</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.9.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.9</g>
  <x xlink:href="package.2.0.9.xml"/>
 </r>

@@ -37,6 +37,6 @@ This release fixes a security issue that allows an attacker to perform
 injection attacks against the underlying storage containers.  Upgrading
 is strongly recommended!</n>
  <f>23387</f>
- <g>https://pear.php.net/get/Auth-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

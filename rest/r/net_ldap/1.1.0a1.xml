@@ -25,6 +25,6 @@
  <n>* Added LDIF reading and writing support
 * Fixed minor issues of 1.0.0 release</n>
  <f>65366</f>
- <g>https://pear.php.net/get/Net_LDAP-1.1.0a1.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.1.0a1</g>
  <x xlink:href="package.1.1.0a1.xml"/>
 </r>

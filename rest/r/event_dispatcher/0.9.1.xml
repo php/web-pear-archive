@@ -23,6 +23,6 @@ observer, passing the notification as the sole argument.
  <da>2005-02-14 12:21:55</da>
  <n>First release</n>
  <f>7898</f>
- <g>https://pear.php.net/get/Event_Dispatcher-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Event_Dispatcher-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

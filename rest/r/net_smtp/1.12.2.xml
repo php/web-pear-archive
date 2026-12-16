@@ -16,6 +16,6 @@
  <n>* Bug: Add missing comma character after user (#85)
 * Task: Update ci.yml (#84)</n>
  <f>17784</f>
- <g>https://pear.php.net/get/Net_SMTP-1.12.2.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.12.2</g>
  <x xlink:href="package.1.12.2.xml"/>
 </r>

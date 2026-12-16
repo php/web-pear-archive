@@ -68,6 +68,6 @@ fixed since 1.6.2:
  * implement Request #12108: Add &quot;config&quot; (cfg) role [cellog]
  * implement Request #12147: Avoid compile-time strict warnings [cellog]</n>
  <f>299693</f>
- <g>https://pear.php.net/get/PEAR-1.7.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.7.0</g>
  <x xlink:href="package.1.7.0.xml"/>
 </r>

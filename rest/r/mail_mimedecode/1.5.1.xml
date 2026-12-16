@@ -24,6 +24,6 @@
     Requests
     #12365 - Add option to also include raw attached messages patched on the request of till</n>
  <f>9571</f>
- <g>https://pear.php.net/get/Mail_mimeDecode-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/Mail_mimeDecode-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

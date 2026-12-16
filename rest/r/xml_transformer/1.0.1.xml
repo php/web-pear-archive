@@ -21,6 +21,6 @@ into an output XML tree without the need for XSLT.
   disabled by default to restore backwards compatibility
   with XML_Transformer versions prior to 0.9.0.</n>
  <f>19055</f>
- <g>https://pear.php.net/get/XML_Transformer-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Transformer-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

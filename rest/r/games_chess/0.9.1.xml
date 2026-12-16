@@ -25,6 +25,6 @@ ways are found to use it.  When the API stabilizes, the stability will increase.
 convert all unit tests to .phpt format
 allow placement move to interpose in a check for Crazyhouse variant</n>
  <f>80821</f>
- <g>https://pear.php.net/get/Games_Chess-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

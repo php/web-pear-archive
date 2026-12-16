@@ -40,6 +40,6 @@ pre 1970 and post 2038.</d>
 * Added formatting function 'Date::format2()' that uses a 'YYYY-MM-DD'-style formatting code
 * Added formatting function 'Date::format3()' to allow date-formatting using the formatting code of 'date()'</n>
  <f>216189</f>
- <g>https://pear.php.net/get/Date-1.5.0a1.tgz</g>
+ <g>https://pear.php.net/get/Date-1.5.0a1</g>
  <x xlink:href="package.1.5.0a1.xml"/>
 </r>

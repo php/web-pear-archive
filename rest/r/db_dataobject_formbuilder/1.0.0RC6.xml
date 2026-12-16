@@ -26,6 +26,6 @@ Changes:
 - package.xml 2.0 is now used exclusively, you must have PEAR 1.4.4 or greater installed to install DB_DataObject_FormBuilder
 - This package is now licensed under the LGPL</n>
  <f>68001</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC6.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-1.0.0RC6</g>
  <x xlink:href="package.1.0.0RC6.xml"/>
 </r>

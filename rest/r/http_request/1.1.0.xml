@@ -17,6 +17,6 @@ Proxy Authentication, SSL etc.
  <da>2003-01-20 15:04:00</da>
  <n>Added SSL support as long as you have PHP 4.3.0+ and the OpenSSL extension. Net_URL 1.0.6 is now required.</n>
  <f>6007</f>
- <g>https://pear.php.net/get/HTTP_Request-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

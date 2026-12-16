@@ -39,6 +39,6 @@ Major features:
 - XML_Query2XML now comes with 1159 phpt unit tests
 Note: No changes were introduced since 1.6.0RC1.</n>
  <f>338286</f>
- <g>https://pear.php.net/get/XML_Query2XML-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

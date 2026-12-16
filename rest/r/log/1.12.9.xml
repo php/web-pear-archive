@@ -15,6 +15,6 @@
  <da>2015-06-14 23:33:30</da>
  <n>Updating the pear/pear_exception dependency to a stable release.</n>
  <f>46753</f>
- <g>https://pear.php.net/get/Log-1.12.9.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.9</g>
  <x xlink:href="package.1.12.9.xml"/>
 </r>

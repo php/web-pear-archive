@@ -19,6 +19,6 @@
 - Changed version numbering to conform to PEAR standards
 - Removed duplicate require_once() of Exception.php from CodeSniffer.php</n>
  <f>50028</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

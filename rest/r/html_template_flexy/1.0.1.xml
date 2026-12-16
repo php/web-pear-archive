@@ -63,6 +63,6 @@ to use it too!)
 Bugs
   #------ Fix Missing include of Token.php</n>
  <f>100820</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

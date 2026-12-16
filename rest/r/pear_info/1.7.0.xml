@@ -24,6 +24,6 @@
 - docs and website teams are empty and will not be display on credits page.
 - definitively removed support of PEAR 1.3.x</n>
  <f>56638</f>
- <g>https://pear.php.net/get/PEAR_Info-1.7.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.7.0</g>
  <x xlink:href="package.1.7.0.xml"/>
 </r>

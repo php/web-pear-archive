@@ -27,6 +27,6 @@ stable release. The following changes were made to the package files:
  - Fixed bug 3362: bug in Net_FTP::_rm_file.
  - Added PEAR 1.4 compatible package2.xml (package.xml version 2.0).</n>
  <f>19491</f>
- <g>https://pear.php.net/get/Net_FTP-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_FTP-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

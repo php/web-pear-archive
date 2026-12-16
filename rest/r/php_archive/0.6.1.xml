@@ -17,6 +17,6 @@
  * fix faulty dependency on unreleased Archive_Tar
  * fix version_compare()'s bungling of versioning ending with -dev</n>
  <f>28890</f>
- <g>https://pear.php.net/get/PHP_Archive-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

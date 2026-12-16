@@ -16,6 +16,6 @@
  <da>2003-10-20 20:16:00</da>
  <n>Bugfix release: This version should prevent/solve the problems with the undefined index with some pear installers</n>
  <f>1850</f>
- <g>https://pear.php.net/get/Crypt_RC4-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Crypt_RC4-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

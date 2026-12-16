@@ -18,6 +18,6 @@
 Minor feature addition:
 * implement Request #7362: Add archive collapsing to greatly reduce phar base size</n>
  <f>111448</f>
- <g>https://pear.php.net/get/PHP_Archive-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

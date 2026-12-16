@@ -22,6 +22,6 @@
 Bug #19228 Fatal error: Cannot use object of type PEAR_Error
 Bug #19213 Undefined array index in Metar.php</n>
  <f>55519</f>
- <g>https://pear.php.net/get/Services_Weather-1.4.7.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.4.7</g>
  <x xlink:href="package.1.4.7.xml"/>
 </r>

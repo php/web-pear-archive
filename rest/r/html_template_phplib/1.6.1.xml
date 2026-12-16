@@ -20,6 +20,6 @@ well as some speed improvements.</d>
 - Fix autoloading definition for composer 1.11
 - Fix LGPL SPDX license identifier in composer.json</n>
  <f>18014</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

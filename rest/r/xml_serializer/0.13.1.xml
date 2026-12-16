@@ -24,6 +24,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
 - fixed error handling (suppress error handling, when XML_Util returns an error) (patch by Lukas Smith)
 - replaced some left-over tabs with spaces</n>
  <f>14997</f>
- <g>https://pear.php.net/get/XML_Serializer-0.13.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.13.1</g>
  <x xlink:href="package.0.13.1.xml"/>
 </r>

@@ -20,6 +20,6 @@ The internals of the Log_observer system have been rewritten for general cleanli
 
 The Log class now offers public setIdent() and getIdent() members for setting and getting the Log instance's identification string during the object's lifetime.</n>
  <f>11080</f>
- <g>https://pear.php.net/get/Log-1.6.3.tgz</g>
+ <g>https://pear.php.net/get/Log-1.6.3</g>
  <x xlink:href="package.1.6.3.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2019-11-19 16:22:29</da>
  <n>* PR #3:  Fix compatibility with PHP 7.4</n>
  <f>85280</f>
- <g>https://pear.php.net/get/PHP_Archive-0.13.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.13.0</g>
  <x xlink:href="package.0.13.0.xml"/>
 </r>

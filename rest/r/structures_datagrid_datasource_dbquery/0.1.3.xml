@@ -17,6 +17,6 @@ SQL query.</d>
  <n>- multiple record count queries are now avoided by using caching of the number
   of records</n>
  <f>3973</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DBQuery-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

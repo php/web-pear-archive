@@ -31,6 +31,6 @@ PHP_UML:
 * When the mode &quot;onlyAPI&quot; is on (by default, it is off), only the elements whose docblocks contain @api are included in the final API (thanks to Karsten Dambekalns)
 * Console_CommandLine is now a required dependency</n>
  <f>987048</f>
- <g>https://pear.php.net/get/PHP_UML-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

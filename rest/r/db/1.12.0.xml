@@ -56,6 +56,6 @@ DB is compatible with PHP 5 and PHP 7.</d>
 * task: Mark mssql-Driver, mysql-Driver and sybase-Driver as Deprecated #21
 * bug: PHP 8.0 testcase failure #23 #24</n>
  <f>135799</f>
- <g>https://pear.php.net/get/DB-1.12.0.tgz</g>
+ <g>https://pear.php.net/get/DB-1.12.0</g>
  <x xlink:href="package.1.12.0.xml"/>
 </r>

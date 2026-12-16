@@ -19,6 +19,6 @@
 * Improved source package distribution
 * Added support for Travis CI</n>
  <f>12936</f>
- <g>https://pear.php.net/get/Net_URL2-2.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.0.2</g>
  <x xlink:href="package.2.0.2.xml"/>
 </r>

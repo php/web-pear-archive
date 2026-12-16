@@ -15,6 +15,6 @@
  <da>2008-09-05 01:03:15</da>
  <n>- Correcting some breakage in Log::_getBacktraceVars(). (Bug 14595)</n>
  <f>41978</f>
- <g>https://pear.php.net/get/Log-1.11.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.11.2</g>
  <x xlink:href="package.1.11.2.xml"/>
 </r>

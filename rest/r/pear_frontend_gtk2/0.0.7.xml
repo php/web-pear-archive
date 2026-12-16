@@ -20,6 +20,6 @@
  <da>2005-12-28 16:35:57</da>
  <n>* Fixed crash because PEAR_Frontend_Gtk2 wasn't recognized as PEAR_Frontend</n>
  <f>34792</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.0.7.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.0.7</g>
  <x xlink:href="package.0.0.7.xml"/>
 </r>

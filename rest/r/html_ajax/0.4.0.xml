@@ -26,6 +26,6 @@
 	Added support to formEncode to return form data in an array
 	Added support for exporting callbacks using the PHP callback pseudo-type</n>
  <f>129440</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

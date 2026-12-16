@@ -41,6 +41,6 @@ produce images using GD or Scalable Vector Graphics (SVG).
 
 * Fixed incompatibilities with PHP 5.</n>
  <f>5763</f>
- <g>https://pear.php.net/get/Image_GIS-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Image_GIS-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

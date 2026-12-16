@@ -19,6 +19,6 @@ well as some speed improvements.</d>
  <n>- Fix bug #12229: broken blocks not detected [cweiske]
 - Validate variables</n>
  <f>16062</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.4.0a3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.4.0a3</g>
  <x xlink:href="package.1.4.0a3.xml"/>
 </r>

@@ -22,6 +22,6 @@
  <n>* Add $parameters class var. (Fixes #2083)
 * Quote filenames in _fileAutoDetect() (Fixes #2078)</n>
  <f>4376</f>
- <g>https://pear.php.net/get/MIME_Type-1.0.0beta3.tgz</g>
+ <g>https://pear.php.net/get/MIME_Type-1.0.0beta3</g>
  <x xlink:href="package.1.0.0beta3.xml"/>
 </r>

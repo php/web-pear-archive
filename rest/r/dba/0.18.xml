@@ -37,6 +37,6 @@ this out.
     * added sanity checks for schemas when creating a new table
     * maintenance fixes to the SQL parser; lots of tokens are now defined</n>
  <f>33989</f>
- <g>https://pear.php.net/get/DBA-0.18.tgz</g>
+ <g>https://pear.php.net/get/DBA-0.18</g>
  <x xlink:href="package.0.18.xml"/>
 </r>

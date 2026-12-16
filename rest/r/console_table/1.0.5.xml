@@ -18,6 +18,6 @@
  <n>* Allow to specify separator rules in addData().
 * Fix warnings when combining separator rules and callback filters (Bug #8566).</n>
  <f>7052</f>
- <g>https://pear.php.net/get/Console_Table-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

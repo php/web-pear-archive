@@ -16,6 +16,6 @@
  <n>- Request #8054: this DataSource driver is now compatible with tab delimiters
   (thanks to Markus Ernst, derernst at gmx dot ch)</n>
  <f>1866</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_CSV-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_CSV-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

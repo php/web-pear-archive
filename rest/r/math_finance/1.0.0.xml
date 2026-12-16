@@ -22,6 +22,6 @@
 - Added missing phpdoc parameter documentation for interestPayment and principalPayment functions.
 - Now depends on the Math_Numerical_RootFinding stable release.</n>
  <f>8654</f>
- <g>https://pear.php.net/get/Math_Finance-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Finance-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

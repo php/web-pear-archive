@@ -34,6 +34,6 @@ spawning standalone daemons, and for example includes:
  * Moved pidfile to own subdir, otherwise it can never be removed when user is not root anymore
  * Fixed bug: _die Won't actually cause the daemon to die if there was a permission issue with writing pidfiles</n>
  <f>30708</f>
- <g>https://pear.php.net/get/System_Daemon-0.6.3.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.6.3</g>
  <x xlink:href="package.0.6.3.xml"/>
 </r>

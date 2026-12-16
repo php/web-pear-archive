@@ -17,6 +17,6 @@
  <n>Added a new 'null' log handler.
 Added a flush() method to the public Log API.</n>
  <f>25463</f>
- <g>https://pear.php.net/get/Log-1.8.2.tgz</g>
+ <g>https://pear.php.net/get/Log-1.8.2</g>
  <x xlink:href="package.1.8.2.xml"/>
 </r>

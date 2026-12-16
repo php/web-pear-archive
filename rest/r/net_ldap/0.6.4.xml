@@ -26,6 +26,6 @@
 	- Fixed bug #289 and #290.
     	Todo: Rewrite entry.php :-)</n>
  <f>22253</f>
- <g>https://pear.php.net/get/Net_LDAP-0.6.4.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.6.4</g>
  <x xlink:href="package.0.6.4.xml"/>
 </r>

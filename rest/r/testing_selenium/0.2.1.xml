@@ -34,6 +34,6 @@ the Selenium Server.  (The Selenium Server is a Java application.)</d>
 - Fixed Bug #9119. See Bug9119.php. Use urlencode() instead htmlspecialchars() in doCommand.
 - Changed Test Website http://www.unchiku.com/ to http://www.ganchiku.com/</n>
  <f>2183128</f>
- <g>https://pear.php.net/get/Testing_Selenium-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Testing_Selenium-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

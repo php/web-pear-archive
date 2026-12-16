@@ -16,6 +16,6 @@
  <n>* Fix Bug #2854: mistype [cellog]
 * Fix Bug #8410: attribute not initilised [cellog]</n>
  <f>6147</f>
- <g>https://pear.php.net/get/Payment_Clieop-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Payment_Clieop-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

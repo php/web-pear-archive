@@ -24,6 +24,6 @@ Currently supported color models:
  <n>* Fixed bug #6395, a typo/bug in the package files.
 * Corrected the license in the package.xml file.</n>
  <f>16018</f>
- <g>https://pear.php.net/get/Image_Color2-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Image_Color2-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

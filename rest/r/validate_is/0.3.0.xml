@@ -22,6 +22,6 @@ Bug #11824	phpcs/Coding Standards issues highlighted in IS.php
 Bug #11864	test of postalCodes when run from CVS doesn't work
 Bug #14867	Can't run unit tests from CVS without warnings</n>
  <f>117719</f>
- <g>https://pear.php.net/get/Validate_IS-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_IS-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

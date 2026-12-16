@@ -47,6 +47,6 @@ New Features
   - FLEXYSTART and FLEXYSTARTCHILDREN tags added so when use you include sub
     templates, you can avoid including HEAD etc. tags.</n>
  <f>28930</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

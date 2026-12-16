@@ -18,6 +18,6 @@ language negotiation or HTTP redirection.
  <da>2004-07-14 04:09:38</da>
  <n>* Fixed Bug #1858 - relative redirects were missing a trailing slash</n>
  <f>4242</f>
- <g>https://pear.php.net/get/HTTP-1.3.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP-1.3.1</g>
  <x xlink:href="package.1.3.1.xml"/>
 </r>

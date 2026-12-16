@@ -24,6 +24,6 @@
  <da>2009-04-23 08:24:00</da>
  <n>* Ported the connect() method from Net_LDAP2 since it fixes some connection issues</n>
  <f>74728</f>
- <g>https://pear.php.net/get/Net_LDAP-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

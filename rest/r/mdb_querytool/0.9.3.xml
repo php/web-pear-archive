@@ -24,6 +24,6 @@ written by Wolfram Kriesing and Paolo Panto (vision:produktion, wk@visionp.de).
  <n>- fixed stupid connection bug (my bad :p)
 - other minor fixes/updates</n>
  <f>18191</f>
- <g>https://pear.php.net/get/MDB_QueryTool-0.9.3.tgz</g>
+ <g>https://pear.php.net/get/MDB_QueryTool-0.9.3</g>
  <x xlink:href="package.0.9.3.xml"/>
 </r>

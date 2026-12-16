@@ -15,6 +15,6 @@
  <da>2010-08-01 01:20:04</da>
  <n>* Allow query string parameters in the endpoint URLs (like Google Apps)</n>
  <f>92451</f>
- <g>https://pear.php.net/get/OpenID-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/OpenID-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

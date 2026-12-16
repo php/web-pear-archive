@@ -38,6 +38,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
 - introduces ChangeLog and NEWS files for history and quality assurance
 - upgrades license from PHP 3.0 to 3.01</n>
  <f>74907</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b1</g>
  <x xlink:href="package.1.6.0b1.xml"/>
 </r>

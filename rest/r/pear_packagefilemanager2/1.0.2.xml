@@ -35,6 +35,6 @@ Features include
 * Fixed Bug #17990: PHP Notice: Undefined index: date in PackageFileManager2.php [dufuz]
 * Directory &quot;scripts&quot; is now mapped to role script</n>
  <f>43251</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager2-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

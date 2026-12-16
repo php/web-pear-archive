@@ -15,6 +15,6 @@
  <da>2010-07-20 17:07:09</da>
  <n>* Removed the automatic adding of a Content-Type header for consumer requests</n>
  <f>51237</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.18.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.18</g>
  <x xlink:href="package.0.1.18.xml"/>
 </r>

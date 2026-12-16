@@ -16,6 +16,6 @@
  <da>2012-05-24 08:54:33</da>
  <n>- Fixes Bug #19434:	Bad roles for test and doc files. Props to Remi Collet for reporting.</n>
  <f>32355</f>
- <g>https://pear.php.net/get/Cache_Lite-1.7.15.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.7.15</g>
  <x xlink:href="package.1.7.15.xml"/>
 </r>

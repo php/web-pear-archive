@@ -74,6 +74,6 @@ new:
  - setAutoRetry() method added.
    Autoretrying of connecting to the IRC server, is now supported.</n>
  <f>137037</f>
- <g>https://pear.php.net/get/Net_SmartIRC-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

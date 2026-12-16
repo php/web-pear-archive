@@ -16,6 +16,6 @@
  <n>* Removed dependency on PEAR and PEAR_Exception
 * Disabled E_DEPRECATED notices when generating package.xml file</n>
  <f>93020</f>
- <g>https://pear.php.net/get/OpenID-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/OpenID-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

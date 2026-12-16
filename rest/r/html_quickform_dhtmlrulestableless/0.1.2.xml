@@ -31,6 +31,6 @@ echo $renderer-&gt;toHtml();</d>
  <n>- the example file was extended and corrected to be fully XHTML valid, it also
   contains the latest stylesheet changes from the Tableless renderer</n>
  <f>4432</f>
- <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

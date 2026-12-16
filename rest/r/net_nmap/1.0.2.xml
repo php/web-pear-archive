@@ -23,6 +23,6 @@ Nmap is available from http://nmap.org/</d>
  <n>- Fixed. #16268 OS Guess wrong Sort Order
 - Fixed. #16336 Error getting OS if the osmatch tag is not present in the XML</n>
  <f>25009</f>
- <g>https://pear.php.net/get/Net_Nmap-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Nmap-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

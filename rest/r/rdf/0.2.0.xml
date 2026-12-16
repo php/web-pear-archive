@@ -20,6 +20,6 @@ http://www.wiwiss.fu-berlin.de/suhl/bizer/rdfapi/.</d>
 QA release
 Bug #17784 Avoid ereg</n>
  <f>57012</f>
- <g>https://pear.php.net/get/RDF-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/RDF-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

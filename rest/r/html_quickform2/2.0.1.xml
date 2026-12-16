@@ -59,6 +59,6 @@ Other features and changes
  * Extracted removeErrorMessage() from removeRelatedErrors() of qf.Validator
    for easier customizing of client-side errors output</n>
  <f>179099</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.0.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.0.1</g>
  <x xlink:href="package.2.0.1.xml"/>
 </r>

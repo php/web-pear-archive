@@ -20,6 +20,6 @@ base package for some other DataSource drivers like CSV or XML.</d>
 - bug #6582: the method sort() in Array DataSource driver can no longer
   be called statically (this method should have been used only internally)</n>
  <f>2390</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_Array-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

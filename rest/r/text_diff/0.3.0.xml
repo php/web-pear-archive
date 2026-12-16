@@ -19,6 +19,6 @@
 * Fix assertion with PHP 5 (PEAR bug #10423).
 * Add shell diff engine (PEAR bug #12051).</n>
  <f>18660</f>
- <g>https://pear.php.net/get/Text_Diff-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Diff-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

@@ -19,6 +19,6 @@
 * List: Starting count by zero as Xhtml render relies on it (erroneous &lt;/li&gt; at begin)
 * Really add superscript and subscript extensions (forgoten in package file list)</n>
  <f>15048</f>
- <g>https://pear.php.net/get/Text_Wiki_BBCode-0.0.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki_BBCode-0.0.3</g>
  <x xlink:href="package.0.0.3.xml"/>
 </r>

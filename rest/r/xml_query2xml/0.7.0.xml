@@ -46,6 +46,6 @@ This means that no matter which error handling mechanism is used within
 ADOdb, XML_Query2XML will behave the same. It will throw an
 XML_Query2XML_DBException in case of a database error.</n>
  <f>100640</f>
- <g>https://pear.php.net/get/XML_Query2XML-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

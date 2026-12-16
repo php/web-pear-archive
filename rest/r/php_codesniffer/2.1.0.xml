@@ -56,6 +56,6 @@
 - Fixed bug #373 : Double quote usage fix removing too many double quotes
 - Fixed bug #20196 : 1.5.2 breaks scope_closer position</n>
  <f>453888</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

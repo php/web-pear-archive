@@ -43,6 +43,6 @@
 ---- If only an hour and minute are specified (or only one of the 2) you will get H:i with no s
 ---- If only seconds are specified you would get 0 for hour and minute</n>
  <f>36896</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.11.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.11.2</g>
  <x xlink:href="package.0.11.2.xml"/>
 </r>

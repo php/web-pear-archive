@@ -16,6 +16,6 @@
  <n>- fixed bug #12693: wrong order of require_once
 - added missing file to package: ChainedBlockStream.php</n>
  <f>12111</f>
- <g>https://pear.php.net/get/OLE-0.6.1.tgz</g>
+ <g>https://pear.php.net/get/OLE-0.6.1</g>
  <x xlink:href="package.0.6.1.xml"/>
 </r>

@@ -21,6 +21,6 @@ Remove call time pass by references -- fatal in PHP 5.4.
 Bug #12264 Warnings &amp; notices
 PHPUnit 3.6+ compatibility</n>
  <f>99111</f>
- <g>https://pear.php.net/get/Science_Chemistry-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Science_Chemistry-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

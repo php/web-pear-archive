@@ -22,6 +22,6 @@ It makes it easier for developers to create and maintain PEAR package.xml files 
 * improvements
 - PEAR::PHP_Compat package begin optional dependency (only required for PHP4)</n>
  <f>23325</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend_Web-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Frontend_Web-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

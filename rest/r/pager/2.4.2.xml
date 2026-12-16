@@ -19,6 +19,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
  <da>2006-06-07 10:09:24</da>
  <n>- fix double escaping of arg_separator when php.ini's arg_separator.output = &quot;&amp;amp;&quot;</n>
  <f>31221</f>
- <g>https://pear.php.net/get/Pager-2.4.2.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.4.2</g>
  <x xlink:href="package.2.4.2.xml"/>
 </r>

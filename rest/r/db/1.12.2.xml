@@ -51,6 +51,6 @@ DB is compatible with PHP 5 and PHP 8.</d>
 * Bug: Errors raised in DB_storage::toString() if there are multi-column keys, on PHP &gt;= 7 #35
 * Bug: sqlite3 back-end incorrectly refers to 'resource' objects #38 #39</n>
  <f>137662</f>
- <g>https://pear.php.net/get/DB-1.12.2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.12.2</g>
  <x xlink:href="package.1.12.2.xml"/>
 </r>

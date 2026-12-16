@@ -15,6 +15,6 @@
  <da>2008-12-07 20:44:18</da>
  <n>Fixed Bug #14760: Bug in getDocTypeDeclaration() [ashnazg|fpospisil]</n>
  <f>17729</f>
- <g>https://pear.php.net/get/XML_Util-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Util-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

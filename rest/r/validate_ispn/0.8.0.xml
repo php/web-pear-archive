@@ -24,6 +24,6 @@
  <da>2021-08-10 19:37:59</da>
  <n>* PR #5: Fix PHP 8 compatibility</n>
  <f>6103</f>
- <g>https://pear.php.net/get/Validate_ISPN-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_ISPN-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

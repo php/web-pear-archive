@@ -16,6 +16,6 @@
  <da>2005-01-05 18:05:47</da>
  <n>Implements changes proposed by Justin Patrin in his conditional vote (http://pear.php.net/pepr/pepr-vote-show.php?id=171&amp;handle=justinpatrin). Also fixes bug #3102 and implements a test for HTTPS. Monitor now uses references instead of variable copying for manipulation of alerter and client objects, thereby reducing memory overhead (thanks to Ian Eure for this suggestion). Finally, all tests are now in phpt format.</n>
  <f>10450</f>
- <g>https://pear.php.net/get/Net_Monitor-0.0.7.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.0.7</g>
  <x xlink:href="package.0.0.7.xml"/>
 </r>

@@ -24,6 +24,6 @@ Bug Fixes:
     #11586 - missing default value in Generator for class_prefix caused warning
     #11584 - typo in Generator caused permissions to be incorrectly set on ini file.</n>
  <f>63184</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.7.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.7</g>
  <x xlink:href="package.1.8.7.xml"/>
 </r>

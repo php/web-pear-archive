@@ -19,6 +19,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <da>2019-04-08 09:18:15</da>
  <n>* Improved performance by increasing read buffer size</n>
  <f>21134</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.7.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.7</g>
  <x xlink:href="package.1.4.7.xml"/>
 </r>

@@ -19,6 +19,6 @@ based on the given configuration.
  <da>2004-11-18 14:05:39</da>
  <n>Implement fix for bug #2677: Empty array for $arguments parameter (Bertrand Gugger)</n>
  <f>16199</f>
- <g>https://pear.php.net/get/Console_Getargs-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Console_Getargs-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

@@ -50,6 +50,6 @@ csv_palm =&gt; Palm CSV.
 eudora =&gt; Eudora address book
 + Upgraded File package dependency to version  &gt;= 1.2.1</n>
  <f>23427</f>
- <g>https://pear.php.net/get/Contact_AddressBook-0.4.0alpha1.tgz</g>
+ <g>https://pear.php.net/get/Contact_AddressBook-0.4.0alpha1</g>
  <x xlink:href="package.0.4.0alpha1.xml"/>
 </r>

@@ -20,6 +20,6 @@
 * Type hints fixed to better reflect reality
 * CS fixes, minor changes to parseAttributes() method</n>
  <f>9273</f>
- <g>https://pear.php.net/get/HTML_Common2-2.3.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-2.3.1</g>
  <x xlink:href="package.2.3.1.xml"/>
 </r>

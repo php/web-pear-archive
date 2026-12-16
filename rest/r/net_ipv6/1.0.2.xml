@@ -21,6 +21,6 @@
 Bug #3405: compress() does not compress '0000'
 Thanks to elfrink at introweb dot nl</n>
  <f>2647</f>
- <g>https://pear.php.net/get/Net_IPv6-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

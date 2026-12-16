@@ -26,6 +26,6 @@ Bug Fixes:
   #---- used wrong variable for checking prefixes.
       (Stephane Gully)</n>
  <f>49183</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.7.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.7</g>
  <x xlink:href="package.1.7.7.xml"/>
 </r>

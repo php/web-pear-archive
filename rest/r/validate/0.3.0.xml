@@ -34,6 +34,6 @@
   RFC2396 compliant
 - Move to PHP 3.0 license</n>
  <f>26273</f>
- <g>https://pear.php.net/get/Validate-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

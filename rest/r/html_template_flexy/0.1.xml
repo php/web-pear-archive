@@ -41,6 +41,6 @@ Email - For parsing email templates
       - added {q_include:#aaaaa.html#} to simpletags to support quicktemplate.
       - changed to DIRECTORY_SEPERATOR and removed base directory check in windows.</n>
  <f>9367</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

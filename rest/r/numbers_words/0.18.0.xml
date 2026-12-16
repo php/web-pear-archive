@@ -63,6 +63,6 @@ The following languages are supported:
 This release changes class names and locations of locale files.
 This is a backwards compatibility break.</n>
  <f>64706</f>
- <g>https://pear.php.net/get/Numbers_Words-0.18.0.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.18.0</g>
  <x xlink:href="package.0.18.0.xml"/>
 </r>

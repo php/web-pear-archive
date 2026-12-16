@@ -22,6 +22,6 @@ is the use of a factory pattern.  Again, see the examples.</d>
  * Fix Bug #17115: Tests fail [till]
  * Implement Feature #17080: Avoid setting include path in unit tests [till]</n>
  <f>31037</f>
- <g>https://pear.php.net/get/File_IMC-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/File_IMC-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

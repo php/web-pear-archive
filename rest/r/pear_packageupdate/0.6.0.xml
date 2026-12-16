@@ -31,6 +31,6 @@ TIP: usefull if you want to alert web admin of an auto-update with all necessary
 - drop support of package xml version 1.0
 - example withoutFrontend.php updated (PEAR_PackageUpdate_Null class is now reusable)</n>
  <f>11949</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

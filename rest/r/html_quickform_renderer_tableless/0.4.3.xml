@@ -25,6 +25,6 @@ solutions for getting Firefox 1.x compatibility.
 (thanks to Brett Bieber and Alvin Woon for investigation on the layout issues
 and the provided solutions)</n>
  <f>6629</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.4.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.4.3</g>
  <x xlink:href="package.0.4.3.xml"/>
 </r>

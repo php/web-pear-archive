@@ -33,6 +33,6 @@
   establish a new Net_LDAP2_Entry object that represents an already existing entry inside
   some directory</n>
  <f>76091</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.0RC2</g>
  <x xlink:href="package.2.0.0RC2.xml"/>
 </r>

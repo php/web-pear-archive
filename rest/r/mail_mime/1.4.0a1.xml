@@ -34,6 +34,6 @@
 * Implement Feature #5934: Mail_Mime: choice for content disposition [cipri]
 * Implement Feature #6568: Mail_Mime: inline images referenced in CSS definitions not replaced. [cipri]</n>
  <f>19893</f>
- <g>https://pear.php.net/get/Mail_Mime-1.4.0a1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.4.0a1</g>
  <x xlink:href="package.1.4.0a1.xml"/>
 </r>

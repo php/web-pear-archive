@@ -26,6 +26,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 ** NOTE **
 If you want to use fallback mode on no match, please set true to $GLOBALS['_NET_USERAGENT_MOBILE_FALLBACK_ON_NOMATCH'] before calling factory().</n>
  <f>29473</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.24.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.24.0</g>
  <x xlink:href="package.0.24.0.xml"/>
 </r>

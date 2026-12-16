@@ -29,6 +29,6 @@
 - date():
  * #8851, date-validation allows letters in time.</n>
  <f>16296</f>
- <g>https://pear.php.net/get/Validate-0.6.5.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.6.5</g>
  <x xlink:href="package.0.6.5.xml"/>
 </r>

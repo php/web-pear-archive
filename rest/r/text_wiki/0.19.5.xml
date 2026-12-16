@@ -17,6 +17,6 @@
  <n>* Fixed bug 1709 (interwiki targets)
 * Fixed bug 1722 (dual Text_Wiki objects)</n>
  <f>30597</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.5.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19.5</g>
  <x xlink:href="package.0.19.5.xml"/>
 </r>

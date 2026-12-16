@@ -16,6 +16,6 @@
  <n>- fixed bizarre syntax error in PagamentoCerto.php
 - fixed bug where setPaymentMethod() had no effect at all</n>
  <f>12250</f>
- <g>https://pear.php.net/get/Payment_PagamentoCerto-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Payment_PagamentoCerto-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

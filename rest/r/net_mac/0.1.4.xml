@@ -17,6 +17,6 @@
 * Updated requires to require PHP 5.0 instead of 4.2 (per Mark Wiesemann)
 * Updated some PEAR CS</n>
  <f>5208</f>
- <g>https://pear.php.net/get/Net_MAC-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Net_MAC-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

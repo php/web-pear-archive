@@ -23,6 +23,6 @@ Fixes
 New Features
 -Added linkNewValueText option to allow customizing of the linkNewValue option text</n>
  <f>51030</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.15.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.15.0</g>
  <x xlink:href="package.0.15.0.xml"/>
 </r>

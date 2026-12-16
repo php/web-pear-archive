@@ -31,6 +31,6 @@
   For example: to delete all seen messages in current mailbox you can do:
         $imap-&gt;getDeleteMessages($imap-&gt;search(&quot;SEEN&quot;));</n>
  <f>21289</f>
- <g>https://pear.php.net/get/Net_IMAP-0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

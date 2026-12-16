@@ -88,6 +88,6 @@
 - Fixed bug #1124 : Squiz.Operators.ComparisonOperatorUsage does not detect bracketed conditions for inline IF statements
   -- Thanks to Raphael Horber for the patch</n>
  <f>511841</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.7.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.7.0</g>
  <x xlink:href="package.2.7.0.xml"/>
 </r>

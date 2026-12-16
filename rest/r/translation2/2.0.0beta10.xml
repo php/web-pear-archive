@@ -41,6 +41,6 @@ Currently, the following decorators are provided:
 - Fix Autoadd decorator, which was not adding entries for new string IDs for all languages,
   which made update() to fail on those strings.</n>
  <f>53443</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta10.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta10</g>
  <x xlink:href="package.2.0.0beta10.xml"/>
 </r>

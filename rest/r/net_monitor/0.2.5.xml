@@ -18,6 +18,6 @@ package 2.0
 Bug #8310 Modify Alert_Jabber to use Auth Digest
 Bug #14902 E_NOTICE error</n>
  <f>19098</f>
- <g>https://pear.php.net/get/Net_Monitor-0.2.5.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.2.5</g>
  <x xlink:href="package.0.2.5.xml"/>
 </r>

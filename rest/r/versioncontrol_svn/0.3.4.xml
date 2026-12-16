@@ -65,6 +65,6 @@ VersionControl_SVN is tested against Subversion 1.6.3</d>
 * Implement Feature #17415: escapeshellargs [mrook]
 * Implement Feature #17530: Enable --force command for update [mrook]</n>
  <f>34119</f>
- <g>https://pear.php.net/get/VersionControl_SVN-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/VersionControl_SVN-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

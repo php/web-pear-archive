@@ -40,6 +40,6 @@ Currently, the following decorators are provided:
 - fixed bug #11482: missing return in Translation2_Admin_Container_mdb2::addLang()
   when the table already exists</n>
  <f>55686</f>
- <g>https://pear.php.net/get/Translation2-2.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0RC1</g>
  <x xlink:href="package.2.0.0RC1.xml"/>
 </r>

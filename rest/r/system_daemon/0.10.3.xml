@@ -32,6 +32,6 @@ spawning standalone daemons, and for example includes:
  * Initialize options when needed. Fixes #17296
  * Newlines were accidentally single quoted (thanks Chris Sternal-Johnson)</n>
  <f>31253</f>
- <g>https://pear.php.net/get/System_Daemon-0.10.3.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.10.3</g>
  <x xlink:href="package.0.10.3.xml"/>
 </r>

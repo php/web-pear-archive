@@ -27,6 +27,6 @@ events to listeners that do the response processing.</d>
 * Perform GET request when redirecting via &lt;meta&gt; tag after POST (bug #13487)
 * Handle the case of quoted redirect url in &lt;meta&gt; tag (bug #13903)</n>
  <f>10015</f>
- <g>https://pear.php.net/get/HTTP_Client-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Client-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

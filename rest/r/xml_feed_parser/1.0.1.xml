@@ -18,6 +18,6 @@
  <n>Fixed bug in atom link handling that was preventing link retrieval
 Changed detection of text content type to avoid false positives</n>
  <f>74645</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

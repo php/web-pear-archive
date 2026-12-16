@@ -28,6 +28,6 @@ New Features
 -Added return of errors from processForm when DB operations fail
 --This is a slight BC break as further operations will no longer be attempted</n>
  <f>41981</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.14.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.14.0</g>
  <x xlink:href="package.0.14.0.xml"/>
 </r>

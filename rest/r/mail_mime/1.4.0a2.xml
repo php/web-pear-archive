@@ -22,6 +22,6 @@
 * Fix Bug #10306: Strings with Double Quotes get encoded wrongly [cipri]
 * Fix Bug #10596: Incorrect handling of text and html '0' bodies [cipri]</n>
  <f>20258</f>
- <g>https://pear.php.net/get/Mail_Mime-1.4.0a2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.4.0a2</g>
  <x xlink:href="package.1.4.0a2.xml"/>
 </r>

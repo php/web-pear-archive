@@ -16,6 +16,6 @@
  <da>2004-03-11 13:07:32</da>
  <n>It's now possible to request a persistent socket connection when calling the connect() method.</n>
  <f>8911</f>
- <g>https://pear.php.net/get/Net_SMTP-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

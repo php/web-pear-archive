@@ -56,6 +56,6 @@
 - Fixed bug #20044 : PSR1 camelCase check does not ignore leading underscores
 - Fixed bug #20045 : Errors about indentation for closures with multi-line 'use' in functions</n>
  <f>406387</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.7.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.7</g>
  <x xlink:href="package.1.4.7.xml"/>
 </r>

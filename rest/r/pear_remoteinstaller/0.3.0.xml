@@ -33,6 +33,6 @@ remote* commands as if they were local.</d>
 * Require PEAR 1.4.3 for security reasons
 * Add optional dep on ssh2 extension</n>
  <f>8127</f>
- <g>https://pear.php.net/get/PEAR_RemoteInstaller-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_RemoteInstaller-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

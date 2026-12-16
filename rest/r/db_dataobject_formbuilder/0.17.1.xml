@@ -20,6 +20,6 @@
 * elementTypeMap arrays need not have all options, only the ones you wish to override need to be specified
 * Added elementTypeMap entry for subForm</n>
  <f>56505</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.17.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.17.1</g>
  <x xlink:href="package.0.17.1.xml"/>
 </r>

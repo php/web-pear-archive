@@ -23,6 +23,6 @@ Features are:
  <da>2003-07-06 04:56:00</da>
  <n>Fixed Channel Join/Part/Quit Code</n>
  <f>92503</f>
- <g>https://pear.php.net/get/Net_IRC-0.0.7.tgz</g>
+ <g>https://pear.php.net/get/Net_IRC-0.0.7</g>
  <x xlink:href="package.0.0.7.xml"/>
 </r>

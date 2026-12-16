@@ -26,6 +26,6 @@ which shows which functions require which version and CLI output script</d>
 - With agreement of original package author (Davey Shafik), change license
   from PHP 3.01 to New BSD</n>
  <f>149562</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

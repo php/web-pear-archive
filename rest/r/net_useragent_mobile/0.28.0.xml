@@ -24,6 +24,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Added support for N902iX, SH702iS, N702iS, P702iD, D702iF, F882iES.
 - Fixed height of F902iS.</n>
  <f>30701</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.28.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.28.0</g>
  <x xlink:href="package.0.28.0.xml"/>
 </r>

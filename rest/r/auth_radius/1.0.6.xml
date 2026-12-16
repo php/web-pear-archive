@@ -20,6 +20,6 @@ If you are using MS-CHAP you need also the mhash and mcrypt extension.</d>
 * fix dependencies
 * optionally turn-off putStandardAttributes()</n>
  <f>8389</f>
- <g>https://pear.php.net/get/Auth_RADIUS-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Auth_RADIUS-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

@@ -30,6 +30,6 @@ Main features:
 * fixed bug #15377 (StoreFalse/True actions should have a boolean default value);
 * added relevant unit tests.</n>
  <f>33805</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

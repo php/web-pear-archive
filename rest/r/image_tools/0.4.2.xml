@@ -16,6 +16,6 @@ Available extensions are Border, Marquee, Mask, Swap and Thumbnail.</d>
  <da>2006-12-06 18:43:48</da>
  <n>* Fixed bug #9510 (Critical): Misprint</n>
  <f>16369</f>
- <g>https://pear.php.net/get/Image_Tools-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/Image_Tools-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

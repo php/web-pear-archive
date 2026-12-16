@@ -153,6 +153,6 @@
   * add a check for channel.xml up-to-dateness and gentle warning to users on
     installing a package from that channel</n>
  <f>264326</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a12.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a12</g>
  <x xlink:href="package.1.4.0a12.xml"/>
 </r>

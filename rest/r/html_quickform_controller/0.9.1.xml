@@ -30,6 +30,6 @@ Cool features:
 Fixes:
 * Action_Next on the last page validates the whole form, not just the page itself</n>
  <f>11137</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Controller-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Controller-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

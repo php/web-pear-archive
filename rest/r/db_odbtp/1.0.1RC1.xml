@@ -17,6 +17,6 @@ It can be used to remotely access any Win32-ODBC accessible database from any pl
  <da>2004-09-29 09:51:49</da>
  <n>First release.</n>
  <f>12721</f>
- <g>https://pear.php.net/get/DB_odbtp-1.0.1RC1.tgz</g>
+ <g>https://pear.php.net/get/DB_odbtp-1.0.1RC1</g>
  <x xlink:href="package.1.0.1RC1.xml"/>
 </r>

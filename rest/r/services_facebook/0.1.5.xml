@@ -16,6 +16,6 @@
  <n>* Changed names of setApi() and getApi() to setAPI() and getAPI().
 * Switched the default $api to be the new REST API.</n>
  <f>389794</f>
- <g>https://pear.php.net/get/Services_Facebook-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

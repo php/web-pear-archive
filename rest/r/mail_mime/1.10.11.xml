@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
 * Fix encoding recipient names with @ character and no space between name and address [alec]
 * Fix the license label in composer.json [jnkowa-gfk]</n>
  <f>40930</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.11.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.11</g>
  <x xlink:href="package.1.10.11.xml"/>
 </r>

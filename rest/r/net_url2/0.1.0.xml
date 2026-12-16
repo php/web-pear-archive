@@ -15,6 +15,6 @@
  <da>2007-05-07 20:17:21</da>
  <n>Convert to PHP5 only. PHP4 users should continue with version 1.0.15</n>
  <f>5358</f>
- <g>https://pear.php.net/get/Net_URL2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

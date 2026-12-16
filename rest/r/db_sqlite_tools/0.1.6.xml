@@ -22,6 +22,6 @@ extension
  <da>2006-08-18 11:59:24</da>
  <n>* Fixed bug &quot;cannnot be converted to int&quot;</n>
  <f>17012</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

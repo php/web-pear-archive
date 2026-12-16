@@ -16,6 +16,6 @@
  <n>* Fix bug #19234: Normalization of identifiers/openID not implemented correctly
 * Some doc block fixes</n>
  <f>93201</f>
- <g>https://pear.php.net/get/OpenID-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/OpenID-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

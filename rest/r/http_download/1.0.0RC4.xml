@@ -26,6 +26,6 @@ It features:
  <n>4th RC for stable release
 * Fixed Bug #3231 - duplicate else in generateETag()</n>
  <f>10343</f>
- <g>https://pear.php.net/get/HTTP_Download-1.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-1.0.0RC4</g>
  <x xlink:href="package.1.0.0RC4.xml"/>
 </r>

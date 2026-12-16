@@ -20,6 +20,6 @@
  <n>QA release
 Bug #13794 	Some numbers produce malformed &quot;UPC A&quot; barcodes</n>
  <f>12496</f>
- <g>https://pear.php.net/get/Image_Barcode-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Barcode-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

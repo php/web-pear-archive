@@ -19,6 +19,6 @@
  <da>2003-06-19 18:56:00</da>
  <n>* Method getAttributes() can now return the attributes in a string (Alexey Borzov)</n>
  <f>3637</f>
- <g>https://pear.php.net/get/HTML_Common-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

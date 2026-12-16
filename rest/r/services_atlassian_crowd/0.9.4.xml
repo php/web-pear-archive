@@ -20,6 +20,6 @@ class written by Infinite Campus, Inc.</d>
  <n>- fixed installation path in package.xml
 - fixed bug: #14955</n>
  <f>4448</f>
- <g>https://pear.php.net/get/Services_Atlassian_Crowd-0.9.4.tgz</g>
+ <g>https://pear.php.net/get/Services_Atlassian_Crowd-0.9.4</g>
  <x xlink:href="package.0.9.4.xml"/>
 </r>

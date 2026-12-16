@@ -25,6 +25,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
   script would die when the method is called.
 - Added display information for DoCoMo's N2102V, P505i.</n>
  <f>20459</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.12.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.12</g>
  <x xlink:href="package.0.12.xml"/>
 </r>

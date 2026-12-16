@@ -29,6 +29,6 @@ Main features:
 - added tests for xml usage;
 - some cosmetic changes.</n>
  <f>27383</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

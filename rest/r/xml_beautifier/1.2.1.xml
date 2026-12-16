@@ -17,6 +17,6 @@ You can  influence the way your document is beautified with several options, ran
  <n>Automatically built QA release
 Bug #17764 Patch: Using PCRE instead of ereg/eregi - olleolleolle</n>
  <f>15734</f>
- <g>https://pear.php.net/get/XML_Beautifier-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Beautifier-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

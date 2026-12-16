@@ -59,6 +59,6 @@ Bugfixes, PEAR Library:
 * ZE2 compatibility fixes
 * use getenv() as fallback for $_ENV</n>
  <f>71486</f>
- <g>https://pear.php.net/get/PEAR-1.0b1.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.0b1</g>
  <x xlink:href="package.1.0b1.xml"/>
 </r>

@@ -22,6 +22,6 @@ for helping build an HTML or GTK query result display.
 - Added more info in the data array: maxpages, firstpage, lastpage
 - Updated in-line doc with usage example</n>
  <f>3447</f>
- <g>https://pear.php.net/get/DB_Pager-0.7.tgz</g>
+ <g>https://pear.php.net/get/DB_Pager-0.7</g>
  <x xlink:href="package.0.7.xml"/>
 </r>

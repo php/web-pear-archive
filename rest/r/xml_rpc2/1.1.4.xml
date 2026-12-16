@@ -17,6 +17,6 @@
  <n>* PR #7  Don't include the full stacktrace of the original exception in the message of the CurlException
 * PR #8  Explicitly cast to integer before adding one</n>
  <f>68296</f>
- <g>https://pear.php.net/get/XML_RPC2-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

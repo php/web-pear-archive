@@ -25,6 +25,6 @@
     haSerializer and HTML_AJAX_Action bugs fixed
     Fixed Numerous Firefox bugs</n>
  <f>104703</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

@@ -18,6 +18,6 @@ string for a XUL listbox.</d>
 special characters are now converted to HTML entities
 (thanks to Bertrand Mansion, golgote at mamasam dot com)</n>
  <f>3413</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XUL-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XUL-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2010-10-04 18:52:59</da>
  <n>* Fixed sendRequest() bug with determining the method</n>
  <f>8883</f>
- <g>https://pear.php.net/get/Services_Digg2-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg2-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

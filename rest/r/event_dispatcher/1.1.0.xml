@@ -24,6 +24,6 @@ observer, passing the notification as the sole argument.</d>
 Swapped to PHPUnit 3
 QA release</n>
  <f>8500</f>
- <g>https://pear.php.net/get/Event_Dispatcher-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Event_Dispatcher-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

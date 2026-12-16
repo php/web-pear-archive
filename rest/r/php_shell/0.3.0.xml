@@ -19,6 +19,6 @@
 * fixed :set autoload
 * fixed $var in class ... { ... }</n>
  <f>88961</f>
- <g>https://pear.php.net/get/PHP_Shell-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Shell-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

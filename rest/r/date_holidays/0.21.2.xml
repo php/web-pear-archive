@@ -17,6 +17,6 @@
 * Dependency on PEAR updated to version 1.6.0
 * Dependency on PHP updated to 4.4.9 or newer</n>
  <f>37825</f>
- <g>https://pear.php.net/get/Date_Holidays-0.21.2.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.21.2</g>
  <x xlink:href="package.0.21.2.xml"/>
 </r>

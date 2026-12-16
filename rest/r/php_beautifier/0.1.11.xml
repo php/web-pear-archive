@@ -23,6 +23,6 @@
 - Bug fix[7818]: Where curly brackets are used to indicate a variable class  property, PHP_Beautifier adds extra whitespace as if it were  parsing a class method or function.
 - Feature Request [#7854]: Rewrite T_OPEN_TAG_WITH_ECHO in the default filter, specially &quot;&lt;%=&quot; because it will be removed in PHP6. Currently implemented on Pear filter</n>
  <f>47781</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.11.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.11</g>
  <x xlink:href="package.0.1.11.xml"/>
 </r>

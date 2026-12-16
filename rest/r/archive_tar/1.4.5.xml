@@ -19,6 +19,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <da>2019-01-02 16:54:26</da>
  <n>* Fix Bug #23788: Relative symlinks are broken [mrook]</n>
  <f>20919</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.5.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.5</g>
  <x xlink:href="package.1.4.5.xml"/>
 </r>

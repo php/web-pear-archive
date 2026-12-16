@@ -21,6 +21,6 @@
  <n>Feature request:
 + add parameter to uncompress() to add leading zeros to an address (Pascal Uhlmann)</n>
  <f>9469</f>
- <g>https://pear.php.net/get/Net_IPv6-1.2.1b1.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.2.1b1</g>
  <x xlink:href="package.1.2.1b1.xml"/>
 </r>

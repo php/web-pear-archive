@@ -47,6 +47,6 @@ Bugs fixed:
 - pgsql: quote() did not support booleans
 - pgsql: modifyLimitQuery() generated wrong LIMIT clause</n>
  <f>60508</f>
- <g>https://pear.php.net/get/DB-1.4b1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.4b1</g>
  <x xlink:href="package.1.4b1.xml"/>
 </r>

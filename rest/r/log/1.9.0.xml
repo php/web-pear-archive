@@ -29,6 +29,6 @@ The composite handler's getIdent() method now returns the correct value.
 The file handler now only attempts to set the log file's mode if it created it.
 The factory() method will no longer attempt to include the handler file if the handler class has already been defined.</n>
  <f>36371</f>
- <g>https://pear.php.net/get/Log-1.9.0.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.0</g>
  <x xlink:href="package.1.9.0.xml"/>
 </r>

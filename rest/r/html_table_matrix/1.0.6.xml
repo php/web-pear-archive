@@ -27,6 +27,6 @@ Features:
  <n>* Remove call-time pass-by-reference.
 * Install examples in the right directory.</n>
  <f>5331</f>
- <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/HTML_Table_Matrix-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

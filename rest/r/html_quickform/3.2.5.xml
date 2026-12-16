@@ -93,6 +93,6 @@ in PHP versions 4.4 and 5.1 (see bugs #4725 and #4799).
 - Fixed #4611 (javascript for grouped autocomplete elements not output
   properly)</n>
  <f>97612</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.5</g>
  <x xlink:href="package.3.2.5.xml"/>
 </r>

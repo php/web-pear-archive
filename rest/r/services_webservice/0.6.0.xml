@@ -21,6 +21,6 @@ Bug #12390 - WSDL generation incorrect under https
 Bug #12389 - INI-Configuration interfered with in Class
 Bug #9924 - No BODY and HTML end tags</n>
  <f>20908</f>
- <g>https://pear.php.net/get/Services_Webservice-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Webservice-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

@@ -55,6 +55,6 @@ Features:
 - Fixed #1694 (ITStatic renders hidden element with brackets correctly,
   patch provided by milamamu)</n>
  <f>90694</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.3</g>
  <x xlink:href="package.3.2.3.xml"/>
 </r>

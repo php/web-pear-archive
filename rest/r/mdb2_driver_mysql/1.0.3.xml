@@ -20,6 +20,6 @@
 - properly quote query to prepare
 - added &quot;emulate_prepared&quot; option to force prepared statement emulation</n>
  <f>24699</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

@@ -37,6 +37,6 @@ PEAR_PackageFileManager is fully unit tested.</d>
  <n>* PHP 7 compliance
 * Make unit tests portable, resilient, work</n>
  <f>38086</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.7.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.7.1</g>
  <x xlink:href="package.1.7.1.xml"/>
 </r>

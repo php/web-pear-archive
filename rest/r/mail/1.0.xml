@@ -19,6 +19,6 @@ sendmail and SMTP. This package also provides a RFC 822 Email address list valid
  <da>2002-06-06 06:47:00</da>
  <n>Initial release as PEAR package</n>
  <f>10897</f>
- <g>https://pear.php.net/get/Mail-1.0.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

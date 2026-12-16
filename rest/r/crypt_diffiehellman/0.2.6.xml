@@ -18,6 +18,6 @@ of communication.</d>
  <da>2012-04-01 22:02:09</da>
  <n>* Removed PEAR dependency</n>
  <f>10908</f>
- <g>https://pear.php.net/get/Crypt_DiffieHellman-0.2.6.tgz</g>
+ <g>https://pear.php.net/get/Crypt_DiffieHellman-0.2.6</g>
  <x xlink:href="package.0.2.6.xml"/>
 </r>

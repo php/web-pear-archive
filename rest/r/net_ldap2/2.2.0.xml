@@ -26,6 +26,6 @@
 * Add support for PHP 7
 * Improve unit tests</n>
  <f>96134</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

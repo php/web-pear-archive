@@ -30,6 +30,6 @@ http://mailhide.recaptcha.net/apikey</d>
  <n>QA Release
 Bug #18487: Recapture has changed ssl certificates</n>
  <f>10915</f>
- <g>https://pear.php.net/get/Services_ReCaptcha-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Services_ReCaptcha-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

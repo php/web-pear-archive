@@ -16,6 +16,6 @@
  <n>minor bugfix release
 * E_STRICT/E_DEPRECATED errors displayed</n>
  <f>83047</f>
- <g>https://pear.php.net/get/PHP_Archive-0.11.4.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.11.4</g>
  <x xlink:href="package.0.11.4.xml"/>
 </r>

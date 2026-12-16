@@ -28,6 +28,6 @@ from either structure to another (from XML into DB).
  <da>2003-03-17 16:56:00</da>
  <n>* bugfix in Memory_Array::add method, which made the last element being added in a bogus way</n>
  <f>48824</f>
- <g>https://pear.php.net/get/Tree-0.2.4.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.2.4</g>
  <x xlink:href="package.0.2.4.xml"/>
 </r>

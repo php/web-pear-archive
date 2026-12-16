@@ -34,6 +34,6 @@ Features Added:
   #2086 - Support for buliding dataobjects for Views (use option build_view=1)
   #2240 - factory() called on a dataobject returns a new instance of that object.</n>
  <f>45244</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

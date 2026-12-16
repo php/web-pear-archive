@@ -16,6 +16,6 @@
  <da>2025-03-11 18:24:50</da>
  <n>* Fix: Set composer include path to keep other packages working</n>
  <f>20187</f>
- <g>https://pear.php.net/get/Net_URL2-2.2.2.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.2.2</g>
  <x xlink:href="package.2.2.2.xml"/>
 </r>

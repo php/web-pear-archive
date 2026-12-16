@@ -45,6 +45,6 @@ Fixed issues
    (doesn't got recognized when instance isn't constructed with these values;
    so they were useless in most of the cases)</n>
  <f>9906</f>
- <g>https://pear.php.net/get/HTML_TagCloud-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_TagCloud-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

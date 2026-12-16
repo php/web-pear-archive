@@ -15,6 +15,6 @@
  <da>2011-04-04 06:21:59</da>
  <n>* Fixes #18184 Added Googl driver from Hideyuki Shimooka</n>
  <f>9502</f>
- <g>https://pear.php.net/get/Services_ShortURL-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ShortURL-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

@@ -60,6 +60,6 @@ portability. Among other things MDB2 features:
 - _fixSequenceName() now just attempts to remove possible formatting, and only
   returns a boolean if no formatting was applied when the new &quot;check&quot; parameter is set to true</n>
  <f>87141</f>
- <g>https://pear.php.net/get/MDB2-2.0.0RC4.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0RC4</g>
  <x xlink:href="package.2.0.0RC4.xml"/>
 </r>

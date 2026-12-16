@@ -23,6 +23,6 @@
 - Bug fix: HP_Beautifier_Filter_IndentStyles::_call() doesn't have to return a value on success
 - Bug fix: Addes T_OBJECT_OPERATOR as token and t_object_operator on Default Filter.</n>
  <f>38047</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

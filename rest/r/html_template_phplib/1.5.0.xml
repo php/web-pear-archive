@@ -21,6 +21,6 @@ well as some speed improvements.</d>
 - Respect haltOnError settings
 - Implement request #15993: Add setIllegals() method for variable names</n>
  <f>18028</f>
- <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_PHPLIB-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

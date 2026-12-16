@@ -18,6 +18,6 @@
  <n>QA release
 Bug #17654  	postalCode does not return boolean but integer</n>
  <f>3389</f>
- <g>https://pear.php.net/get/Validate_AR-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_AR-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

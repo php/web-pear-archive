@@ -34,6 +34,6 @@ Bugfixes:
   * Incorrect check in Socket Adapter prevented Keep-alive from working in
     some cases (bug #17031)</n>
  <f>94516</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.0.0beta1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.0.0beta1</g>
  <x xlink:href="package.2.0.0beta1.xml"/>
 </r>

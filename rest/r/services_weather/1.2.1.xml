@@ -23,6 +23,6 @@ usable API and are properly documented.
     o Fixed bug on receiving a weather.com originated error
     o Changed keyAttribute in XML_Unserializer, needed for errno retrieval</n>
  <f>28524</f>
- <g>https://pear.php.net/get/Services_Weather-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Weather-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

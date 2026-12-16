@@ -24,6 +24,6 @@ http://pear.php.net/manual/.
 * Fixed problematic seeding of the randon number generator (hint by
   Stefan Esser)</n>
  <f>4341</f>
- <g>https://pear.php.net/get/Text_Password-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Password-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

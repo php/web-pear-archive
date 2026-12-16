@@ -23,6 +23,6 @@ It provides different calculation &quot;engines&quot; the default being based on
 * Added Calendar_Decorator_Textual to help fetching month and weekday names
 * Added Calendar_Decorator_Wrapper to help apply decorators to built calendar objects</n>
  <f>47853</f>
- <g>https://pear.php.net/get/Calendar-0.4.tgz</g>
+ <g>https://pear.php.net/get/Calendar-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

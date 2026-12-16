@@ -18,6 +18,6 @@
 * Fixed #20423: URI with IPv6 or IPvFuture not parsed
 * Imp: Test for RFC 3986 Section 1.1.2 Examples</n>
  <f>19102</f>
- <g>https://pear.php.net/get/Net_URL2-2.0.8.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.0.8</g>
  <x xlink:href="package.2.0.8.xml"/>
 </r>

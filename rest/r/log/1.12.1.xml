@@ -15,6 +15,6 @@
  <da>2010-05-28 17:56:16</da>
  <n>Fixing a rare notice when extracting the class name from a backtrace involving the composite handler. (Bug 17356)</n>
  <f>44601</f>
- <g>https://pear.php.net/get/Log-1.12.1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.1</g>
  <x xlink:href="package.1.12.1.xml"/>
 </r>

@@ -18,6 +18,6 @@ The Mail_Queue class puts mails in a temporary container, waiting to be fed to t
  <da>2010-10-25 15:46:29</da>
  <n>Bug #17993 	Package installed in wrong directory</n>
  <f>21800</f>
- <g>https://pear.php.net/get/Mail_Queue-1.2.6.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.2.6</g>
  <x xlink:href="package.1.2.6.xml"/>
 </r>

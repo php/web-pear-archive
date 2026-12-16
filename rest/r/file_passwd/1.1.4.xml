@@ -20,6 +20,6 @@ and custom formatted password files.
  <n>* Fixed File_Passwd::crypt_apr_md5(), 
   affecting MD5 encrypted passwords of File_Passwd_Authbasic</n>
  <f>23799</f>
- <g>https://pear.php.net/get/File_Passwd-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/File_Passwd-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

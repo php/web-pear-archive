@@ -17,6 +17,6 @@
 PR #7: Fix: Do not use each()
 PR #8: Fix Deprecated: Creation of dynamic property + loops for $matches</n>
  <f>21301</f>
- <g>https://pear.php.net/get/Text_Diff-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/Text_Diff-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

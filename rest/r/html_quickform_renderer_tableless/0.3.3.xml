@@ -36,6 +36,6 @@ echo $renderer-&gt;toHtml();</d>
   (thanks to Laurent Laville, pear at laurent-laville dot org)
 - the example file was extended and corrected to be fully XHTML valid</n>
  <f>5099</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

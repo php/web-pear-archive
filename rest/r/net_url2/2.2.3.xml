@@ -20,6 +20,6 @@
 * Imp: Update CI to GitHub Actions
 * Imp: Exclude dev files from Composer package</n>
  <f>20458</f>
- <g>https://pear.php.net/get/Net_URL2-2.2.3.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.2.3</g>
  <x xlink:href="package.2.2.3.xml"/>
 </r>

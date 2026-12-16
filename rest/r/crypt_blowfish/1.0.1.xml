@@ -16,6 +16,6 @@
  <da>2005-05-30 15:02:01</da>
  <n>Uses mcrypt if available</n>
  <f>11954</f>
- <g>https://pear.php.net/get/Crypt_Blowfish-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_Blowfish-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

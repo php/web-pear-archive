@@ -24,6 +24,6 @@ from html forms. Features:
  <n>QA release
 Bug #17787 avoid ereg</n>
  <f>13906</f>
- <g>https://pear.php.net/get/HTTP_Upload-1.0.0b2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Upload-1.0.0b2</g>
  <x xlink:href="package.1.0.0b2.xml"/>
 </r>

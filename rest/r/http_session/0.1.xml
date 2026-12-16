@@ -20,6 +20,6 @@ setExpire(), setIdle(),	isExpired(), isIdled() and others.
  <da>2003-02-14 11:30:00</da>
  <n>This is the first release.</n>
  <f>8080</f>
- <g>https://pear.php.net/get/HTTP_Session-0.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session-0.1</g>
  <x xlink:href="package.0.1.xml"/>
 </r>

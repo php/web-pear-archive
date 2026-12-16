@@ -16,6 +16,6 @@
  <da>2003-09-20 11:16:00</da>
  <n>Incorrect handling of the XROVER extension in getOverview() removed (heino)</n>
  <f>7113</f>
- <g>https://pear.php.net/get/Net_NNTP-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

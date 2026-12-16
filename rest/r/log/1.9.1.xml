@@ -18,6 +18,6 @@
  <n>The SQL handler failed to prepare the SQL statement when an existing database connection was provided. (Bug 5702)
 The SQL handler now supports user-provided SQL insertion statements via the 'sql' configuration parameter. (Request 5703)</n>
  <f>37821</f>
- <g>https://pear.php.net/get/Log-1.9.1.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.1</g>
  <x xlink:href="package.1.9.1.xml"/>
 </r>

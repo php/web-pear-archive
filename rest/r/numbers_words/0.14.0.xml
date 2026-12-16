@@ -47,6 +47,6 @@ The following languages are supported:
  <da>2005-09-18 15:54:14</da>
  <n>Fixed plural of pence (Thanks to Peter Dunham and Rob King). Added toCurrency method to en_GB language file. Fraction part can be written in digits (Thanks to Rob King).</n>
  <f>44088</f>
- <g>https://pear.php.net/get/Numbers_Words-0.14.0.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.14.0</g>
  <x xlink:href="package.0.14.0.xml"/>
 </r>

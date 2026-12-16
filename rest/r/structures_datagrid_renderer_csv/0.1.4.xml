@@ -17,6 +17,6 @@
   used in the internal fopen() calls (useful e.g. to append to an existing file)
   (thanks to Anthony Topper)</n>
  <f>3940</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

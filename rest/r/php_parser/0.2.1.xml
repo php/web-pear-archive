@@ -46,6 +46,6 @@ hooks into parsing to catch information.</d>
  <da>2007-06-17 01:40:00</da>
  <n>* fix Bug #11174: Parser.php installed to root of PEAR directory [cellog]</n>
  <f>70782</f>
- <g>https://pear.php.net/get/PHP_Parser-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Parser-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

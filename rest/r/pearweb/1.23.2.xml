@@ -28,6 +28,6 @@
  <da>2009-09-29 12:27:33</da>
  <n>- Fix bug #16655: Package redirection broken; returns DOAP [aharvey]</n>
  <f>511375</f>
- <g>https://pear.php.net/get/pearweb-1.23.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.23.2</g>
  <x xlink:href="package.1.23.2.xml"/>
 </r>

@@ -24,6 +24,6 @@
  <n>- fix Bug #8259: Strange regex generated
 - fix Bug #8593: if no statename &quot;const 1=1&quot; inserted</n>
  <f>47328</f>
- <g>https://pear.php.net/get/PHP_LexerGenerator-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_LexerGenerator-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

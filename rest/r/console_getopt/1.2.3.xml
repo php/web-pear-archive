@@ -16,6 +16,6 @@ short and long options.</d>
  <da>2007-06-12 15:53:50</da>
  <n>* fix Bug #11068: No way to read plain &quot;-&quot; option [cardoe]</n>
  <f>4011</f>
- <g>https://pear.php.net/get/Console_Getopt-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

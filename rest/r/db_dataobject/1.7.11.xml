@@ -24,6 +24,6 @@
 #3898 - fix count , which got broken by previous distinct argument changes
 #------ support $x IS NOT NULL using $obj-&gt;value = DB_DataObject_Cast::sql(&quot;NOT NULL&quot;);</n>
  <f>49165</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.11.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.11</g>
  <x xlink:href="package.1.7.11.xml"/>
 </r>

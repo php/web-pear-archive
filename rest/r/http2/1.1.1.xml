@@ -17,6 +17,6 @@ language negotiation or HTTP redirection.</d>
  <da>2013-10-23 18:35:53</da>
  <n>- Fix parsing arguments values without quotes</n>
  <f>13033</f>
- <g>https://pear.php.net/get/HTTP2-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP2-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

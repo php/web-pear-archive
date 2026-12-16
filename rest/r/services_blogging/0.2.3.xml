@@ -18,6 +18,6 @@
 - Add more docblocks, enhance existing ones (e.g. factory exceptions)
 - Set client version correctly</n>
  <f>13777</f>
- <g>https://pear.php.net/get/Services_Blogging-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Services_Blogging-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

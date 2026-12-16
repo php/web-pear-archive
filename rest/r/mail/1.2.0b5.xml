@@ -16,6 +16,6 @@
  <n>QA release.
 Updated minimum dependencies (Net_SMTP, PEAR, PHP)</n>
  <f>23073</f>
- <g>https://pear.php.net/get/Mail-1.2.0b5.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.2.0b5</g>
  <x xlink:href="package.1.2.0b5.xml"/>
 </r>

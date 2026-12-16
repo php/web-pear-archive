@@ -24,6 +24,6 @@ Features are:
  <n>Added the PHPbot Example.
 Still need to finish some channel mode code.</n>
  <f>92279</f>
- <g>https://pear.php.net/get/Net_IRC-0.0.6.tgz</g>
+ <g>https://pear.php.net/get/Net_IRC-0.0.6</g>
  <x xlink:href="package.0.0.6.xml"/>
 </r>

@@ -17,6 +17,6 @@
 - Due to PHP 4 and 5 differences in object handling, the XML Parser had to be rewritten to be PHP 4 compatible again.
 - Error when parsing empty XML</n>
  <f>38095</f>
- <g>https://pear.php.net/get/XML_DTD-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/XML_DTD-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

@@ -25,6 +25,6 @@ Many fixes and patches.
 Incompatibility note: The client call method now expects the second
 argument to a reference.</n>
  <f>73595</f>
- <g>https://pear.php.net/get/SOAP-0.7.2.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.7.2</g>
  <x xlink:href="package.0.7.2.xml"/>
 </r>

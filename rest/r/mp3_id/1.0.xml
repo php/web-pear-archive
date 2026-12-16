@@ -21,6 +21,6 @@ writing information tags (version 1) in MP3 files.
 - fix package.xml
 - no bug reports since 1 1/2 years: marked as stable</n>
  <f>7517</f>
- <g>https://pear.php.net/get/MP3_Id-1.0.tgz</g>
+ <g>https://pear.php.net/get/MP3_Id-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

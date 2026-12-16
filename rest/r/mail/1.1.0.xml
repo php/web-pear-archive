@@ -16,6 +16,6 @@
  <da>2003-06-21 04:26:00</da>
  <n>The Mail package now depends on Net_SMTP 1.1.0 or greater for its SMTP authentication capabilities.</n>
  <f>12799</f>
- <g>https://pear.php.net/get/Mail-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Mail-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

@@ -21,6 +21,6 @@ $phpdns_basedir was removed an require_once statements
 related to this variable are now hardcoded.
 Bugfix #9162</n>
  <f>27260</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

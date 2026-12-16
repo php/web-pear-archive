@@ -18,6 +18,6 @@ which shows which functions require which version and CLI output script</d>
  <n>* bugs
 - bug #13131 : Undefined variable: php5_method_chaining</n>
  <f>96119</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

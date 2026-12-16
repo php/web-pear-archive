@@ -17,6 +17,6 @@ HTTP-related stuff like date formatting or language negotiation.
  <da>2003-12-09 07:26:18</da>
  <n>- PEAR.php missing include</n>
  <f>3442</f>
- <g>https://pear.php.net/get/HTTP-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

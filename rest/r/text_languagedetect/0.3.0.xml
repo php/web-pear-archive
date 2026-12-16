@@ -17,6 +17,6 @@
 - BC break: Use exceptions instead of PEAR_Error
 - Implement request #19221: Return ISO 639-1 or ISO 639-2 language codes</n>
  <f>123677</f>
- <g>https://pear.php.net/get/Text_LanguageDetect-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Text_LanguageDetect-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

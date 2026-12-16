@@ -23,6 +23,6 @@
 * Raise an error in File_Bittorrent_MakeTorrent if no file is given.
 * Save last PEAR_Error object in public property.</n>
  <f>67507</f>
- <g>https://pear.php.net/get/File_Bittorrent-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

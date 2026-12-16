@@ -17,6 +17,6 @@ This package requires the c-client extension.  To download the latest version of
  <da>2004-02-27 18:40:51</da>
  <n>Fixed bug #921, Install path is wrong.</n>
  <f>14381</f>
- <g>https://pear.php.net/get/Mail_IMAP-0.1.6A.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAP-0.1.6A</g>
  <x xlink:href="package.0.1.6A.xml"/>
 </r>

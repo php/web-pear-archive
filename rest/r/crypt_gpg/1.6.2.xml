@@ -19,6 +19,6 @@ This package requires PHP version 5.4.8 or greater.</d>
  <da>2017-09-03 04:01:40</da>
  <n>Added options to configure digest/cipher algorithms.</n>
  <f>346709</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.6.2.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.6.2</g>
  <x xlink:href="package.1.6.2.xml"/>
 </r>

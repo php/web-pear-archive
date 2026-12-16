@@ -30,6 +30,6 @@ PHP_UML:
  <n>* Bug fix release about anonymous functions / closures
 * Fixed a bug in package.xml</n>
  <f>502689</f>
- <g>https://pear.php.net/get/PHP_UML-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

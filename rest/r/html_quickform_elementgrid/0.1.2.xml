@@ -16,6 +16,6 @@
  <n>QA release
 Bug #13176 addRow using reference inappropriately</n>
  <f>4050</f>
- <g>https://pear.php.net/get/HTML_QuickForm_ElementGrid-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_ElementGrid-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

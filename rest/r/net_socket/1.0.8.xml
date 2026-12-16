@@ -19,6 +19,6 @@
  <n>- Revert change for bug #7692 that caused trouble with code already using
   output buffering.</n>
  <f>5441</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.8.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.8</g>
  <x xlink:href="package.1.0.8.xml"/>
 </r>

@@ -23,6 +23,6 @@ Bugs fixed :
 - remove blank spaces at the end of the class (Thanks to Jean-François BUSTARRET)
 - E_NOTICEs problems and maybe a minor bug of errors management (Thanks to Sebastian BERGMANN)</n>
  <f>16252</f>
- <g>https://pear.php.net/get/Cache_Lite-0.3.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

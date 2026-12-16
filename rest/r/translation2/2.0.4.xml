@@ -34,6 +34,6 @@ Currently, the following decorators are provided:
  <n>QA release
 Bug #18081 	Translation2.php installed in the wrong place</n>
  <f>58272</f>
- <g>https://pear.php.net/get/Translation2-2.0.4.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.4</g>
  <x xlink:href="package.2.0.4.xml"/>
 </r>

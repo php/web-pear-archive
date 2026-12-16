@@ -19,6 +19,6 @@ provided that handle special cases (i.e. HTTP_Header_Cache).
  <n>* if redirect has no params given, redirect to PHP_SELF
 * Cache::exitIfCached() returns false if isCached() is false</n>
  <f>5674</f>
- <g>https://pear.php.net/get/HTTP_Header-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

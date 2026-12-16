@@ -19,6 +19,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
 * Add package2.xml for compatibility with PEAR 1.4.0.
 * For changes since 1.1.0, see the changelogs for the various RC releases.</n>
  <f>21731</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

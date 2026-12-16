@@ -23,6 +23,6 @@ version 1.3 of Horde.</d>
  <n>* Added support for Google Chrome, Firefox 3, and Safari Mobile (iphone) (matteo)
 * Fixed a path error in APC.php.</n>
  <f>11343</f>
- <g>https://pear.php.net/get/Net_UserAgent_Detect-2.5.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Detect-2.5.0</g>
  <x xlink:href="package.2.5.0.xml"/>
 </r>

@@ -20,6 +20,6 @@ This package requires the c-client extension.  To download the latest version of
  <da>2005-05-15 12:28:45</da>
  <n>* Major bug in broken nested message parsing (affected multipart/mixed messages), sub messages weren't being retrieved.</n>
  <f>21367</f>
- <g>https://pear.php.net/get/Mail_IMAPv2-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAPv2-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

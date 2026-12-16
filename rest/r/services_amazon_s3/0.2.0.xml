@@ -31,6 +31,6 @@ Features:
 * Preserve ACL in rename() and actually delete the source, i.e. move not copy
 * Make Services_Amazon_S3_Resource_Bucket::getURL() throw exception if bucket name is valid for current request style</n>
  <f>28092</f>
- <g>https://pear.php.net/get/Services_Amazon_S3-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_S3-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

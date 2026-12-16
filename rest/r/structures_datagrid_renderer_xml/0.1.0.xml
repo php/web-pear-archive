@@ -20,6 +20,6 @@ string.</d>
 - new options 'useXMLDecl', 'outerTag' and 'rowTag' that allow customization
   of the output of this renderer</n>
  <f>2379</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XML-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XML-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

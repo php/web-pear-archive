@@ -37,6 +37,6 @@ It provides :
 - Fixed Bug #5989 regarding attempted auto-detect of driver. (jausions)
 - Request #6004 Added 2 new methods fitX() and fitY() to fit an image within the given width or height (respectively). (jausions)</n>
  <f>26288</f>
- <g>https://pear.php.net/get/Image_Transform-0.9.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Transform-0.9.1</g>
  <x xlink:href="package.0.9.1.xml"/>
 </r>

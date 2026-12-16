@@ -16,6 +16,6 @@ couple of variables to a Flexy instance and adds paging functionality. This rend
  <da>2007-02-17 22:29:28</da>
  <n>Requires Structures_DataGrid 0.7.1 using the new features and unbundled renderers.</n>
  <f>9447</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Flexy-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Flexy-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

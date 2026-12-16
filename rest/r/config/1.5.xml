@@ -23,6 +23,6 @@
  <n>* Added an id private property for each node
 * Fix a bug in toArray when items are duplicates</n>
  <f>14288</f>
- <g>https://pear.php.net/get/Config-1.5.tgz</g>
+ <g>https://pear.php.net/get/Config-1.5</g>
  <x xlink:href="package.1.5.xml"/>
 </r>

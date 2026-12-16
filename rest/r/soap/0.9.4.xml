@@ -17,6 +17,6 @@
  <da>2006-04-12 17:57:57</da>
  <n>* Fix response header sent from SOAP server. (mvonarx at tiscali dot ch, Bug 6744).</n>
  <f>70574</f>
- <g>https://pear.php.net/get/SOAP-0.9.4.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.9.4</g>
  <x xlink:href="package.0.9.4.xml"/>
 </r>

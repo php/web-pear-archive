@@ -26,6 +26,6 @@ Request #15633 Add timeout 	doconnor
 Bug #16145 Exception Codes not being used by class &quot;XML_RPC2_FaultException&quot; 	sergiosgc
 Bug #16301 Invalid XML response from server will crash PHP 	doconnor</n>
  <f>63747</f>
- <g>https://pear.php.net/get/XML_RPC2-1.0.6.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.0.6</g>
  <x xlink:href="package.1.0.6.xml"/>
 </r>

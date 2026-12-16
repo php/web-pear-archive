@@ -16,6 +16,6 @@
  <da>2003-10-14 18:41:00</da>
  <n>Merges v0.3.3 and v0.9.4 into one package - The 'Net_NNTP' class from v0.9.x is now called 'Net_NNTP_Realtime'. (heino)</n>
  <f>24459</f>
- <g>https://pear.php.net/get/Net_NNTP-0.10.0.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-0.10.0</g>
  <x xlink:href="package.0.10.0.xml"/>
 </r>

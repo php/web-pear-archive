@@ -95,6 +95,6 @@ examples
 - tweaked error handling on init() call
 - use MDB2 in the examples instead of DB</n>
  <f>70164</f>
- <g>https://pear.php.net/get/LiveUser-0.16.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.0</g>
  <x xlink:href="package.0.16.0.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>* Fixed bug 1729 (URL parsing of hashes for same-page anchors interferes with colortext parsing)
 * Changes &quot;mailto&quot; scheme to &quot;mailto:&quot; in URL parser</n>
  <f>30655</f>
- <g>https://pear.php.net/get/Text_Wiki-0.19.6.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.19.6</g>
  <x xlink:href="package.0.19.6.xml"/>
 </r>

@@ -29,6 +29,6 @@ Directory layout
   arrays, instead of numerically indexed ones
 - new smarty variables assigned: previousPage and nextPage</n>
  <f>5996</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Smarty-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Smarty-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

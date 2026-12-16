@@ -41,6 +41,6 @@ Only for PEAR 1.4.x or better :
 - fixed req #7741 - new feature and pear 1.4.x full compatible
 - fixed req #10815 - Quick list of packages</n>
  <f>13268</f>
- <g>https://pear.php.net/get/PEAR_Info-1.7.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.7.0RC1</g>
  <x xlink:href="package.1.7.0RC1.xml"/>
 </r>

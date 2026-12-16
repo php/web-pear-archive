@@ -25,6 +25,6 @@ Feedback is always appreciated.</d>
 * Detect whether to use svn or cvs filelist generator
 * Added default of &lt;username&gt;@php.net for emails</n>
  <f>8051</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager_Cli-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager_Cli-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

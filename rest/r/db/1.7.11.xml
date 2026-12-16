@@ -51,6 +51,6 @@ manifest when multiple connections were open at once.
 fbsql:
 * Fixed commit and rollback to specify the handle to be used. Thanks to Nicolas Ross for the patch.  Bug 10473.</n>
  <f>132064</f>
- <g>https://pear.php.net/get/DB-1.7.11.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.11</g>
  <x xlink:href="package.1.7.11.xml"/>
 </r>

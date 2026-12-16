@@ -23,6 +23,6 @@
 - Removed dependency on DB_DataObject_FormBuilder
 - Updated other dependencies</n>
  <f>6503</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DataObject-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DataObject-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

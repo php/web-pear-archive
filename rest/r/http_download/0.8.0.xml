@@ -16,6 +16,6 @@
  <da>2004-06-07 14:30:20</da>
  <n>+ Caching of the download is now optional and can be configured.</n>
  <f>6573</f>
- <g>https://pear.php.net/get/HTTP_Download-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

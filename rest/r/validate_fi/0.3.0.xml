@@ -29,6 +29,6 @@
 - Check Code fixes (Variable 'regs' is used before it was assigned.).
 - Move to beta</n>
  <f>9278</f>
- <g>https://pear.php.net/get/Validate_FI-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_FI-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

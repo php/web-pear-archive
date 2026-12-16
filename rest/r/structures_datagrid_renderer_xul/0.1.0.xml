@@ -21,6 +21,6 @@ string for a XUL listbox.</d>
   renderer generated a complete XUL &quot;page&quot; which wasn't flexible enough
   in most cases)</n>
  <f>3374</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XUL-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_XUL-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

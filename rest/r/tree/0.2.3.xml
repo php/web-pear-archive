@@ -44,6 +44,6 @@ the DB and modify your actual data in the DB.
 * Show a nicer varDump
 * add UML class diagram</n>
  <f>48576</f>
- <g>https://pear.php.net/get/Tree-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

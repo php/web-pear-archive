@@ -18,6 +18,6 @@
 * Switched to native PHP/SPL interfaces IteratorAggregate and Countable in Net_Gearman_Set (#14913, ieure)
 * Removed mbstring as a requirement for installation (jstump)</n>
  <f>17017</f>
- <g>https://pear.php.net/get/Net_Gearman-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Gearman-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

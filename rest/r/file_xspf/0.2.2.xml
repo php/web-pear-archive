@@ -17,6 +17,6 @@
 Bug #14378 PHPCS
 Bug #14582 package.xml not in cvs</n>
  <f>19823</f>
- <g>https://pear.php.net/get/File_XSPF-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/File_XSPF-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

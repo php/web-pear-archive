@@ -23,6 +23,6 @@ Two operating modes available: &quot;Jumping&quot; and &quot;Sliding&quot; windo
   resultsets efficiently.
 - prevent XSS attacks (bug #2131), thanks to sou_sk at nifty dot com</n>
  <f>18681</f>
- <g>https://pear.php.net/get/Pager-2.2.3.tgz</g>
+ <g>https://pear.php.net/get/Pager-2.2.3</g>
  <x xlink:href="package.2.2.3.xml"/>
 </r>

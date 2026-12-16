@@ -19,6 +19,6 @@ and/or creating PGN files using the File_ChessPGN package (when it is completed)
  <da>2006-11-17 19:13:08</da>
  <n>fix bugs in Crazyhouse discovered in unit testing</n>
  <f>86718</f>
- <g>https://pear.php.net/get/Games_Chess-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

@@ -20,6 +20,6 @@
 * Fixed reference issues.
 * More common spam words in the wordlist and regex spam checks.</n>
  <f>18801</f>
- <g>https://pear.php.net/get/Services_Trackback-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Trackback-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

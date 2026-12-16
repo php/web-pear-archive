@@ -17,6 +17,6 @@
 - in addition to strings with XML data, this driver now also accepts
   filenames</n>
  <f>4465</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_XML-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_XML-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

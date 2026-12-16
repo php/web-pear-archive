@@ -29,6 +29,6 @@ Main features:
 - added a &quot;force_posix&quot; boolean attribute that tells the parser to be POSIX compliant, POSIX demands the following behavior: the first non-option stops option processing,
 - added more regression tests.</n>
  <f>22282</f>
- <g>https://pear.php.net/get/Console_CommandLine-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

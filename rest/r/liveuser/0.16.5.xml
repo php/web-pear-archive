@@ -41,6 +41,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
   of internal config properties (bug #5110)
 - pass the storage config array by ref after all</n>
  <f>64645</f>
- <g>https://pear.php.net/get/LiveUser-0.16.5.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.5</g>
  <x xlink:href="package.0.16.5.xml"/>
 </r>

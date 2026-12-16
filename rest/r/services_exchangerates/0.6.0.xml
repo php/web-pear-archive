@@ -22,6 +22,6 @@ Added the ability to choose from either Cached HTTP, file_get_contents(), or sim
 Removed dead code - Countries_UN
 Be aware: You'll have to update code which was using 0.5.X API!</n>
  <f>14641</f>
- <g>https://pear.php.net/get/Services_ExchangeRates-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ExchangeRates-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

@@ -35,6 +35,6 @@ deflate encodings, redirects, monitoring the request progress with Observers...<
 The package is now 100% autoload-compatible, when installed with composer it
 no longer uses include-path and does not contain require_once statements</n>
  <f>125319</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.4.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.4.0</g>
  <x xlink:href="package.2.4.0.xml"/>
 </r>

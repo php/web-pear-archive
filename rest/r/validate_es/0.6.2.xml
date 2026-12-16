@@ -20,6 +20,6 @@
  <da>2012-04-04 20:57:42</da>
  <n>Fixed problems in package.xml file changelog section.</n>
  <f>5760</f>
- <g>https://pear.php.net/get/Validate_ES-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/Validate_ES-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

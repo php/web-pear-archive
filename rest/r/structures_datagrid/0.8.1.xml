@@ -18,6 +18,6 @@ This concept is based on the .NET Framework DataGrid control and works very well
  <da>2007-01-15 10:25:56</da>
  <n>- Fix for bug #9820: when the DataSource fetching failed, the error got lost</n>
  <f>26113</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

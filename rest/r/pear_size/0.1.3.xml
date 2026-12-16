@@ -24,6 +24,6 @@
 * Fix Bug #13907: output format is always xml [kguest]
 * Implement Feature #13618: pear size $channel/$package does not work [kguest]</n>
  <f>12792</f>
- <g>https://pear.php.net/get/PEAR_Size-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Size-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

@@ -25,6 +25,6 @@
   showing the errors immediately after changing/leaving a form field)
 - adopted stylesheet changes from the tableless renderer into the example file</n>
  <f>6086</f>
- <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

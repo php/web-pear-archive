@@ -30,6 +30,6 @@ Others:
   add_child(), get_element(), etc. Only the PEAR CS compilant
   ones should be used now addChild(), getElement(), etc. (cox)</n>
  <f>7360</f>
- <g>https://pear.php.net/get/XML_Tree-2.0b1.tgz</g>
+ <g>https://pear.php.net/get/XML_Tree-2.0b1</g>
  <x xlink:href="package.2.0b1.xml"/>
 </r>

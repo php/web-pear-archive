@@ -48,6 +48,6 @@ to do so in under a hour!
 - removed warning about extra_sql.sql in example1
 - pass the storage config array by ref after all</n>
  <f>55932</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.3.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.3</g>
  <x xlink:href="package.0.3.3.xml"/>
 </r>

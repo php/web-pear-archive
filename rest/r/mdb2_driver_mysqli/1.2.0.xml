@@ -30,6 +30,6 @@
 - fixed incorrect regex in mapNativeDatatype() (Bug #8256) (thx ioz at ionosfera dot com)
 - use old dsn when rolling back open transactions in disconnect()</n>
  <f>27570</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

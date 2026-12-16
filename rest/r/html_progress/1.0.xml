@@ -44,6 +44,6 @@ Features:
 - Look and feel can be sets by internal API or external config file.
 - Allows many progress bar on same page without uses of iframe solution.</n>
  <f>135666</f>
- <g>https://pear.php.net/get/HTML_Progress-1.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

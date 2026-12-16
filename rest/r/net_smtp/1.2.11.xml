@@ -17,6 +17,6 @@
 - Skip unit tests when the configuration file is not available.
 - Fixing a protocol error when performing DIGEST-MD5 authentication. (Bug 12206)</n>
  <f>10385</f>
- <g>https://pear.php.net/get/Net_SMTP-1.2.11.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.2.11</g>
  <x xlink:href="package.1.2.11.xml"/>
 </r>

@@ -21,6 +21,6 @@ Bug #17727 	Patch to drop deprecated ereg support
 Request #14917 	Improve PHPCS results
 Dir structure</n>
  <f>9479</f>
- <g>https://pear.php.net/get/File_SearchReplace-1.1.4.tgz</g>
+ <g>https://pear.php.net/get/File_SearchReplace-1.1.4</g>
  <x xlink:href="package.1.1.4.xml"/>
 </r>

@@ -77,6 +77,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
 - updated the documents that come with the examples in hope they will be clearer now.
 - improved filter handling in LiveUser_Admin::getUser()</n>
  <f>178070</f>
- <g>https://pear.php.net/get/LiveUser-0.13.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.13.0</g>
  <x xlink:href="package.0.13.0.xml"/>
 </r>

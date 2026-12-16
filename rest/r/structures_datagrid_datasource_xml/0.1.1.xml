@@ -16,6 +16,6 @@
  <n>- Request #8059: new customization options 'fieldAttribute' and 'labelAttribute' 
   (thanks to Markus Ernst, derernst at gmx dot ch)</n>
  <f>3051</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_XML-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_XML-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>QA Release: 
 * Prevent command injection [kguest]</n>
  <f>6573</f>
- <g>https://pear.php.net/get/Net_Traceroute-0.21.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Traceroute-0.21.2</g>
  <x xlink:href="package.0.21.2.xml"/>
 </r>

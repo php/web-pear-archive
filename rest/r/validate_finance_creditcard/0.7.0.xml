@@ -16,6 +16,6 @@
  <n>- Recognise new MasterCard 2-series BIN numbers
 - Update travis-ci configuration</n>
  <f>6568</f>
- <g>https://pear.php.net/get/Validate_Finance_CreditCard-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_Finance_CreditCard-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

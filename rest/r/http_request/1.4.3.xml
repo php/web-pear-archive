@@ -24,6 +24,6 @@ Proxy Authentication, SSL, file uploads etc.</d>
   (bug #14127)
 * Do not stop reading chunked response body prematurely (bug #14200)</n>
  <f>16791</f>
- <g>https://pear.php.net/get/HTTP_Request-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

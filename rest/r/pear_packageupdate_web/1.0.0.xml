@@ -29,6 +29,6 @@ No major changes since 0.4.0
 (security vulnerability fixes)
 - change minimum PPU package dependency</n>
  <f>11581</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate_Web-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -29,6 +29,6 @@ Main features:
 * Fixed unit tests [CloCkWeRX]
 * arguments now accept &quot;choices&quot; [izi, thanks Laurent Laville]</n>
  <f>39740</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

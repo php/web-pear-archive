@@ -18,6 +18,6 @@
 - Spaces in 'win' handler window names are now replaced with underscores.
 - Added a class name format token: %8$s</n>
  <f>42960</f>
- <g>https://pear.php.net/get/Log-1.11.3.tgz</g>
+ <g>https://pear.php.net/get/Log-1.11.3</g>
  <x xlink:href="package.1.11.3.xml"/>
 </r>

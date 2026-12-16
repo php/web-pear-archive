@@ -19,6 +19,6 @@
  <n>Update news to include Paul Jone's election and addition of mirrors
 Use version number of pearweb to allow non-conflicting release tags</n>
  <f>55159</f>
- <g>https://pear.php.net/get/pearweb_index-1.16.1.tgz</g>
+ <g>https://pear.php.net/get/pearweb_index-1.16.1</g>
  <x xlink:href="package.1.16.1.xml"/>
 </r>

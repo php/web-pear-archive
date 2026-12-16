@@ -15,6 +15,6 @@
  <da>2007-02-25 09:57:00</da>
  <n>* Fixed an valid unused variable error using Christophe Gesche's codechecker</n>
  <f>4936</f>
- <g>https://pear.php.net/get/Net_MAC-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Net_MAC-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

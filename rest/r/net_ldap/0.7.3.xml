@@ -25,6 +25,6 @@
 		Additionally, a bug at recursive deletion of an entry is fixed and the Net_LDAP_Filter
 		class is slightly optimized.</n>
  <f>40755</f>
- <g>https://pear.php.net/get/Net_LDAP-0.7.3.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.7.3</g>
  <x xlink:href="package.0.7.3.xml"/>
 </r>

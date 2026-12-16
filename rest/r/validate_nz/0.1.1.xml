@@ -28,6 +28,6 @@
              - bankcode :
                  - doesnt use PCRE anymore</n>
  <f>5546</f>
- <g>https://pear.php.net/get/Validate_NZ-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Validate_NZ-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

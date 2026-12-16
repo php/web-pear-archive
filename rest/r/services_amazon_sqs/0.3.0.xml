@@ -55,6 +55,6 @@ Commands:
  * Depend on Console_CommandLine for the CLI utility.
  * Handle internal errors automatically. Request #16824.</n>
  <f>34121</f>
- <g>https://pear.php.net/get/Services_Amazon_SQS-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon_SQS-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

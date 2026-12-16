@@ -23,6 +23,6 @@
 - New third optional parameter in getNewNews() and cmdNewnews().
 - cmdNext(), cmdLast() and cmdStat() now returns array by default</n>
  <f>25308</f>
- <g>https://pear.php.net/get/Net_NNTP-1.2.4.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.2.4</g>
  <x xlink:href="package.1.2.4.xml"/>
 </r>

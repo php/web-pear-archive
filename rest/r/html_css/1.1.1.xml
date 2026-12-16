@@ -30,6 +30,6 @@ In addition, it shares the following with HTML_Common based classes:
 - it was impossible to use isError() in cascade with version 1.1.0
 - fixed version number on license declared and used in CSS.php file</n>
  <f>104419</f>
- <g>https://pear.php.net/get/HTML_CSS-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_CSS-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

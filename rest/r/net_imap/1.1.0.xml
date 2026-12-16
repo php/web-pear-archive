@@ -15,6 +15,6 @@
  <da>2009-04-02 23:42:14</da>
  <n>New stable release introducing new features and fixing a lot of bugs</n>
  <f>37107</f>
- <g>https://pear.php.net/get/Net_IMAP-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

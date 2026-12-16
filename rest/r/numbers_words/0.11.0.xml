@@ -43,6 +43,6 @@ The following languages are supported:
  <da>2004-10-22 03:34:22</da>
  <n>toCurrencyWords() support in pt_BR translation (Thanks to Mario H.C.T.)</n>
  <f>38868</f>
- <g>https://pear.php.net/get/Numbers_Words-0.11.0.tgz</g>
+ <g>https://pear.php.net/get/Numbers_Words-0.11.0</g>
  <x xlink:href="package.0.11.0.xml"/>
 </r>

@@ -23,6 +23,6 @@ See also script &quot;docs\examples\ignorePHP5implements.php&quot; that demonstr
 * Quality Assurance
 - more PEAR CS with code indentation, and phpdoc tag comment</n>
  <f>55627</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

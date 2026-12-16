@@ -39,6 +39,6 @@ Only runs on *NIX systems, because Windows lacks of the pcntl ext.
 * Update to package.xml version 2
 * This fixes bug #9472: package not installable</n>
  <f>12774</f>
- <g>https://pear.php.net/get/PHP_Fork-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Fork-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

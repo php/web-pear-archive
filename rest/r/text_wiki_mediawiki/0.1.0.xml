@@ -51,6 +51,6 @@ It also takes advantage of the new Text_Wiki-1.1.0 engine.
 
 * Overwrite of getTokens() removed, was not needed and even dangerous ...</n>
  <f>12528</f>
- <g>https://pear.php.net/get/Text_Wiki_Mediawiki-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki_Mediawiki-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

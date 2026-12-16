@@ -16,6 +16,6 @@
  <n>QA release
 Bug #18562 hash table support</n>
  <f>7307</f>
- <g>https://pear.php.net/get/File_Gettext-0.4.2.tgz</g>
+ <g>https://pear.php.net/get/File_Gettext-0.4.2</g>
  <x xlink:href="package.0.4.2.xml"/>
 </r>

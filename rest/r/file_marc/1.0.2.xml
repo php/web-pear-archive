@@ -18,6 +18,6 @@ This package is based on the PHP MARC package, originally called &quot;php-marc&
  <n>1.0.2
   * Update MARC_Lint rule set (thanks Demian Katz!)</n>
  <f>91143</f>
- <g>https://pear.php.net/get/File_MARC-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/File_MARC-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

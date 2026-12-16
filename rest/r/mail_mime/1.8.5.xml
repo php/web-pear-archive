@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Added possibility to set additional parameters of message part header, e.g. attachment size [alec]
 * Added automatic setting of attachment size via Content-Disposition header size parameter [alec]</n>
  <f>31437</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.5.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.5</g>
  <x xlink:href="package.1.8.5.xml"/>
 </r>

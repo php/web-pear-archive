@@ -27,6 +27,6 @@ Changes in this release:
  * Fix detection of missing passphrases, and
  * documentation and typo fixes.</n>
  <f>48554</f>
- <g>https://pear.php.net/get/Crypt_GPG-0.3.11.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-0.3.11</g>
  <x xlink:href="package.0.3.11.xml"/>
 </r>

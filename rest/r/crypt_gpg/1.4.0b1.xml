@@ -25,6 +25,6 @@ Fix Bug #19883. Better exception on unwriteable or unexecutable homedir.
 
 This release makes the mbstring extension a required dependency as the assuan protocol used in GnuPG 2.x uses UTF-8.</n>
  <f>342273</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.4.0b1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.4.0b1</g>
  <x xlink:href="package.1.4.0b1.xml"/>
 </r>

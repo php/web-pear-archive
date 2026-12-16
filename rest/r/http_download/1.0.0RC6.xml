@@ -32,6 +32,6 @@ It features:
 * Moved (seldom used) code of sendArchive() into its own class
   HTTP_Download_Archive (method sendArchive() still available for BC)</n>
  <f>11135</f>
- <g>https://pear.php.net/get/HTTP_Download-1.0.0RC6.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-1.0.0RC6</g>
  <x xlink:href="package.1.0.0RC6.xml"/>
 </r>

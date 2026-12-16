@@ -16,6 +16,6 @@
  <n>* Batching support
 * PHPUnit tests</n>
  <f>81340</f>
- <g>https://pear.php.net/get/Services_Facebook-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

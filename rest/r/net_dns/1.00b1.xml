@@ -21,6 +21,6 @@
 
 Note that the interface to the axfr function has changed.  Software relying on the old (buggy) style of axfr queries will need to be updated to call axfr_old() instead of axfr().  The new axfr() function will not return a DNS packet, but an array of RRs ONLY.</n>
  <f>23015</f>
- <g>https://pear.php.net/get/Net_DNS-1.00b1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.00b1</g>
  <x xlink:href="package.1.00b1.xml"/>
 </r>

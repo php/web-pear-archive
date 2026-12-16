@@ -37,6 +37,6 @@ e.g Bisection, Newton-Raphson and Secant.
 - Divergency testing in Open methods, now
   completely done for all of iteration.</n>
  <f>8062</f>
- <g>https://pear.php.net/get/Math_Numerical_RootFinding-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Numerical_RootFinding-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -23,6 +23,6 @@ For MS-CHAP the mhash extension must be loaded.
 * Handle Passwords allways as Strings (Bug #193).
 * BugFix: lmPasswordHash() wrong DES-Hashing (Bug #41).</n>
  <f>8838</f>
- <g>https://pear.php.net/get/Crypt_CHAP-0.8.6.tgz</g>
+ <g>https://pear.php.net/get/Crypt_CHAP-0.8.6</g>
  <x xlink:href="package.0.8.6.xml"/>
 </r>

@@ -29,6 +29,6 @@
 - Fixed bug #19726 : Wrong number of spaces expected after instanceof static
 - Fixed bug #19727 : PSR2: no error reported when using } elseif {</n>
  <f>369533</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

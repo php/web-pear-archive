@@ -20,6 +20,6 @@ By using the SOAP 1.2 output format from the validator, you are returned simple 
 Move examples into docs directory (thanks Mark Wiesemann)
 Change channel from pear.saltybeagle.com to pear.php.net</n>
  <f>9987</f>
- <g>https://pear.php.net/get/Services_W3C_HTMLValidator-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_W3C_HTMLValidator-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

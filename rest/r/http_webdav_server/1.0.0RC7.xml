@@ -16,6 +16,6 @@
  <n>QA release
 Bug #18694 Filesystem.php GetDir wrongly encoded filesnames containing single quotes</n>
  <f>32359</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC7.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC7</g>
  <x xlink:href="package.1.0.0RC7.xml"/>
 </r>

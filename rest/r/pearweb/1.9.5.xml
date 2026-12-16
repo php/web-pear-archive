@@ -16,6 +16,6 @@
  <n>* Fix Bug #10291: if no username is entered, then the login box disappears [cellog]
 * Fix Bug #10292: empty password is possible [cellog]</n>
  <f>891692</f>
- <g>https://pear.php.net/get/pearweb-1.9.5.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.9.5</g>
  <x xlink:href="package.1.9.5.xml"/>
 </r>

@@ -19,6 +19,6 @@
 - Documentation error: Fixed some errors on command line docs.
 + Added new test (very limited): Beautifier_Common.phpt</n>
  <f>28108</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.0.6.1.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.0.6.1</g>
  <x xlink:href="package.0.0.6.1.xml"/>
 </r>

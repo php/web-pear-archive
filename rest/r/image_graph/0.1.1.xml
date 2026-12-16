@@ -25,6 +25,6 @@
 - did some minor bugfixes that came up when running with full
 error_reporting</n>
  <f>9986</f>
- <g>https://pear.php.net/get/Image_Graph-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Image_Graph-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -29,6 +29,6 @@ none
 [!] Quality Assurance
 - Make test suite more easy: used the PhptTestSuite extension of PHPUnit3 Framework</n>
  <f>62889</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

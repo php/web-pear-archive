@@ -17,6 +17,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
  <da>2005-09-24 14:22:55</da>
  <n>* Make XML_RPC_encode() properly handle dateTime.iso8601.  Request 5117.</n>
  <f>27198</f>
- <g>https://pear.php.net/get/XML_RPC-1.4.3.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.4.3</g>
  <x xlink:href="package.1.4.3.xml"/>
 </r>

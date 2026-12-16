@@ -23,6 +23,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
  <n>Serializer:
 - fixed bug with default line endings</n>
  <f>14347</f>
- <g>https://pear.php.net/get/XML_Serializer-0.11.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.11.1</g>
  <x xlink:href="package.0.11.1.xml"/>
 </r>

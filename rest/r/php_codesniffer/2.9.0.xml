@@ -51,6 +51,6 @@
   -- Thanks to Gonçalo Queirós for the patch
 - Fixed bug #1432 : PHPCBF can make invalid fixes to inline JS control structures that make use of JS objects</n>
  <f>526964</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.9.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.9.0</g>
  <x xlink:href="package.2.9.0.xml"/>
 </r>

@@ -42,6 +42,6 @@ Currently, the following decorators are provided:
 - added a 'strings_default_table' parameter as a fallback table
   for translations</n>
  <f>24490</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta2.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta2</g>
  <x xlink:href="package.2.0.0beta2.xml"/>
 </r>

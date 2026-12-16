@@ -28,6 +28,6 @@ Services_AmazonECS4:
  <n>Services_Amazon (Amazon.php):
 * New Product Advertising API support</n>
  <f>18504</f>
- <g>https://pear.php.net/get/Services_Amazon-0.9.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Amazon-0.9.0</g>
  <x xlink:href="package.0.9.0.xml"/>
 </r>

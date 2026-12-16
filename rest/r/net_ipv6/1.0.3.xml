@@ -20,6 +20,6 @@
  <n>Bug #3851: IPv4-mapped/compatible IPv6 uncompress bug
 Thanks to dtaylor at jasi dot com</n>
  <f>2713</f>
- <g>https://pear.php.net/get/Net_IPv6-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

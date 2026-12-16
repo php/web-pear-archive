@@ -16,6 +16,6 @@
  <n>Getting headers in HTTP_OAuth_Provider_Request is now case insensitive.
 Made HTTP_OAuth_Consumer::getSecrets() public.</n>
  <f>49592</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.1.8.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.1.8</g>
  <x xlink:href="package.0.1.8.xml"/>
 </r>

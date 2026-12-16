@@ -18,6 +18,6 @@
 * Implement Feature #16659: Net_CheckIP &gt; Net_CheckIP2 [nohn]
 * Implement Feature #17617: Improve getHostForLookup function [hm2k]</n>
  <f>8621</f>
- <g>https://pear.php.net/get/Net_DNSBL-1.3.5.tgz</g>
+ <g>https://pear.php.net/get/Net_DNSBL-1.3.5</g>
  <x xlink:href="package.1.3.5.xml"/>
 </r>

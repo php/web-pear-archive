@@ -35,6 +35,6 @@
 - fix Bug #11647: substitution of @X works incorrectly [r0vert]
 - Bug #10685 	fatal error when calling &quot;phplemon --help&quot;</n>
  <f>279382</f>
- <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.6.tgz</g>
+ <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.6</g>
  <x xlink:href="package.0.1.6.xml"/>
 </r>

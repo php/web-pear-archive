@@ -25,6 +25,6 @@ Implemented request #3237: added forceCurrentIndex() method
 Implemented request #4391: a tree branch is expanded in 'tree' output if the
 node contains 'forceExpand' field</n>
  <f>14268</f>
- <g>https://pear.php.net/get/HTML_Menu-2.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Menu-2.1.2</g>
  <x xlink:href="package.2.1.2.xml"/>
 </r>

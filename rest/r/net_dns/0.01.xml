@@ -16,6 +16,6 @@
  <da>2002-05-15 17:18:00</da>
  <n>Currently only supports A, CNAME, NS, PTR, MX, and SOA records.</n>
  <f>17741</f>
- <g>https://pear.php.net/get/Net_DNS-0.01.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-0.01</g>
  <x xlink:href="package.0.01.xml"/>
 </r>

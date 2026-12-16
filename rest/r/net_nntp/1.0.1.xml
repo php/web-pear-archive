@@ -18,6 +18,6 @@
  <n>- Fix lack of $fp property in historical Net_NNTP class (only relevant for backward compatibility with v0.2.5)
 - Fix typo in examples.</n>
  <f>16507</f>
- <g>https://pear.php.net/get/Net_NNTP-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

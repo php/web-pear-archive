@@ -19,6 +19,6 @@ and/or creating PGN files using the File_ChessPGN package (when it is completed)
  <da>2007-01-28 13:35:07</da>
  <n>No changes since RC1, add unit test for repetition draw</n>
  <f>86887</f>
- <g>https://pear.php.net/get/Games_Chess-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -22,6 +22,6 @@
  <n>Minor Bugfix release. 
 #3764 - toValue(), and hence toArray() cast booleans to true|false. (previous fix was buggy)</n>
  <f>49694</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.9.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.9</g>
  <x xlink:href="package.1.7.9.xml"/>
 </r>

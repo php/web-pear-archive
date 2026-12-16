@@ -19,6 +19,6 @@
 * New: NetURL2::removeDotSegments() emits a warning on loop limit reach
 * Url-segment maximum count raised from 100 to 256 (loop limit)</n>
  <f>14795</f>
- <g>https://pear.php.net/get/Net_URL2-2.0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_URL2-2.0.4</g>
  <x xlink:href="package.2.0.4.xml"/>
 </r>

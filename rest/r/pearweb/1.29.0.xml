@@ -28,6 +28,6 @@
  <da>2017-02-20 14:10:48</da>
  <n>- Add spam protection to &quot;Comment by&quot; field in bug report update mails</n>
  <f>566936</f>
- <g>https://pear.php.net/get/pearweb-1.29.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.29.0</g>
  <x xlink:href="package.1.29.0.xml"/>
 </r>

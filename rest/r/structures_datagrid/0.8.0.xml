@@ -40,6 +40,6 @@ This concept is based on the .NET Framework DataGrid control and works very well
   renderer on render(), getOutput(), fill() etc. calls)
 - this package is now licensed under the New BSD license</n>
  <f>26638</f>
- <g>https://pear.php.net/get/Structures_DataGrid-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

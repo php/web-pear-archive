@@ -55,6 +55,6 @@ Bug fixes
   * Frozen HTML for checkboxes and radios no longer uses &lt;tt&gt; tags
   * Fixed markup in controller/wizard.php and renderers/array-twig.php examples</n>
  <f>176514</f>
- <g>https://pear.php.net/get/HTML_QuickForm2-2.0.0beta2.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2-2.0.0beta2</g>
  <x xlink:href="package.2.0.0beta2.xml"/>
 </r>

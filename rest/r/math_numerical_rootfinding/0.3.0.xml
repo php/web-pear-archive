@@ -32,6 +32,6 @@ Newton-Raphson, Fixed Point, Secant etc.
   information about compute function arguments
 - applied divergent testing into all methods</n>
  <f>10377</f>
- <g>https://pear.php.net/get/Math_Numerical_RootFinding-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Numerical_RootFinding-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

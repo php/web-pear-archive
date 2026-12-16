@@ -15,6 +15,6 @@
  <da>2008-08-23 05:01:47</da>
  <n>- Fix problem in MediaObject.php, thanks to our demanding chinese friends!</n>
  <f>13123</f>
- <g>https://pear.php.net/get/Services_Blogging-0.2.2.tgz</g>
+ <g>https://pear.php.net/get/Services_Blogging-0.2.2</g>
  <x xlink:href="package.0.2.2.xml"/>
 </r>

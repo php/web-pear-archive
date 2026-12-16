@@ -20,6 +20,6 @@
  <da>2006-05-10 13:37:59</da>
  <n>* Include Checks.php when running with &quot;pear -G&quot;, too (bug #7597)</n>
  <f>39759</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Gtk2-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

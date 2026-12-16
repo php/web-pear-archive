@@ -93,6 +93,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
  - MDB uses a column name of 'sequence' for sequences where as DB uses 'id'
    thus when switching between containers you have to rename the column</n>
  <f>176102</f>
- <g>https://pear.php.net/get/LiveUser-0.12.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.12.0</g>
  <x xlink:href="package.0.12.0.xml"/>
 </r>

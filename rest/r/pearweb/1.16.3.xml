@@ -28,6 +28,6 @@
  <da>2007-08-02 15:08:50</da>
  <n>* Fix bug #11732 Captcha doesnt work for contacting developers [cweiske]</n>
  <f>863284</f>
- <g>https://pear.php.net/get/pearweb-1.16.3.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.16.3</g>
  <x xlink:href="package.1.16.3.xml"/>
 </r>

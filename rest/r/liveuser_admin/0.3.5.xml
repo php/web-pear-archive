@@ -48,6 +48,6 @@
 - made the log property public which made it possible to remove addErrorLog()
 - use static LiveUser::PEARLogFactory instead of loadPEARLog()</n>
  <f>57691</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.3.5.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.3.5</g>
  <x xlink:href="package.0.3.5.xml"/>
 </r>

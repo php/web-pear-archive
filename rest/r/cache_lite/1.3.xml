@@ -21,6 +21,6 @@ Bug fixed :
 - little bug fix in lastModified() method (thanks to Yavor Shahpasov)
 - fix http://pear.php.net/bugs/bug.php?id=513 (thanks to alan@aardwolfweb.com)</n>
  <f>20798</f>
- <g>https://pear.php.net/get/Cache_Lite-1.3.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.3</g>
  <x xlink:href="package.1.3.xml"/>
 </r>

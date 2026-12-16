@@ -21,6 +21,6 @@ It also provides methods for checking Status types.
 * Fixed Bug #1908 (added optional parameter $session to redirect())
 + Added PHPUnit test cases</n>
  <f>8700</f>
- <g>https://pear.php.net/get/HTTP_Header-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Header-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

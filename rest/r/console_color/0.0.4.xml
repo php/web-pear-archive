@@ -19,6 +19,6 @@ control codes. print Console_Color::convert(&quot;%rHello World!%n&quot;); would
  <da>2006-09-28 16:12:44</da>
  <n>Fix #563: Incorrect use of global variable</n>
  <f>3986</f>
- <g>https://pear.php.net/get/Console_Color-0.0.4.tgz</g>
+ <g>https://pear.php.net/get/Console_Color-0.0.4</g>
  <x xlink:href="package.0.0.4.xml"/>
 </r>

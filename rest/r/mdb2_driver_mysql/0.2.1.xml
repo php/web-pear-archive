@@ -17,6 +17,6 @@
  <da>2005-12-28 05:23:02</da>
  <n>- proper quote new table name in alterTable()</n>
  <f>20530</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysql-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysql-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

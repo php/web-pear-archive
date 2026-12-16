@@ -60,6 +60,6 @@ Changed $str to $in for boolean test in smartQuote().
 Use getSequenceName() in createSequence(), nextID() and
 dropSequence() for uniformity between drivers.</n>
  <f>87176</f>
- <g>https://pear.php.net/get/DB-1.6.0RC2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.6.0RC2</g>
  <x xlink:href="package.1.6.0RC2.xml"/>
 </r>

@@ -46,6 +46,6 @@ formats, this allows to use two-digit years (y) and short (M)
 or long (F) names of months without having to recast the date
 value yourself.</n>
  <f>29350</f>
- <g>https://pear.php.net/get/DB_Table-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

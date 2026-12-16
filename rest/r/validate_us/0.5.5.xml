@@ -20,6 +20,6 @@
  <n>QA release
 Bug #18118 Incorrect validation</n>
  <f>9286</f>
- <g>https://pear.php.net/get/Validate_US-0.5.5.tgz</g>
+ <g>https://pear.php.net/get/Validate_US-0.5.5</g>
  <x xlink:href="package.0.5.5.xml"/>
 </r>

@@ -23,6 +23,6 @@ HTTP_Session2 introduces new methods such as isNew(), useCookies(), setExpire(),
 * Fix Bug #13126: Class method visibility
 * Fix Bug #13127: The given dsn was not valid for MDB2</n>
  <f>13666</f>
- <g>https://pear.php.net/get/HTTP_Session2-0.7.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Session2-0.7.1</g>
  <x xlink:href="package.0.7.1.xml"/>
 </r>

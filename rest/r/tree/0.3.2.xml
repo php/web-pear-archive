@@ -28,6 +28,6 @@ from either structure to another (from XML into DB).</d>
  <n>* Fix Bug #11504  MDB2+Tree problem. MDB2 doesn't contains getTextValue method, patch by Simon Ruderich
 * Fix Bug #11500  Tree/Memory.php method getElementContent() not working, patch by Simon Ruderich</n>
  <f>74958</f>
- <g>https://pear.php.net/get/Tree-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

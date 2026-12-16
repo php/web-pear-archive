@@ -33,6 +33,6 @@
 - only call RELEASE SAVEPOINT if the server version if 5.0.3 or higher
 - increased MDB2 dependency too 2.2.1</n>
  <f>28009</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

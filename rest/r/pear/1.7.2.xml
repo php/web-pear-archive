@@ -58,6 +58,6 @@
 * Fix Bug #13870 Notice uninstalling or using bundles [cellog]
 * Fix Bug #13883 file permissions not preserved on packaging [cellog]</n>
  <f>302744</f>
- <g>https://pear.php.net/get/PEAR-1.7.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.7.2</g>
  <x xlink:href="package.1.7.2.xml"/>
 </r>

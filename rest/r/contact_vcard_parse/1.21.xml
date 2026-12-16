@@ -16,6 +16,6 @@
  <da>2003-07-02 20:18:00</da>
  <n>Added &quot;require_once 'PEAR.php';&quot; just before the class definition.</n>
  <f>8259</f>
- <g>https://pear.php.net/get/Contact_Vcard_Parse-1.21.tgz</g>
+ <g>https://pear.php.net/get/Contact_Vcard_Parse-1.21</g>
  <x xlink:href="package.1.21.xml"/>
 </r>

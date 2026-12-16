@@ -21,6 +21,6 @@ In atom:link elements, the rel attribute now defaults to 'alternate' if none spe
 Added support for atom:logo
 Numerous API fixes and consistency fixes following use of Universal Feed Parser testkit</n>
  <f>42505</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-0.2.8alpha.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-0.2.8alpha</g>
  <x xlink:href="package.0.2.8alpha.xml"/>
 </r>

@@ -19,6 +19,6 @@ You can download go-pear from http://pear.php.net/go-pear
  <n>New version: more user friendly and robust (especially the webbased part of it)
  + installs pear-beta as suggested by cweiske in #12727</n>
  <f>25029</f>
- <g>https://pear.php.net/get/pearweb_gopear-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_gopear-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

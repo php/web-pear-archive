@@ -51,6 +51,6 @@ Now that PHP_ParserGenerator exists, this can be used as a
 way to generate specific parsers.  This parser is customized for
 usage in meta-data extraction, and requires PHP 5.0.0 or newer</n>
  <f>71512</f>
- <g>https://pear.php.net/get/PHP_Parser-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Parser-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

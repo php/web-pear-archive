@@ -17,6 +17,6 @@ It has support for HTTP/HTTPS transport, proxies and authentication.</d>
  <da>2006-06-21 08:21:01</da>
  <n>* If PHP's mbstring extension is enabled, use mb_convert_encoding() to ensure the server payload matches the intended encoding.</n>
  <f>31481</f>
- <g>https://pear.php.net/get/XML_RPC-1.5.0RC2.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.5.0RC2</g>
  <x xlink:href="package.1.5.0RC2.xml"/>
 </r>

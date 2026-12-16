@@ -39,6 +39,6 @@ Currently, the following decorators are provided:
 - fixed MDB/MDB2 test runner
 - fixed bug #8546: column/table names are not escaped in SQL queries</n>
  <f>53073</f>
- <g>https://pear.php.net/get/Translation2-2.0.0beta11.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.0beta11</g>
  <x xlink:href="package.2.0.0beta11.xml"/>
 </r>

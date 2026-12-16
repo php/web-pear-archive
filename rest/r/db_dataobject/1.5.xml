@@ -51,6 +51,6 @@ Bug Fixes
 * fix bug #501 - autoload/factory  now uses full path (not require path)
 * fix bug #507 - sequences broken</n>
  <f>37476</f>
- <g>https://pear.php.net/get/DB_DataObject-1.5.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.5</g>
  <x xlink:href="package.1.5.xml"/>
 </r>

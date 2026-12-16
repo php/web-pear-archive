@@ -17,6 +17,6 @@
  <n>* for deflist, must now use &quot;: &quot; (colon-space) at beginning and &quot; : &quot; (space-colon-space) to separate term from def; this it becuase URLs as terms were breaking the rule
 * fixed bug 2095 so that CSS is now honored in deflist rule (thanks for the patch,  glamm at a-s-i dot com)</n>
  <f>37969</f>
- <g>https://pear.php.net/get/Text_Wiki-0.21.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.21.0</g>
  <x xlink:href="package.0.21.0.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>* Fixed a type in line 412 (thanks  Seán Gabriel )
 * CreateUser now behaves as the documentation says (it return PEAR_Error on error)</n>
  <f>5164</f>
- <g>https://pear.php.net/get/Net_Cyrus-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Cyrus-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

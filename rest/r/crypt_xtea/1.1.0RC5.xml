@@ -27,6 +27,6 @@ Added javascript implementation.
 NB: Encryption results from previous versions are not
 compatible with this version, so please check your code.</n>
  <f>11661</f>
- <g>https://pear.php.net/get/Crypt_Xtea-1.1.0RC5.tgz</g>
+ <g>https://pear.php.net/get/Crypt_Xtea-1.1.0RC5</g>
  <x xlink:href="package.1.1.0RC5.xml"/>
 </r>

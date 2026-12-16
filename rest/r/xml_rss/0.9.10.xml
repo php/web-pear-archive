@@ -23,6 +23,6 @@ release of version 1.0.0.
 * Added additional unit tests
 * Added preliminary support for Trackback, GeoCoding, Media and iTunes RSS extensions</n>
  <f>5799</f>
- <g>https://pear.php.net/get/XML_RSS-0.9.10.tgz</g>
+ <g>https://pear.php.net/get/XML_RSS-0.9.10</g>
  <x xlink:href="package.0.9.10.xml"/>
 </r>

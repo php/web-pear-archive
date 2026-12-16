@@ -57,6 +57,6 @@
   -- Generic ScopeIndentSniff may now report fewer errors for closures, but perform the same fixes
 - Fixed bug #502 : PSR1 SideEffectsSniff sees declare() statements as side effects</n>
  <f>464453</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.3.0</g>
  <x xlink:href="package.2.3.0.xml"/>
 </r>

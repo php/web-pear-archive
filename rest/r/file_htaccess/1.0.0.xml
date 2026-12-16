@@ -16,6 +16,6 @@
  <da>2002-11-26 15:37:00</da>
  <n>Added addRequire() and delRequire() methods. Stable release.</n>
  <f>2786</f>
- <g>https://pear.php.net/get/File_HtAccess-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/File_HtAccess-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

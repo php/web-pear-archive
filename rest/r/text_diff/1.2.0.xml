@@ -15,6 +15,6 @@
  <da>2015-07-16 00:21:18</da>
  <n>* Add PHP 7 compatibility; drop PHP 4 compatibility</n>
  <f>20800</f>
- <g>https://pear.php.net/get/Text_Diff-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Text_Diff-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

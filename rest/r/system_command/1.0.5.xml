@@ -23,6 +23,6 @@ So in every sense of the word, it gives php shell capabilities.
  <da>2006-03-14 17:20:01</da>
  <n>- fix #6268 execute() raises SYSTEM_COMMAND_STDERR error when command exits non-zero</n>
  <f>5559</f>
- <g>https://pear.php.net/get/System_Command-1.0.5.tgz</g>
+ <g>https://pear.php.net/get/System_Command-1.0.5</g>
  <x xlink:href="package.1.0.5.xml"/>
 </r>

@@ -18,6 +18,6 @@ language negotiation or HTTP redirection.</d>
  <n>- Fix docblocks and coding style
 - Mark stable</n>
  <f>10668</f>
- <g>https://pear.php.net/get/HTTP2-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP2-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

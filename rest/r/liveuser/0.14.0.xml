@@ -67,6 +67,6 @@ PEAR::DB, PEAR::MDB, PEAR::MDB2, PEAR::XML_Tree and PEAR::Auth.
   the factory methods
 - moved error handling over to error stack</n>
  <f>64484</f>
- <g>https://pear.php.net/get/LiveUser-0.14.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.14.0</g>
  <x xlink:href="package.0.14.0.xml"/>
 </r>

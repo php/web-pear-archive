@@ -16,6 +16,6 @@
  <da>2005-08-07 16:15:39</da>
  <n>Fixing Singleton inclusion of the respective classes. Inline documentation fixes.</n>
  <f>42740</f>
- <g>https://pear.php.net/get/Net_IDNA-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/Net_IDNA-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

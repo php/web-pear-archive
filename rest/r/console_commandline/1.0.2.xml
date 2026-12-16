@@ -27,6 +27,6 @@ Main features:
 - fixed outputter bug (STDOUT/STDERR not defined with php-cgi);
 - Console_CommandLine can now handle web requests (it convert automatically a request to options/arguments).</n>
  <f>30188</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

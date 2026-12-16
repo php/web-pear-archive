@@ -25,6 +25,6 @@ deflate encodings, redirects, monitoring the request progress with Observers...<
 * PHP warning produced by stream_socket_client() in Socket adapter is now 
   added to Exception message (bug #18331)</n>
  <f>94959</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.0.0beta2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.0.0beta2</g>
  <x xlink:href="package.2.0.0beta2.xml"/>
 </r>

@@ -29,6 +29,6 @@ things cleaned up so that the upcoming SQL frontend will fit nicely.
 * Added DBA_Toolbox.php to hold utility functions that are
   not necessary for working with DBA, just useful.</n>
  <f>26116</f>
- <g>https://pear.php.net/get/DBA-0.16.tgz</g>
+ <g>https://pear.php.net/get/DBA-0.16</g>
  <x xlink:href="package.0.16.xml"/>
 </r>

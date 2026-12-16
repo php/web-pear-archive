@@ -19,6 +19,6 @@
  <n>* Fix Bug #10738: File_HtAccess has methods documented but not shown in analysis [cweiske]
 * Implement Feature #10739: Add list with directories to ignore [cweiske]</n>
  <f>16223</f>
- <g>https://pear.php.net/get/QA_Peardoc_Coverage-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/QA_Peardoc_Coverage-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

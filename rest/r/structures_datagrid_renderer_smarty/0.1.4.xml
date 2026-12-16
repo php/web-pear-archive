@@ -26,6 +26,6 @@
   arrays, instead of numerically indexed ones
 - new smarty variables assigned: previousPage and nextPage</n>
  <f>5949</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Smarty-0.1.4.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Smarty-0.1.4</g>
  <x xlink:href="package.0.1.4.xml"/>
 </r>

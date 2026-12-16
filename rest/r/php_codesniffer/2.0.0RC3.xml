@@ -35,6 +35,6 @@
   -- already handled by Squiz.Classes.ClassDeclaration.CloseBraceSameLine
 - Fixed bug #280 : The --config-show option generates error when there is no config file</n>
  <f>434070</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-2.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-2.0.0RC3</g>
  <x xlink:href="package.2.0.0RC3.xml"/>
 </r>

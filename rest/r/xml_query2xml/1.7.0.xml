@@ -42,6 +42,6 @@ Major features:
   'pear run-tests -p XML_Query2XML'
 Note: no changes were introduced since 1.7.0RC1.</n>
  <f>142345</f>
- <g>https://pear.php.net/get/XML_Query2XML-1.7.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-1.7.0</g>
  <x xlink:href="package.1.7.0.xml"/>
 </r>

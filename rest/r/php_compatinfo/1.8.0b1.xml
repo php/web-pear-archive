@@ -26,6 +26,6 @@ function_exists(), extension_loaded(), and defined().
 - support of error_reporting constant E_RECOVERABLE_ERROR introduced with PHP 5.2.0
 - show a progress bar when parsing directories from CLI</n>
  <f>121424</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.8.0b1</g>
  <x xlink:href="package.1.8.0b1.xml"/>
 </r>

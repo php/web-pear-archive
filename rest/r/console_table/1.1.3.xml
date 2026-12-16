@@ -15,6 +15,6 @@
  <da>2008-10-20 18:22:58</da>
  <n>Add option to render data with ANSI color codes (Igor Feghali, Request #14835).</n>
  <f>9253</f>
- <g>https://pear.php.net/get/Console_Table-1.1.3.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.1.3</g>
  <x xlink:href="package.1.1.3.xml"/>
 </r>

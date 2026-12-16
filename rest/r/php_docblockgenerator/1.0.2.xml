@@ -24,6 +24,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
 * Fixed tests to run for non PEAR install
 * Changed tests to keep generated files to make debugging easier</n>
  <f>41980</f>
- <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -20,6 +20,6 @@
 - fixed bug #12083: createTable() in the Manager module now returns MDB2_OK on success,
   as documented</n>
  <f>37335</f>
- <g>https://pear.php.net/get/MDB2_Driver_ibase-1.5.0a1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_ibase-1.5.0a1</g>
  <x xlink:href="package.1.5.0a1.xml"/>
 </r>

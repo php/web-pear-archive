@@ -24,6 +24,6 @@ from html forms. Features:
  <da>2002-08-10 16:01:00</da>
  <n>Packing fixes (no need to upgrade if you have the 0.8 version already installed)</n>
  <f>7987</f>
- <g>https://pear.php.net/get/HTTP_Upload-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Upload-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

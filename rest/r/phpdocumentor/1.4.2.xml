@@ -64,6 +64,6 @@ Includes these Sourceforge items:
 - [1829133] Progress display not happening until conversion finished [ashnazg]
 - [1779257] ignore=.. option not working correctly on Win | fix attaced [ashnazg|mrasnika]</n>
  <f>2421028</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

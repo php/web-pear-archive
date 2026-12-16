@@ -17,6 +17,6 @@ short and long options.
  <da>2003-12-11 14:26:46</da>
  <n>Fix to preserve BC with 1.0 and allow correct behaviour for new users</n>
  <f>3370</f>
- <g>https://pear.php.net/get/Console_Getopt-1.2.tgz</g>
+ <g>https://pear.php.net/get/Console_Getopt-1.2</g>
  <x xlink:href="package.1.2.xml"/>
 </r>

@@ -32,6 +32,6 @@
 * add --nobuild option to install/upgrade commands
 * new and more generic Frontend API</n>
  <f>62396</f>
- <g>https://pear.php.net/get/PEAR-0.90.tgz</g>
+ <g>https://pear.php.net/get/PEAR-0.90</g>
  <x xlink:href="package.0.90.xml"/>
 </r>

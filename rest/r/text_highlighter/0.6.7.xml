@@ -34,6 +34,6 @@ a new class.
 - added dependency on PHP &gt;= 4.3.3, see bug #6600 -- Versions &gt;= 0.6.0 fail in PHP &lt; 4.3.3
 - fixed bug #6620 -- path used in generate.bat is wrong</n>
  <f>117623</f>
- <g>https://pear.php.net/get/Text_Highlighter-0.6.7.tgz</g>
+ <g>https://pear.php.net/get/Text_Highlighter-0.6.7</g>
  <x xlink:href="package.0.6.7.xml"/>
 </r>

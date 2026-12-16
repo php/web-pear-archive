@@ -18,6 +18,6 @@
 * Fixed _addDir return value. Bug #7406.
 * Changed announce_list behaviour. Bug #8085.</n>
  <f>67623</f>
- <g>https://pear.php.net/get/File_Bittorrent-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

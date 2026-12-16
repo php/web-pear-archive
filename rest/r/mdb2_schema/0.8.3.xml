@@ -54,6 +54,6 @@ open todo items:
 - Views support
 - Fulltext index support</n>
  <f>75926</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.8.3.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.8.3</g>
  <x xlink:href="package.0.8.3.xml"/>
 </r>

@@ -17,6 +17,6 @@
 * Fix Bug #10792: No unit tests for recently fixed bugs [cipri]
 * Fix Bug #10793: Long headers don't get wrapped since fix for Bug #10298 [cipri]</n>
  <f>26591</f>
- <g>https://pear.php.net/get/Mail_Mime-1.4.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.4.0RC2</g>
  <x xlink:href="package.1.4.0RC2.xml"/>
 </r>

@@ -95,6 +95,6 @@ oci8:
 pgsql:
 * Added schema support to _pgFieldFlags.  Bug 5796.</n>
  <f>131315</f>
- <g>https://pear.php.net/get/DB-1.7.8RC1.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.8RC1</g>
  <x xlink:href="package.1.7.8RC1.xml"/>
 </r>

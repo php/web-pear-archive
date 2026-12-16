@@ -18,6 +18,6 @@ As a client library, XML_RPC2 is capable of creating a proxy class which exposes
  <da>2007-01-15 06:41:33</da>
  <n>- Move out of beta. No significant runtime code changes</n>
  <f>48589</f>
- <g>https://pear.php.net/get/XML_RPC2-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC2-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

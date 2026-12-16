@@ -18,6 +18,6 @@
 - mail() failures in Log_mail are logged via error_log().
 - Replaced all remaining LOG_* constants with the PEAR_LOG_* versions.</n>
  <f>9844</f>
- <g>https://pear.php.net/get/Log-1.5.tgz</g>
+ <g>https://pear.php.net/get/Log-1.5</g>
  <x xlink:href="package.1.5.xml"/>
 </r>

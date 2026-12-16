@@ -46,6 +46,6 @@ Bug #13403 	Parser does not accept arbitrary expressions in JOIN clauses 	cybot
 Bug #13404 	NOW() causes infinite loop 	cybot
 Bug #14744 	keyword parse problem 	doconnor</n>
  <f>20838</f>
- <g>https://pear.php.net/get/SQL_Parser-0.6.0.tgz</g>
+ <g>https://pear.php.net/get/SQL_Parser-0.6.0</g>
  <x xlink:href="package.0.6.0.xml"/>
 </r>

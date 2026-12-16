@@ -29,6 +29,6 @@ using RFC2047 and/or RFC2231.</d>
 * Request #20565: Accept also a file pointer in Mail_mimePart::encodeToFile(),
                   Mail_mime::get() and Mail_mime::saveMessageBody() [alec]</n>
  <f>33986</f>
- <g>https://pear.php.net/get/Mail_Mime-1.9.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.9.0RC1</g>
  <x xlink:href="package.1.9.0RC1.xml"/>
 </r>

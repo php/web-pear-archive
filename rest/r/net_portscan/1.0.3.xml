@@ -17,6 +17,6 @@ checking a whole range of ports on a machine.</d>
  <da>2009-12-21 21:06:03</da>
  <n>* Implemented Feature Request #14432: Improve PHPCS results. (Patch by Daniel O'Connor.)</n>
  <f>2674</f>
- <g>https://pear.php.net/get/Net_Portscan-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Portscan-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

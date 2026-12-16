@@ -26,6 +26,6 @@
 - Fix bug #20084: PEAR.php not included but using PEAR::isError
 - Fix bug #20080: Exception.php missing from package.xml</n>
  <f>85327</f>
- <g>https://pear.php.net/get/HTML_QuickForm2_Captcha-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm2_Captcha-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -29,6 +29,6 @@
 + connectAuthenticated() removed
 - examples rewritten</n>
  <f>26900</f>
- <g>https://pear.php.net/get/Net_NNTP-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

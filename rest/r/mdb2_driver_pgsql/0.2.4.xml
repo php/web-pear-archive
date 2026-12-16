@@ -28,6 +28,6 @@ open todo items:
   since version 8 and is also what PDO expects, however there is no streaming
   API for bytea columns .. this needs to be done using manually chunked reads/writes</n>
  <f>21030</f>
- <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.2.4.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_pgsql-0.2.4</g>
  <x xlink:href="package.0.2.4.xml"/>
 </r>

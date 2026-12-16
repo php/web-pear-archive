@@ -28,6 +28,6 @@ Features:
 * Fixed bug #5012 (placeholder delimiters were hardcoded in several places,
   which prevented using custom delimiters)</n>
  <f>27068</f>
- <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Sigma-1.1.3</g>
  <x xlink:href="package.1.1.3.xml"/>
 </r>

@@ -26,6 +26,6 @@ Net-Ldap layers itself on top of PHP's existing ldap extensions.
 
 All errors that create a Pear_error now includes the errornumber if appropriate (i.e. it was an ldap generated error).</n>
  <f>12878</f>
- <g>https://pear.php.net/get/Net_LDAP-0.3.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

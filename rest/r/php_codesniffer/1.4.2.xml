@@ -34,6 +34,6 @@
 - Fixed bug #19693 : exclude-patterns no longer work on specific messages
 - Fixed bug #19694 : Squiz.PHP.LowercasePHPFunctions incorrectly matches return by ref functions</n>
  <f>368879</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

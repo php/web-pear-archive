@@ -50,6 +50,6 @@
 * fix Bug #9712: pear uninstall --register-only remove file : it should not
 * fix Bug #9757: pear does not validate -d input (pear -d php_dir=whatever command)</n>
  <f>292381</f>
- <g>https://pear.php.net/get/PEAR-1.5.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.5.0RC3</g>
  <x xlink:href="package.1.5.0RC3.xml"/>
 </r>

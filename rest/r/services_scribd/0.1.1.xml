@@ -15,6 +15,6 @@
  <da>2009-08-05 18:34:25</da>
  <n>Fixed a bug where the 'file' POST param wasn't being unset before the HTTP request was made.  This prevented the docs.upload from working properly.</n>
  <f>10871</f>
- <g>https://pear.php.net/get/Services_Scribd-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Scribd-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

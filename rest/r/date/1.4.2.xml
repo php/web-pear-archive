@@ -26,6 +26,6 @@ to convert date strings between Gregorian and Human calendar formats.
 - Fix #683, add optional length argumet to getDayName()
 - Fix PHP5 problems with get_class functions</n>
  <f>42318</f>
- <g>https://pear.php.net/get/Date-1.4.2.tgz</g>
+ <g>https://pear.php.net/get/Date-1.4.2</g>
  <x xlink:href="package.1.4.2.xml"/>
 </r>

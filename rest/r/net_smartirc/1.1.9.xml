@@ -35,6 +35,6 @@ Full feature list:
 * Fix Bug #20974: improved reconnect() to avoid recursion/stack overflows [garrettw]
 * Updated HTML documentation [garrettw]</n>
  <f>165693</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.9.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.9</g>
  <x xlink:href="package.1.1.9.xml"/>
 </r>

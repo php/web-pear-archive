@@ -23,6 +23,6 @@ As a consequence, backward compatibility is not provided !!!
 Look at the Apache.php and IniCommented.php scripts in 'docs' for usage examples.
 Some containers are still missing : XML and DB.</n>
  <f>9388</f>
- <g>https://pear.php.net/get/Config-1.0.tgz</g>
+ <g>https://pear.php.net/get/Config-1.0</g>
  <x xlink:href="package.1.0.xml"/>
 </r>

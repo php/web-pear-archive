@@ -16,6 +16,6 @@
  <n>* Added Services_Digg_Story::getCommentById()
 * Added unit test for new function</n>
  <f>13899</f>
- <g>https://pear.php.net/get/Services_Digg-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Digg-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

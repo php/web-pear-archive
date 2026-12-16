@@ -15,6 +15,6 @@
  <da>2024-01-15 16:59:12</da>
  <n>* BugFix: Use CRLF for header separation, except sendmail, fixes #23 #24</n>
  <f>23661</f>
- <g>https://pear.php.net/get/Mail-2.0.0.tgz</g>
+ <g>https://pear.php.net/get/Mail-2.0.0</g>
  <x xlink:href="package.2.0.0.xml"/>
 </r>

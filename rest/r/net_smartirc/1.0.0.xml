@@ -104,6 +104,6 @@ new:
    it works like listenFor() but returns an array of the received ircdata
    objects (not just ircdata-&gt;message like listenFor() does)</n>
  <f>185991</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

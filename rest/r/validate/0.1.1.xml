@@ -23,6 +23,6 @@
  <da>2003-03-12 01:30:00</da>
  <n>Validate::date(); argument parsing fixed</n>
  <f>9855</f>
- <g>https://pear.php.net/get/Validate-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

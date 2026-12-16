@@ -34,6 +34,6 @@
 - Change package.xml to version 2
 - Removed str_pad extension requirement (typo)</n>
  <f>9125</f>
- <g>https://pear.php.net/get/Validate_FI-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_FI-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

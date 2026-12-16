@@ -18,6 +18,6 @@
  <da>2002-07-17 14:45:00</da>
  <n>Further cleanups to the API;fixes to the pgsql driver; manager can now reverse engineer sequences into an xml schema</n>
  <f>109152</f>
- <g>https://pear.php.net/get/MDB-0.9.9.tgz</g>
+ <g>https://pear.php.net/get/MDB-0.9.9</g>
  <x xlink:href="package.0.9.9.xml"/>
 </r>

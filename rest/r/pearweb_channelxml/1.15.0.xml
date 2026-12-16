@@ -16,6 +16,6 @@
  <n>- add piece framework channel
 - add links to channel info in the manual</n>
  <f>11214</f>
- <g>https://pear.php.net/get/pearweb_channelxml-1.15.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_channelxml-1.15.0</g>
  <x xlink:href="package.1.15.0.xml"/>
 </r>

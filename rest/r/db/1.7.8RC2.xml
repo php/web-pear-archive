@@ -55,6 +55,6 @@ DB:
 * Tweaked DB::isManip() to attempt to deal with SELECT queries that include the
   word INTO in a non-keyword context.  Bug 9869.</n>
  <f>130460</f>
- <g>https://pear.php.net/get/DB-1.7.8RC2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.8RC2</g>
  <x xlink:href="package.1.7.8RC2.xml"/>
 </r>

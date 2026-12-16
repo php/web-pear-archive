@@ -36,6 +36,6 @@
 - revert change that would prefer 'clob' over 'text' for TEXT fields
   (this was breaking runtime instrospection)</n>
  <f>26468</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

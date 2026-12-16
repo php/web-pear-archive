@@ -28,6 +28,6 @@
 * Improved fetchmode switching in select() and selectResult()
 * Improved inline comments</n>
  <f>19062</f>
- <g>https://pear.php.net/get/DB_Table-0.17.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-0.17</g>
  <x xlink:href="package.0.17.xml"/>
 </r>

@@ -23,6 +23,6 @@ return $driver-&gt;getContainer()-&gt;getPerPageSelectBox();
 $container = $driver-&gt;getContainer();
 return $container-&gt;getPerPageSelectBox();</n>
  <f>9571</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Flexy-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_Flexy-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

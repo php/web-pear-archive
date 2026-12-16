@@ -16,6 +16,6 @@
  <da>2005-03-29 01:11:51</da>
  <n>Minor update to provide compatability with new PHP header DocBlock format</n>
  <f>12720</f>
- <g>https://pear.php.net/get/Net_Monitor-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Monitor-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

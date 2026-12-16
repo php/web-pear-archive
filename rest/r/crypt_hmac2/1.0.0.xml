@@ -19,6 +19,6 @@ implemented MD5 and SHA1.</d>
  <n>QA release
 Fixed unit tests</n>
  <f>8129</f>
- <g>https://pear.php.net/get/Crypt_HMAC2-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_HMAC2-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

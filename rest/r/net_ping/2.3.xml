@@ -20,6 +20,6 @@
         getTransmitted(), getReceived()  and getLoss() methods
 * Fixed the parsers to return correct variable types</n>
  <f>7912</f>
- <g>https://pear.php.net/get/Net_Ping-2.3.tgz</g>
+ <g>https://pear.php.net/get/Net_Ping-2.3</g>
  <x xlink:href="package.2.3.xml"/>
 </r>

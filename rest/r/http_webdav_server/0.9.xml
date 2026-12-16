@@ -17,6 +17,6 @@
  <n>usable (complies to RFC 2518 in all but shared locks afaik)
 but still in developement</n>
  <f>11529</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-0.9.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

@@ -33,6 +33,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - removed all sorts of license noise from the files.
 - updated the test cases to use PHPUnit v9+.</n>
  <f>81188</f>
- <g>https://pear.php.net/get/Net_DNS2-1.5.0.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.5.0</g>
  <x xlink:href="package.1.5.0.xml"/>
 </r>

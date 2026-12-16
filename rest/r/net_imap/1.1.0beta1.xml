@@ -24,6 +24,6 @@
 * added support for setting flags when appending messages
 * added method for parsing image information</n>
  <f>35776</f>
- <g>https://pear.php.net/get/Net_IMAP-1.1.0beta1.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-1.1.0beta1</g>
  <x xlink:href="package.1.1.0beta1.xml"/>
 </r>

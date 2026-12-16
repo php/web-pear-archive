@@ -28,6 +28,6 @@
  <da>2026-01-18 12:16:40</da>
  <n>- Address some vulnerabilities... thanks to Josh Rogers.</n>
  <f>568608</f>
- <g>https://pear.php.net/get/pearweb-1.33.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.33.0</g>
  <x xlink:href="package.1.33.0.xml"/>
 </r>

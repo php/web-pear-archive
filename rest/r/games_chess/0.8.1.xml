@@ -25,6 +25,6 @@ ways are found to use it.  When the API stabilizes, the stability will increase.
  <n>Fix 2 bugs: draw is not allowed except by stalemate, and pawn placement on the
 first or last ranks is not allowed (#1838, #1839)</n>
  <f>61245</f>
- <g>https://pear.php.net/get/Games_Chess-0.8.1.tgz</g>
+ <g>https://pear.php.net/get/Games_Chess-0.8.1</g>
  <x xlink:href="package.0.8.1.xml"/>
 </r>

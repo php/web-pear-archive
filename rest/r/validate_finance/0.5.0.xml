@@ -19,6 +19,6 @@
 - removed apiVersion function from IBAN
 - make it depends on Validate &gt;= 0.5.0</n>
  <f>5608</f>
- <g>https://pear.php.net/get/Validate_Finance-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Validate_Finance-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

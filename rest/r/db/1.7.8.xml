@@ -106,6 +106,6 @@ pgsql:
 * Added schema support to _pgFieldFlags. Bug 5796.
 * Updated pgsql escaping to use pg_escape_string when available.</n>
  <f>131552</f>
- <g>https://pear.php.net/get/DB-1.7.8.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.8</g>
  <x xlink:href="package.1.7.8.xml"/>
 </r>

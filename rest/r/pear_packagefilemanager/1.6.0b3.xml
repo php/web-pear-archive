@@ -45,6 +45,6 @@ The new PEAR_PackageFileManager2 class is not.</d>
 - more PEAR CS
 - fixed typo error on @throw phpdoc tags of PackageFileManager2 class</n>
  <f>83891</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0b3</g>
  <x xlink:href="package.1.6.0b3.xml"/>
 </r>

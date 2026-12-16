@@ -29,6 +29,6 @@ CodeGen_MySqlUDF (not released yet).
 - only set Platform and Release in constructor if not already set
 - extensions summary and description tags now handled here</n>
  <f>32526</f>
- <g>https://pear.php.net/get/CodeGen-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/CodeGen-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

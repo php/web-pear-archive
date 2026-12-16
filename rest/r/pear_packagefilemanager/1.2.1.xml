@@ -32,6 +32,6 @@ As of version 1.2.0, PEAR_PackageFileManager is fully unit tested.
  <da>2004-04-27 00:47:08</da>
  <n>Fix bug 1217: file listing stops on files or directories named 0</n>
  <f>38907</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

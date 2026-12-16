@@ -31,6 +31,6 @@ Request #16069 Gif transparent bug
 Bug #17229
 Bug #19007 Remove error reporting from tests</n>
  <f>588859</f>
- <g>https://pear.php.net/get/Image_Transform-0.9.5.tgz</g>
+ <g>https://pear.php.net/get/Image_Transform-0.9.5</g>
  <x xlink:href="package.0.9.5.xml"/>
 </r>

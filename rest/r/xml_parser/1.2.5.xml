@@ -21,6 +21,6 @@ Furthermore its now possible to split the parser from the handler object, so you
  <n>- fixed Bug #3557 (removed $attribs parameter, which caused a notice)
 - fixed Bug #3277 (remove obsolete ini_set('allow_url_fopen'))</n>
  <f>10887</f>
- <g>https://pear.php.net/get/XML_Parser-1.2.5.tgz</g>
+ <g>https://pear.php.net/get/XML_Parser-1.2.5</g>
  <x xlink:href="package.1.2.5.xml"/>
 </r>

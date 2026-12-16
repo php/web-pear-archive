@@ -24,6 +24,6 @@ for example the view of a progress bar.</d>
 * Handle failed ls() command during chmodRecursive().
 * $_file_extensions is prepped with invalid data.</n>
  <f>35344</f>
- <g>https://pear.php.net/get/Net_FTP-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/Net_FTP-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

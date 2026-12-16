@@ -19,6 +19,6 @@
 - there are still known charset encoding issues
 - some litmus locking tests are not passed yet</n>
  <f>26359</f>
- <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_WebDAV_Server-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

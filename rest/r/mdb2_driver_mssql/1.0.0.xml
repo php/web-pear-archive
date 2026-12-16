@@ -51,6 +51,6 @@ open todo items:
 - ensure that all primary/unique/foreign key handling is only in the contraint methods
 - fix alterTable()</n>
  <f>15178</f>
- <g>https://pear.php.net/get/MDB2_Driver_mssql-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mssql-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

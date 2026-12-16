@@ -24,6 +24,6 @@ Bug #7666 Missing closing PHP tag 	amistry
 Bug #9528 function connect does not set _user 	amistry
 Bug #11443 renameUser does not release old username properly 	amistry</n>
  <f>5792</f>
- <g>https://pear.php.net/get/Net_Cyrus-0.3.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Cyrus-0.3.2</g>
  <x xlink:href="package.0.3.2.xml"/>
 </r>

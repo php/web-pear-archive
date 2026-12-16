@@ -47,6 +47,6 @@ Many changes in the existing methods, and a number of new ones:
   - quartileSkewnessCoefficient()
 - Added a unit test class based on PEAR::PHPUnit</n>
  <f>19352</f>
- <g>https://pear.php.net/get/Math_Stats-0.9.0beta1.tgz</g>
+ <g>https://pear.php.net/get/Math_Stats-0.9.0beta1</g>
  <x xlink:href="package.0.9.0beta1.xml"/>
 </r>

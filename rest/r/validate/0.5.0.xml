@@ -48,6 +48,6 @@
  * SSCC
 - splited multiple() test in with (skipif not installed) or without card,</n>
  <f>9862</f>
- <g>https://pear.php.net/get/Validate-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Validate-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

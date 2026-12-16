@@ -18,6 +18,6 @@ Most notably it features a DB independent XML-Schema manager.
  <da>2002-08-05 09:41:00</da>
  <n>made feature improvements and bug fixs to the manager; pgsql core driver now passes the driver test suite; lob support cleanup considerably</n>
  <f>116838</f>
- <g>https://pear.php.net/get/MDB-0.9.11.tgz</g>
+ <g>https://pear.php.net/get/MDB-0.9.11</g>
  <x xlink:href="package.0.9.11.xml"/>
 </r>

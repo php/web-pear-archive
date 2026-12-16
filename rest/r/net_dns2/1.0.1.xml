@@ -19,6 +19,6 @@ This release is (in most cases) 2x - 10x faster than Net_DNS, as well as include
 - added support for the WKS RR
 - fixed some phpcs issues</n>
  <f>48804</f>
- <g>https://pear.php.net/get/Net_DNS2-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS2-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

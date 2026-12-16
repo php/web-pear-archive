@@ -17,6 +17,6 @@
 * Fix Bug #10344: don't send out bug emails until accounts are confirmed [cellog]
 * Fix Bug #10345: if logged in, email address is asked for [cellog]</n>
  <f>896989</f>
- <g>https://pear.php.net/get/pearweb-1.10.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.10.2</g>
  <x xlink:href="package.1.10.2.xml"/>
 </r>

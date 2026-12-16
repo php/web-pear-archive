@@ -85,6 +85,6 @@ FBSQL driver:
 - several fixes to all parts of the driver (especially to the connection handling,
 datatype abstraction, limit support and manager class)</n>
  <f>214435</f>
- <g>https://pear.php.net/get/MDB-1.1.4RC5.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.1.4RC5</g>
  <x xlink:href="package.1.1.4RC5.xml"/>
 </r>

@@ -74,6 +74,6 @@ Other soon to follow.
 - removed broken implementations of currId() in the mssql and fbsql driver
 - fixed a few instances of MDB_Common to the new class name of MDB_Driver_Common</n>
  <f>171187</f>
- <g>https://pear.php.net/get/MDB2-2.0.0beta1.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0beta1</g>
  <x xlink:href="package.2.0.0beta1.xml"/>
 </r>

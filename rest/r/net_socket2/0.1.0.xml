@@ -19,6 +19,6 @@
  <n>Fork for PHP5+
 QA release</n>
  <f>5760</f>
- <g>https://pear.php.net/get/Net_Socket2-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket2-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

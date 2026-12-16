@@ -34,6 +34,6 @@ http://mailhide.recaptcha.net/apikey</d>
 * Better documentation of method return values,
 * Updated tests and examples to reflect the changes.</n>
  <f>10199</f>
- <g>https://pear.php.net/get/Services_ReCaptcha-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Services_ReCaptcha-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -18,6 +18,6 @@
 - Added driver for calculation of Swedish holidays, feature-request: #6350  (luckec)
 - Added unit-tests to package, added dynamic replacement of PEAR data-dir for language-files (luckec)</n>
  <f>53144</f>
- <g>https://pear.php.net/get/Date_Holidays-0.15.0.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays-0.15.0</g>
  <x xlink:href="package.0.15.0.xml"/>
 </r>

@@ -17,6 +17,6 @@
 Bug #12994 download in build has htmlspecialchars
 Bug #13264 Contact_AddressBook::getDataDir() should use PEAR_Config::singleton</n>
  <f>24110</f>
- <g>https://pear.php.net/get/Contact_AddressBook-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Contact_AddressBook-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

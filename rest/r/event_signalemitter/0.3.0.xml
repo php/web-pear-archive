@@ -20,6 +20,6 @@
             a parameter array
 - Event_SignalEmitter_Dispatcher::singleton() supports named instances</n>
  <f>3542</f>
- <g>https://pear.php.net/get/Event_SignalEmitter-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/Event_SignalEmitter-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

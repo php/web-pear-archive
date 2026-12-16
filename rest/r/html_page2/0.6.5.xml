@@ -33,6 +33,6 @@ Ideas for use:
 * Added handling of html5 'defer' and 'async' attributes on 'script' tag with 'src' attribute.
 * Incremental changes for PHP5+ support.</n>
  <f>19563</f>
- <g>https://pear.php.net/get/HTML_Page2-0.6.5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Page2-0.6.5</g>
  <x xlink:href="package.0.6.5.xml"/>
 </r>

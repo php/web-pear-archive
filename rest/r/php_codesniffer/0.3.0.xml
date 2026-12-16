@@ -34,6 +34,6 @@
 - Fixed bug #9274 : nested_parenthesis element not set for open and close parenthesis tokens
 - Fixed bug #9411 : too few pattern characters cause incorrect error report</n>
  <f>138246</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

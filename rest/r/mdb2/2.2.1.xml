@@ -88,6 +88,6 @@ open todo items:
 - add tests to check if the RDBMS specific handling with portability options
   disabled behaves as expected</n>
  <f>98924</f>
- <g>https://pear.php.net/get/MDB2-2.2.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.2.1</g>
  <x xlink:href="package.2.2.1.xml"/>
 </r>

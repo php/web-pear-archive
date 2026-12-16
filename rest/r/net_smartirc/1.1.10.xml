@@ -34,6 +34,6 @@ Full feature list:
 * Tweaked API for action/time handlers; you can pass callables now [garrettw]
 * Updated HTML documentation [garrettw]</n>
  <f>165871</f>
- <g>https://pear.php.net/get/Net_SmartIRC-1.1.10.tgz</g>
+ <g>https://pear.php.net/get/Net_SmartIRC-1.1.10</g>
  <x xlink:href="package.1.1.10.xml"/>
 </r>

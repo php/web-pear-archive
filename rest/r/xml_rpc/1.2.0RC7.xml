@@ -25,6 +25,6 @@ It has support for HTTP transport, proxies and authentication.
 - Use 8192 instead of 32768 for bytes in fread()
   in parseResponseFile().  Bug 3340.</n>
  <f>19180</f>
- <g>https://pear.php.net/get/XML_RPC-1.2.0RC7.tgz</g>
+ <g>https://pear.php.net/get/XML_RPC-1.2.0RC7</g>
  <x xlink:href="package.1.2.0RC7.xml"/>
 </r>

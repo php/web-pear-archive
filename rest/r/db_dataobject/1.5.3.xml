@@ -34,6 +34,6 @@ Fixes
   them manually.
 * fix bug #620 - limit accepts floats and doubles, as long as they are really integers..</n>
  <f>39135</f>
- <g>https://pear.php.net/get/DB_DataObject-1.5.3.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.5.3</g>
  <x xlink:href="package.1.5.3.xml"/>
 </r>

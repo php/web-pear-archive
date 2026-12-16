@@ -23,6 +23,6 @@
 * Fix empty arrays in SOAP responses being converted to empty string instead of empty array (Christian Weiske, Bug #10131).
 * Fix timezones in Type/dateTime.php not being converted correctly (Christian Weiske, Bug #10206).</n>
  <f>69948</f>
- <g>https://pear.php.net/get/SOAP-0.11.0.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.11.0</g>
  <x xlink:href="package.0.11.0.xml"/>
 </r>

@@ -36,6 +36,6 @@ spawning standalone daemons, and for example includes:
  * Fixed permission issue. Fileowner should be Filegroup. Thanks Tom Dexter!
  * Fixed other minor bugs</n>
  <f>31080</f>
- <g>https://pear.php.net/get/System_Daemon-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

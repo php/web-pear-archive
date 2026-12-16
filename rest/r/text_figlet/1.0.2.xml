@@ -18,6 +18,6 @@
 - Removed non-free fonts and added free one
 - Adding ZIPed font support</n>
  <f>8775</f>
- <g>https://pear.php.net/get/Text_Figlet-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Text_Figlet-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

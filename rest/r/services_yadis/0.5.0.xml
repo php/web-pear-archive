@@ -16,6 +16,6 @@
  <n>* Fixed #17829 - redirect loop was happening when X-XRDS-Location was present with the document itself
 * Removed dependency on PEAR_Exception</n>
  <f>14961</f>
- <g>https://pear.php.net/get/Services_Yadis-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Yadis-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

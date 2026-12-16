@@ -39,6 +39,6 @@ Features:
 * Third and subsequent selects in hierselect could be not cleared under some
   circumstances (bug #15955)</n>
  <f>102201</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.11.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.11</g>
  <x xlink:href="package.3.2.11.xml"/>
 </r>

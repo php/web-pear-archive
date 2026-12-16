@@ -16,6 +16,6 @@ You can  influence the way your document is beautified with several options, ran
  <da>2010-10-25 15:25:50</da>
  <n>Remove package.php from release</n>
  <f>14587</f>
- <g>https://pear.php.net/get/XML_Beautifier-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/XML_Beautifier-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

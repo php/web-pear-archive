@@ -26,6 +26,6 @@
  <n>* Fixed notice when an array is passed to the constructor
   Now gives a notice when a string is passed (thanks to Laurent Laville)</n>
  <f>10594</f>
- <g>https://pear.php.net/get/HTML_Page-2.0.0b5.tgz</g>
+ <g>https://pear.php.net/get/HTML_Page-2.0.0b5</g>
  <x xlink:href="package.2.0.0b5.xml"/>
 </r>

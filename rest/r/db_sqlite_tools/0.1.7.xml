@@ -23,6 +23,6 @@ Package 2.0
 Bug #17719 PATCH Using preg_match instead of deprecated functions
 Bug #7863 bad md5sum for file package2.xm</n>
  <f>20506</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.7.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.7</g>
  <x xlink:href="package.0.1.7.xml"/>
 </r>

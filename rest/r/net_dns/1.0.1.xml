@@ -22,6 +22,6 @@ Bug #12487 Spurious &quot;Fatal error: Class 'Net_DNS_RR' not found&quot;
 Bug #12573 incorrect license in package.xml
 bugfixes and transition to package2.xml</n>
  <f>27372</f>
- <g>https://pear.php.net/get/Net_DNS-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_DNS-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

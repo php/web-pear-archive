@@ -15,6 +15,6 @@
  <da>2008-07-27 08:38:40</da>
  <n>Don't render anything if no data has been provided (Bug #14405).</n>
  <f>8680</f>
- <g>https://pear.php.net/get/Console_Table-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Console_Table-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

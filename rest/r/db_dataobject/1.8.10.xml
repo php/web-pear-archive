@@ -24,6 +24,6 @@
 #----- - Change factory multi-database call to use '/' rather than '.' so 
          that it can work with postgres (also syncs with what the original notes said)</n>
  <f>65565</f>
- <g>https://pear.php.net/get/DB_DataObject-1.8.10.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.8.10</g>
  <x xlink:href="package.1.8.10.xml"/>
 </r>

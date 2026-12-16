@@ -18,6 +18,6 @@ between applications.
  <da>2002-05-29 09:37:00</da>
  <n>Fixed packaging again (install Cache.php in BaseDir) (chregu)</n>
  <f>28873</f>
- <g>https://pear.php.net/get/Cache-1.5.1.tgz</g>
+ <g>https://pear.php.net/get/Cache-1.5.1</g>
  <x xlink:href="package.1.5.1.xml"/>
 </r>

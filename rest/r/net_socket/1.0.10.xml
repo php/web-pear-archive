@@ -23,6 +23,6 @@
 - Avoid an infinite loop if fwrite() returns 0 (PEAR Bug #14619)
 - CS cleanup (PEAR Bug #14803)</n>
  <f>5429</f>
- <g>https://pear.php.net/get/Net_Socket-1.0.10.tgz</g>
+ <g>https://pear.php.net/get/Net_Socket-1.0.10</g>
  <x xlink:href="package.1.0.10.xml"/>
 </r>

@@ -109,6 +109,6 @@ sybase:
 storage:
 * Eliminate &quot;Undefined index $vars&quot; notice in store().  Bug 4766.</n>
  <f>128353</f>
- <g>https://pear.php.net/get/DB-1.7.7.tgz</g>
+ <g>https://pear.php.net/get/DB-1.7.7</g>
  <x xlink:href="package.1.7.7.xml"/>
 </r>

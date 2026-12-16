@@ -74,6 +74,6 @@ http://www.phppatterns.com/index.php/article/articleview/48/1/2/
 * HTMLSaxParser should now behave the same as Expat, for linefeed and entities
 * FilterBuilder and FilterMap modifications</n>
  <f>25577</f>
- <g>https://pear.php.net/get/XML_SaxFilters-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/XML_SaxFilters-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

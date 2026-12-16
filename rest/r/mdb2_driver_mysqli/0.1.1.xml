@@ -48,6 +48,6 @@ column primary key on this field.
 open todo items:
 - fixed LOB support</n>
  <f>20589</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

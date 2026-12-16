@@ -21,6 +21,6 @@ which shows which functions require which version
 in parseFolder() and parseArray(), and the ability to ignore folders
 in parseFolder(). Added the ability to ignore functions in all public methods.</n>
  <f>87897</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-0.7.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-0.7.0</g>
  <x xlink:href="package.0.7.0.xml"/>
 </r>

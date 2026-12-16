@@ -21,6 +21,6 @@ Services_Technorati provides an interface to all of the query types in Technorat
 No longer dependent on Cache_Lite (instead accepts handle for external cache)
 Added initial unit tests</n>
  <f>5387</f>
- <g>https://pear.php.net/get/Services_Technorati-0.6.1alpha.tgz</g>
+ <g>https://pear.php.net/get/Services_Technorati-0.6.1alpha</g>
  <x xlink:href="package.0.6.1alpha.xml"/>
 </r>

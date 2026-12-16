@@ -17,6 +17,6 @@
 * Request #16051 Coding standards fixes and simpler serialization for locations.
 * Update package.xml to version 2</n>
  <f>15194</f>
- <g>https://pear.php.net/get/Net_GeoIP-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Net_GeoIP-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

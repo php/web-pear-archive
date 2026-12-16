@@ -21,6 +21,6 @@ Cleared up the main constructor to prevent DOM errors while detecting feed type
 Added code to allow case-insensitive specification of element names as a backup
 Fixed bad check of guid's 'ispermalink' attribute in RSS2Element.php</n>
  <f>40922</f>
- <g>https://pear.php.net/get/XML_Feed_Parser-0.2.6alpha.tgz</g>
+ <g>https://pear.php.net/get/XML_Feed_Parser-0.2.6alpha</g>
  <x xlink:href="package.0.2.6alpha.xml"/>
 </r>

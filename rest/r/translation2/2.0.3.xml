@@ -35,6 +35,6 @@ Currently, the following decorators are provided:
 Req #16787 default 'latin1_swedish_ci' db created with collation set to
 utf8_unicode_ci - quipo</n>
  <f>59442</f>
- <g>https://pear.php.net/get/Translation2-2.0.3.tgz</g>
+ <g>https://pear.php.net/get/Translation2-2.0.3</g>
  <x xlink:href="package.2.0.3.xml"/>
 </r>

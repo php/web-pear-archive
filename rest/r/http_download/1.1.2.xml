@@ -26,6 +26,6 @@ It features:
  <n>* Fixed bug #9670 Notice: ob_end_clean(): failed to delete buffer
 * Fixed bug #10497 resuming downloads don&amp;apos;t send Length</n>
  <f>12077</f>
- <g>https://pear.php.net/get/HTTP_Download-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Download-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

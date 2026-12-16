@@ -19,6 +19,6 @@
 - Raise minimum PEAR version to 1.10.1
 - Raise minimum PHP version to 5.4</n>
  <f>33424</f>
- <g>https://pear.php.net/get/Cache_Lite-1.8.0.tgz</g>
+ <g>https://pear.php.net/get/Cache_Lite-1.8.0</g>
  <x xlink:href="package.1.8.0.xml"/>
 </r>

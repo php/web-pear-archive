@@ -20,6 +20,6 @@
  <da>2005-01-03 12:44:17</da>
  <n>Added a static method, PEAR_Info::packageInstalled(). Allows you to check if a package is installed, and at least of X.Y.Z version.</n>
  <f>6564</f>
- <g>https://pear.php.net/get/PEAR_Info-1.6.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.6.0</g>
  <x xlink:href="package.1.6.0.xml"/>
 </r>

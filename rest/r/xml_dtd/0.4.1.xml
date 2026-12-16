@@ -24,6 +24,6 @@ uncommon parts of the spec may still be unsupported.
 - Add support for element names containing &quot;-&quot;
 - Full API Docs</n>
  <f>9453</f>
- <g>https://pear.php.net/get/XML_DTD-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/XML_DTD-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

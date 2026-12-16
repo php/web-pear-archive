@@ -25,6 +25,6 @@ The Var_Dump class captures the output of the var_dump function, by using output
  <da>2004-04-28 09:58:39</da>
  <n>Complete refactoring of the class : now it captures the output of the var_dump function, by using output control functions, and then uses external renderer classes for displaying the result in various graphical ways : simple text, (X)HTML text, (X)HTML table, XML, ...</n>
  <f>9578</f>
- <g>https://pear.php.net/get/Var_Dump-0.9.tgz</g>
+ <g>https://pear.php.net/get/Var_Dump-0.9</g>
  <x xlink:href="package.0.9.xml"/>
 </r>

@@ -17,6 +17,6 @@
 * Fix Bug #14492: Bad argument list for linux
 * Fix Bug #14839: Function CheckHost fails with error every time</n>
  <f>9563</f>
- <g>https://pear.php.net/get/Net_Ping-2.4.4.tgz</g>
+ <g>https://pear.php.net/get/Net_Ping-2.4.4</g>
  <x xlink:href="package.2.4.4.xml"/>
 </r>

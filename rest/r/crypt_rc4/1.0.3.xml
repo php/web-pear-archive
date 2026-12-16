@@ -25,6 +25,6 @@ Bug #12650 Prevent Division by zero warning/errors 	kguest
 Bug #15884 package xml in version 1 	kguest
 Bug #15885 unit tests not working - old version of phpunit 	kguest</n>
  <f>2295</f>
- <g>https://pear.php.net/get/Crypt_RC4-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Crypt_RC4-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

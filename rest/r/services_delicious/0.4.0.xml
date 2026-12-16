@@ -19,6 +19,6 @@ Services_Delicious allows you to select, add and delete your bookmarks from any 
  <da>2006-06-28 08:12:42</da>
  <n>- Implemented request #8044: Private saving of bookmarks</n>
  <f>5655</f>
- <g>https://pear.php.net/get/Services_Delicious-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Services_Delicious-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

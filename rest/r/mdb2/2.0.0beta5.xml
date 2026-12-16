@@ -64,6 +64,6 @@ BC for the same reason. Check php.net/pdo for information on the pdo API.
 - call trigger error if __call() is unable to find a method in any of the modules
 - work around php5 bugs in the test suite</n>
  <f>83542</f>
- <g>https://pear.php.net/get/MDB2-2.0.0beta5.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.0beta5</g>
  <x xlink:href="package.2.0.0beta5.xml"/>
 </r>

@@ -15,6 +15,6 @@
  <da>2008-11-24 15:59:47</da>
  <n>* Updated auth.revokeAuthorization, session key not required and able to pass in uid</n>
  <f>390054</f>
- <g>https://pear.php.net/get/Services_Facebook-0.1.7.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.1.7</g>
  <x xlink:href="package.0.1.7.xml"/>
 </r>

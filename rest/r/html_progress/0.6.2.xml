@@ -38,6 +38,6 @@ Features:
 - Allows use of iframes solution to display 2 progress bar on same page
 - requires now PHP &gt;= 4.3.0</n>
  <f>110465</f>
- <g>https://pear.php.net/get/HTML_Progress-0.6.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress-0.6.2</g>
  <x xlink:href="package.0.6.2.xml"/>
 </r>

@@ -27,6 +27,6 @@ Bug #12148 there are a number of coding standard bugs in the package (49errors/1
 Bug #11670 phoneNumber does not validate correctly sometimes.
 Bug #9242 Error in telephone checking</n>
  <f>7463</f>
- <g>https://pear.php.net/get/Validate_UK-0.5.4.tgz</g>
+ <g>https://pear.php.net/get/Validate_UK-0.5.4</g>
  <x xlink:href="package.0.5.4.xml"/>
 </r>

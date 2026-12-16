@@ -22,6 +22,6 @@ Added support for multiple crossLink and tripleLink elements to the same table i
 Changed linkNewValue to use a SubForm element and a group instead of PopupSelect
 Removed PopupSelect as it's no longer used</n>
  <f>56221</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.17.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.17.0</g>
  <x xlink:href="package.0.17.0.xml"/>
 </r>

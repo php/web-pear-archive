@@ -17,6 +17,6 @@
  <n>Snapshot of current CVS version used for testing.
 Fixed a problem with PEAR::Config resulting in a &quot;PEAR_Config&quot; not found error.</n>
  <f>31918</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

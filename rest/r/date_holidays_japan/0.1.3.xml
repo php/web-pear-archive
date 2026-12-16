@@ -16,6 +16,6 @@
  <n>* Fixed bug #20451: New holiday 'mountain day' is not covered yet.
 * License change: Moved to BSD License</n>
  <f>11677</f>
- <g>https://pear.php.net/get/Date_Holidays_Japan-0.1.3.tgz</g>
+ <g>https://pear.php.net/get/Date_Holidays_Japan-0.1.3</g>
  <x xlink:href="package.0.1.3.xml"/>
 </r>

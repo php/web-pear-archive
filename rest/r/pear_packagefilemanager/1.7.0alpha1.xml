@@ -33,6 +33,6 @@ PEAR_PackageFileManager is fully unit tested.</d>
  <da>2009-03-09 15:12:18</da>
  <n>Split plugins and PFM2 into their own packages</n>
  <f>37868</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.7.0alpha1.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.7.0alpha1</g>
  <x xlink:href="package.1.7.0alpha1.xml"/>
 </r>

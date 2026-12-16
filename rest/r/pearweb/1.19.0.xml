@@ -39,6 +39,6 @@ Bug #16231 Broken links
 Bug #16232 Selecting unknown package version during bug reporting fails
 Fixed a www-dir replacement bug</n>
  <f>466254</f>
- <g>https://pear.php.net/get/pearweb-1.19.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.19.0</g>
  <x xlink:href="package.1.19.0.xml"/>
 </r>

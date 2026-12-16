@@ -36,6 +36,6 @@ the login data:
 	  *mutter*grumble*stupid package.xml*grumble*mutter*
 * Fix Bug #13578: Parse errors in DB Containers</n>
  <f>56527</f>
- <g>https://pear.php.net/get/Auth-1.6.1.tgz</g>
+ <g>https://pear.php.net/get/Auth-1.6.1</g>
  <x xlink:href="package.1.6.1.xml"/>
 </r>

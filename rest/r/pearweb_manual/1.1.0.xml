@@ -22,6 +22,6 @@
 - adjustments for PhD built docs
 - fix Bug #16038: Links in manual header/footer are double encoded</n>
  <f>20838</f>
- <g>https://pear.php.net/get/pearweb_manual-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb_manual-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

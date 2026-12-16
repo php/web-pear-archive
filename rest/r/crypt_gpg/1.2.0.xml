@@ -27,6 +27,6 @@ Fix Bug #17814. Set revoked status on parsed user ids. Added isRevoked method to
 Fix Bugs #17628 and #17817. Handle file permissions error better when listing keys.
 Fix Bug #17820. Handle REVKEYSIG and ERRSIG status lines in VerifyStatusHandler.</n>
  <f>326242</f>
- <g>https://pear.php.net/get/Crypt_GPG-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/Crypt_GPG-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

@@ -29,6 +29,6 @@ Image_3D currently supports:
 * New shading API, supports modes &quot;none&quot;, &quot;flat&quot; and &quot;gauround&quot; by now.
 * Highly refactored.</n>
  <f>1354182</f>
- <g>https://pear.php.net/get/Image_3D-0.2.1.tgz</g>
+ <g>https://pear.php.net/get/Image_3D-0.2.1</g>
  <x xlink:href="package.0.2.1.xml"/>
 </r>

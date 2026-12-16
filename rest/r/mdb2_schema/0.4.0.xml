@@ -36,6 +36,6 @@ PEAR::MDB and Metabase.
 - ensure that all primary/unique/foreign key handling is only in the contraint methods
 - optionally allow schemas to be passed as an array to updateDatabase() (thx Matthias)</n>
  <f>39916</f>
- <g>https://pear.php.net/get/MDB2_Schema-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Schema-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

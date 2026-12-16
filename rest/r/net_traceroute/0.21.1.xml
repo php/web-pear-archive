@@ -19,6 +19,6 @@
 * #3962: worked around uppercase/lowercase problems with methodname-comparisons
 * moved from package.xml to package2.xml</n>
  <f>5439</f>
- <g>https://pear.php.net/get/Net_Traceroute-0.21.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Traceroute-0.21.1</g>
  <x xlink:href="package.0.21.1.xml"/>
 </r>

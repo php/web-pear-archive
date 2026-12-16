@@ -50,6 +50,6 @@ DB is compatible with PHP 5 and PHP 8.</d>
 * Bug: PHP 8.1 pgsql change of return values #43
 * Task: PostgreSQL refactor: handle all data returned by native functions in DB_pgsql::simpleQuery() #44 #46</n>
  <f>141013</f>
- <g>https://pear.php.net/get/DB-1.12.3.tgz</g>
+ <g>https://pear.php.net/get/DB-1.12.3</g>
  <x xlink:href="package.1.12.3.xml"/>
 </r>

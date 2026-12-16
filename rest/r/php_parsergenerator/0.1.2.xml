@@ -33,6 +33,6 @@
  <da>2006-10-12 14:43:21</da>
  <n>fix replacements in phplemon script in unix (Hartmut Holzgraefe) (no code changes)</n>
  <f>45735</f>
- <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_ParserGenerator-0.1.2</g>
  <x xlink:href="package.0.1.2.xml"/>
 </r>

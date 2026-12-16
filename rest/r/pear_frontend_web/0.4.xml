@@ -20,6 +20,6 @@
 - The 'installed packages' is now the entry page
   (no more remote connection during startup)</n>
  <f>32386</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.4.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

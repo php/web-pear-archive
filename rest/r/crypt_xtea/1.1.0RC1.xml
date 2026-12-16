@@ -19,6 +19,6 @@ Since the latest fix handles properly dealing with unsigned integers,which where
  <n>Updated to fix unsigned/signed integer calculations.
 NB: Encryption results from the previous version are notcompatible with this version, so please check your code.</n>
  <f>7698</f>
- <g>https://pear.php.net/get/Crypt_Xtea-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Crypt_Xtea-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

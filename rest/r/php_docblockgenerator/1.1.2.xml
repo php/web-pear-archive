@@ -25,6 +25,6 @@ Fully tested with phpUnit. Code coverage test close to 100%.</d>
 * Bug 16193: Expected 1 space before variable type.
 * Bug 18980: Get test suite working again.</n>
  <f>43598</f>
- <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/PHP_DocBlockGenerator-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

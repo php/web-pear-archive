@@ -77,6 +77,6 @@
   Specific changes from 1.4.0a5
   * fix Bug #3860 PEAR_Dependency2 not included in 1 case</n>
  <f>245543</f>
- <g>https://pear.php.net/get/PEAR-1.4.0a6.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.4.0a6</g>
  <x xlink:href="package.1.4.0a6.xml"/>
 </r>

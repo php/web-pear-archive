@@ -18,6 +18,6 @@ Bug #11795 - Unit Tests will not work without deprecated phpunit
 Bug #14460 - Reference to $this in static function
 Bug #14887 - E_NOTICE when setColors() and changeLightness() called</n>
  <f>9234</f>
- <g>https://pear.php.net/get/Image_Color-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Image_Color-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

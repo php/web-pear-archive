@@ -17,6 +17,6 @@ SQL query.</d>
  <n>QA Release
 Bug #18855 Incorrect check for the last &quot;ORDER BY&quot; clause</n>
  <f>4213</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_PDO-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_PDO-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

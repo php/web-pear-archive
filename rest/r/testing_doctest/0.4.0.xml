@@ -29,6 +29,6 @@ There are several advantages in using Testing_DocTest:
 * implemented feature request #15911: improved stats display,
 * implemented feature request #15928: added a &quot;-t&quot; option to run only specified tests.</n>
  <f>18334</f>
- <g>https://pear.php.net/get/Testing_DocTest-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/Testing_DocTest-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

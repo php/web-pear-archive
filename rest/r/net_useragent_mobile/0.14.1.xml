@@ -21,6 +21,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <da>2003-10-12 15:51:00</da>
  <n>- removed a print statement for debugging in Net_UserAgent_Mobile::singleton().</n>
  <f>20974</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.14.1.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.14.1</g>
  <x xlink:href="package.0.14.1.xml"/>
 </r>

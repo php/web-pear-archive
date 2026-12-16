@@ -19,6 +19,6 @@ Directory layout
 - Request #13266: add Unicode BOM and conversion support 
   New option: targetEncoding</n>
  <f>4394</f>
- <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.5dev1.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_Renderer_CSV-0.1.5dev1</g>
  <x xlink:href="package.0.1.5dev1.xml"/>
 </r>

@@ -19,6 +19,6 @@ In addition to maintaining state, this FSM also maintains a user-defined payload
 - Defer updating state until after transitioning.
 - Pass the current and next states to callbacks.</n>
  <f>11704</f>
- <g>https://pear.php.net/get/FSM-1.4.0.tgz</g>
+ <g>https://pear.php.net/get/FSM-1.4.0</g>
  <x xlink:href="package.1.4.0.xml"/>
 </r>

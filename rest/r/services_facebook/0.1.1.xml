@@ -16,6 +16,6 @@
  <n>* Fixed parse error in Feed.php (Bug #14196)
 * Docblock cleanup</n>
  <f>384817</f>
- <g>https://pear.php.net/get/Services_Facebook-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Facebook-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

@@ -35,6 +35,6 @@ Other changes and fixes:
  * Additional class_exists() check in setAdapter() (request #19344)
  * Public suffix list updated to current version</n>
  <f>99127</f>
- <g>https://pear.php.net/get/HTTP_Request2-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request2-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

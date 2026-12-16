@@ -60,6 +60,6 @@ HTML_Progress2 2.3.0 requires now minimum PHP version 4.3.0 to work.
 - new method  setupAJAX()
 - new implementation of method registerAJAX() (renamed too)</n>
  <f>440831</f>
- <g>https://pear.php.net/get/HTML_Progress2-2.3.0a2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Progress2-2.3.0a2</g>
  <x xlink:href="package.2.3.0a2.xml"/>
 </r>

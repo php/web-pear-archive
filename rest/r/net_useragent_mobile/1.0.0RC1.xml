@@ -38,6 +38,6 @@ Defect Fixes
 - Added error control operators to all $_SERVER['HTTP_USER_AGENT'] to avoid PHP notices. (Bug #13128) (Net_UserAgent_Mobile)
 - Fixed a defect that the user agent string is not included in an error message raised from noMatch(). (Bug #13129) (Net_UserAgent_Mobile_Common)</n>
  <f>37639</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

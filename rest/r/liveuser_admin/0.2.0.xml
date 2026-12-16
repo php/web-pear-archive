@@ -73,6 +73,6 @@ to do so in under a hour!
 - getGroups() in the complex container was refactored and subgroup handling
   was reworked (BC break!)</n>
  <f>44337</f>
- <g>https://pear.php.net/get/LiveUser_Admin-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/LiveUser_Admin-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

@@ -20,6 +20,6 @@ Also Lzma2 compressed archives are supported with xz extension.</d>
  <n>* Fix Bug #27002: Filename manipulation vulnerabilities (CVE-2020-28948 /
    CVE-2020-28949) [mrook]</n>
  <f>21556</f>
- <g>https://pear.php.net/get/Archive_Tar-1.4.11.tgz</g>
+ <g>https://pear.php.net/get/Archive_Tar-1.4.11</g>
  <x xlink:href="package.1.4.11.xml"/>
 </r>

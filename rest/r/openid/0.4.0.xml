@@ -21,6 +21,6 @@
 * Fix bug #20331: Undefined offset: 1 in OpenID/Message.php
 * Implement request #18662: Unable to configure SSL settings.</n>
  <f>94807</f>
- <g>https://pear.php.net/get/OpenID-0.4.0.tgz</g>
+ <g>https://pear.php.net/get/OpenID-0.4.0</g>
  <x xlink:href="package.0.4.0.xml"/>
 </r>

@@ -57,6 +57,6 @@ Do not use &quot;pear install PHPDoc&quot; if you want phpDocumentor, use
 for PEAR users, the new --pear command-line switch will be a boon.  Leave it on
 by default if your package follows PEAR coding and directory naming standards</n>
  <f>2492945</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

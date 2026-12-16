@@ -30,6 +30,6 @@ XML_Unserializer:
 - Allow COMPLEXTYPE to be an array to be able to unserialize to arrays or objects
 - Allow the use of '#default' whenever one wants to specify an option for any other tag</n>
  <f>23230</f>
- <g>https://pear.php.net/get/XML_Serializer-0.18.0.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.18.0</g>
  <x xlink:href="package.0.18.0.xml"/>
 </r>

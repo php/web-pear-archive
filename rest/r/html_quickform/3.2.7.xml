@@ -45,6 +45,6 @@ Bugfixes:
 * Fixed Javascript error in hierselect element if option text was a number
   (bug #8497)</n>
  <f>102475</f>
- <g>https://pear.php.net/get/HTML_QuickForm-3.2.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm-3.2.7</g>
  <x xlink:href="package.3.2.7.xml"/>
 </r>

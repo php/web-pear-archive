@@ -38,6 +38,6 @@ New Features
 
 * If you set the 'collapse' key of a crossLink array to true, the unselected crossLink records will be hidden until you click the &quot;Show All&quot; link beneath them. This should help a lot for large amounts of records in crossLinks.</n>
  <f>53457</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.16.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.16.0</g>
  <x xlink:href="package.0.16.0.xml"/>
 </r>

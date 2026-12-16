@@ -39,6 +39,6 @@
  <n>* PR #83:  Drop track_errors from options
 * PR #84:  Fix PHP 8 compatibility issues</n>
  <f>291760</f>
- <g>https://pear.php.net/get/PEAR-1.10.8.tgz</g>
+ <g>https://pear.php.net/get/PEAR-1.10.8</g>
  <x xlink:href="package.1.10.8.xml"/>
 </r>

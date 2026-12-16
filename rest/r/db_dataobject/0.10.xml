@@ -24,6 +24,6 @@
 - generator now only replaces DB_DataObjects with extends variable if set, 
   you can use generator_rewrite_class to set what is a valid replacement.</n>
  <f>17522</f>
- <g>https://pear.php.net/get/DB_DataObject-0.10.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.10</g>
  <x xlink:href="package.0.10.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>- The Firebug handler's unit test now passes. (Bug 12674)
 - Fixed a PHP4 compatibility problem involving class_exists(). (Bug 12675)</n>
  <f>40607</f>
- <g>https://pear.php.net/get/Log-1.9.13.tgz</g>
+ <g>https://pear.php.net/get/Log-1.9.13</g>
  <x xlink:href="package.1.9.13.xml"/>
 </r>

@@ -24,6 +24,6 @@ release is named as Beta, instead of releasing a 5th RC version.
 #14728   add parseAddress(), thanks to Nicholas Williams!
 #14767   most CS issues should be solved</n>
  <f>6240</f>
- <g>https://pear.php.net/get/Net_IPv6-1.1.0b1.tgz</g>
+ <g>https://pear.php.net/get/Net_IPv6-1.1.0b1</g>
  <x xlink:href="package.1.1.0b1.xml"/>
 </r>

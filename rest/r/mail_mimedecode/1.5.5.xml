@@ -20,6 +20,6 @@
  ------ - ignore whitespace and trailing cr/lf in last section of split
          ------ - correct spacing on multi-line headers. now only striped for encoded data. (on previous line)</n>
  <f>11554</f>
- <g>https://pear.php.net/get/Mail_mimeDecode-1.5.5.tgz</g>
+ <g>https://pear.php.net/get/Mail_mimeDecode-1.5.5</g>
  <x xlink:href="package.1.5.5.xml"/>
 </r>

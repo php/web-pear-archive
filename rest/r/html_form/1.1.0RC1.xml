@@ -111,6 +111,6 @@ select: 4 should have been 5
 
 * Added tests.</n>
  <f>12516</f>
- <g>https://pear.php.net/get/HTML_Form-1.1.0RC1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Form-1.1.0RC1</g>
  <x xlink:href="package.1.1.0RC1.xml"/>
 </r>

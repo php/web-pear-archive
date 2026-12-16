@@ -27,6 +27,6 @@
  <da>2010-01-02 04:09:31</da>
  <n>Fixed Bug #16908 - When locale was set, and it changed the way numbers are formated, the output for floats was broken</n>
  <f>8582</f>
- <g>https://pear.php.net/get/Services_JSON-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/Services_JSON-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

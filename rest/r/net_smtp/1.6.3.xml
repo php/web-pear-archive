@@ -17,6 +17,6 @@
 - Add a note about $socket_options and OpenSSL.
 - Add Composer support.</n>
  <f>13387</f>
- <g>https://pear.php.net/get/Net_SMTP-1.6.3.tgz</g>
+ <g>https://pear.php.net/get/Net_SMTP-1.6.3</g>
  <x xlink:href="package.1.6.3.xml"/>
 </r>

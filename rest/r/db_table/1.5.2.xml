@@ -24,6 +24,6 @@ The DB_Table_Generator class auto-generates the php code necessary to create an 
 - Bug #13728: generator produced invalid variable names (e.g. containing a dot)
   (thanks to Peter Pawluczuk)</n>
  <f>116132</f>
- <g>https://pear.php.net/get/DB_Table-1.5.2.tgz</g>
+ <g>https://pear.php.net/get/DB_Table-1.5.2</g>
  <x xlink:href="package.1.5.2.xml"/>
 </r>

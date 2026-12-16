@@ -29,6 +29,6 @@ Main features:
 - fixed bug #13132 : &quot;choices&quot; not supported in xml definition (also added 
   &quot;force_posix&quot; attribute support in xml).</n>
  <f>25278</f>
- <g>https://pear.php.net/get/Console_CommandLine-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Console_CommandLine-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

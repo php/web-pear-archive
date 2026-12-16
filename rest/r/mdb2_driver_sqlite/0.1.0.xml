@@ -25,6 +25,6 @@
 - check if database_name is empty to determine if to connect in connect()
 - Warning: there are some serious issues on php5 HEAD on windows</n>
  <f>14143</f>
- <g>https://pear.php.net/get/MDB2_Driver_sqlite-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_sqlite-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

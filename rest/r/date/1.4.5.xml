@@ -23,6 +23,6 @@ to convert date strings between Gregorian and Human calendar formats.</d>
  <n>Same code base as 1.4.4-beta
 See 1.4.4 changelog for details</n>
  <f>52405</f>
- <g>https://pear.php.net/get/Date-1.4.5.tgz</g>
+ <g>https://pear.php.net/get/Date-1.4.5</g>
  <x xlink:href="package.1.4.5.xml"/>
 </r>

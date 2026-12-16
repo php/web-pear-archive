@@ -19,6 +19,6 @@
  <n>Change calls to &quot;new Element()&quot; to the current 
 	  &quot;new Science_Chemistry_Element()&quot;</n>
  <f>112811</f>
- <g>https://pear.php.net/get/Science_Chemistry-1.0.3.tgz</g>
+ <g>https://pear.php.net/get/Science_Chemistry-1.0.3</g>
  <x xlink:href="package.1.0.3.xml"/>
 </r>

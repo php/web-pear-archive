@@ -20,6 +20,6 @@ o declarated all vars to skip php warnings on high warning levels (Roger Keays)
 o some minor spelling errors  (Roger Keays)
 o fwrite must use '===' false instead of !fwrite (Roger Keays)</n>
  <f>5748</f>
- <g>https://pear.php.net/get/Mail_Mbox-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mbox-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

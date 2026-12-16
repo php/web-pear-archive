@@ -20,6 +20,6 @@ Services_Technorati provides an interface to all of the query types in Technorat
  <n>Removed 'query' from method names.
 		First release on PEAR site</n>
  <f>4188</f>
- <g>https://pear.php.net/get/Services_Technorati-0.5.5.tgz</g>
+ <g>https://pear.php.net/get/Services_Technorati-0.5.5</g>
  <x xlink:href="package.0.5.5.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <n>* wikilink rule now supports numbers as lower-case letters; turned off by default; turn it on with setRuleConf('wikilink', 'numbers', true) (thanks to Tobias Schlitt as the final convincer :-)
 * fixed bug 1476, problem with blockquote parsing (thanks Moritz Heidkamp)</n>
  <f>28734</f>
- <g>https://pear.php.net/get/Text_Wiki-0.17.tgz</g>
+ <g>https://pear.php.net/get/Text_Wiki-0.17</g>
  <x xlink:href="package.0.17.xml"/>
 </r>

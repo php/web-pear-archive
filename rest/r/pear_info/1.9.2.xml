@@ -23,6 +23,6 @@
 - add a counter of installed packages for each channel (in main page)
 - improve render and did not display maintainers empty list (in credits page)</n>
  <f>60722</f>
- <g>https://pear.php.net/get/PEAR_Info-1.9.2.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Info-1.9.2</g>
  <x xlink:href="package.1.9.2.xml"/>
 </r>

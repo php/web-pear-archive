@@ -22,6 +22,6 @@ Updated to package 2.0
 Bug #8391 - Case with no return
 Bug #11783 - PHPCS</n>
  <f>4371</f>
- <g>https://pear.php.net/get/Validate_NL-0.5.2.tgz</g>
+ <g>https://pear.php.net/get/Validate_NL-0.5.2</g>
  <x xlink:href="package.0.5.2.xml"/>
 </r>

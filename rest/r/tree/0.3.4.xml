@@ -39,6 +39,6 @@ This package has the following drivers:
  <da>2009-03-12 21:22:24</da>
  <n>* Fix Bug #14710: trailing spaces in files [dufuz]</n>
  <f>75227</f>
- <g>https://pear.php.net/get/Tree-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

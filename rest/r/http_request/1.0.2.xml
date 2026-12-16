@@ -17,6 +17,6 @@ Proxy Authentication etc.
  <da>2002-09-16 18:18:00</da>
  <n>Added cookie support</n>
  <f>5424</f>
- <g>https://pear.php.net/get/HTTP_Request-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/HTTP_Request-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

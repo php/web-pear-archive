@@ -25,6 +25,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
 - Added PEAR error handling.
 - Updated documentation.</n>
  <f>32867</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.4.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.4</g>
  <x xlink:href="package.0.4.xml"/>
 </r>

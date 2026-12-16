@@ -17,6 +17,6 @@
 -Added error return when enum options are not found
 -0.12.1 adds the missing file PopupSelect.php</n>
  <f>47094</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.12.1.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.12.1</g>
  <x xlink:href="package.0.12.1.xml"/>
 </r>

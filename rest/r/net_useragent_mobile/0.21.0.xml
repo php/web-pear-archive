@@ -22,6 +22,6 @@ The author of the HTTP::MobileAgent module is Tatsuhiko Miyagawa
  <n>- Added support for Vodafone 3G mobile phones (3GC).
 - Added support for DoCoMo's SO213iS, D253i, N253i, P253i, D253iWM, P213i, N900iL, N900iG, SH901iC, F901iC.</n>
  <f>27609</f>
- <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.21.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Mobile-0.21.0</g>
  <x xlink:href="package.0.21.0.xml"/>
 </r>

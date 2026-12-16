@@ -21,6 +21,6 @@ sieve scripts.</d>
 * Fixed STARTTLS detection
 * Allow $options[] to be passed to Net_Socket</n>
  <f>10649</f>
- <g>https://pear.php.net/get/Net_Sieve-1.1.2.tgz</g>
+ <g>https://pear.php.net/get/Net_Sieve-1.1.2</g>
  <x xlink:href="package.1.1.2.xml"/>
 </r>

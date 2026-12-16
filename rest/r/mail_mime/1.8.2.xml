@@ -28,6 +28,6 @@ using RFC2047 and/or RFC2231.</d>
  * Removed xmail.dtd, xmail.xsl from the package [alec]
  * Fixed handling of email addresses with quoted local part [alec]</n>
  <f>30914</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.2</g>
  <x xlink:href="package.1.8.2.xml"/>
 </r>

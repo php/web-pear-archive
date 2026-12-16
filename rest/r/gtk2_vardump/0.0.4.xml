@@ -15,6 +15,6 @@
  <da>2005-12-28 13:54:29</da>
  <n>Make dialog modal, so that the debugged application can't continue.</n>
  <f>5480</f>
- <g>https://pear.php.net/get/Gtk2_VarDump-0.0.4.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_VarDump-0.0.4</g>
  <x xlink:href="package.0.0.4.xml"/>
 </r>

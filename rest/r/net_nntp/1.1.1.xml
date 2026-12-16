@@ -17,6 +17,6 @@
  <da>2005-03-28 12:08:04</da>
  <n>- Net_NNTP_Client::connectAuthenticated() removed - it should only exist in the MAINT_1_2 branch for now (was not removed by mistake in the v1.1.0 release)</n>
  <f>13582</f>
- <g>https://pear.php.net/get/Net_NNTP-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Net_NNTP-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

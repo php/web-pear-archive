@@ -17,6 +17,6 @@
  <n>* Fixed a bug in SIZE handling (thanks to Steffen Hansen for bug report)
 * Marked as Stable</n>
  <f>5596</f>
- <g>https://pear.php.net/get/Net_LMTP-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_LMTP-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

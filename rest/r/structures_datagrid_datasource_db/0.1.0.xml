@@ -24,6 +24,6 @@ DataSource drivers instead.</d>
 Please note that this driver is deprecated. Consider using DBQuery or MDB2
 DataSource drivers instead.</n>
  <f>1865</f>
- <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DB-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Structures_DataGrid_DataSource_DB-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

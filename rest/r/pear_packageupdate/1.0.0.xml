@@ -34,6 +34,6 @@ on this package, and make this cool features a reality for the community.
 crash, and recovery of PEAR configuration (suggestion given by Christian Weiske
 already in same condition for PEAR_Info).</n>
  <f>50832</f>
- <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.0.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageUpdate-1.0.0</g>
  <x xlink:href="package.1.0.0.xml"/>
 </r>

@@ -29,6 +29,6 @@ Feature additions:
 Bug fixes:
 * fix bug #7110: mapPhar security error</n>
  <f>111164</f>
- <g>https://pear.php.net/get/PHP_Archive-0.8.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_Archive-0.8.0</g>
  <x xlink:href="package.0.8.0.xml"/>
 </r>

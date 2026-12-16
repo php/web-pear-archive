@@ -17,6 +17,6 @@
  <da>2017-06-27 08:33:20</da>
  <n>* Bug #21222:  PHP 7.2 compatibility: Upgrade to Archive_Tar 1.4.3 needed</n>
  <f>1192882</f>
- <g>https://pear.php.net/get/pearweb_phars-1.10.7.tgz</g>
+ <g>https://pear.php.net/get/pearweb_phars-1.10.7</g>
  <x xlink:href="package.1.10.7.xml"/>
 </r>

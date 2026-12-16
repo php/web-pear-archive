@@ -25,6 +25,6 @@ directory searching, as well as a slew of other cool features.
 * silence errors if mapTreeMultiple() encounters an unreadable
   directory (thanks to Erik Stainsby)</n>
  <f>6809</f>
- <g>https://pear.php.net/get/File_Find-1.2.1.tgz</g>
+ <g>https://pear.php.net/get/File_Find-1.2.1</g>
  <x xlink:href="package.1.2.1.xml"/>
 </r>

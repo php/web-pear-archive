@@ -82,6 +82,6 @@ http://localhost/pear/PhpDocumentor is the web interface</d>
 Includes these Sourceforge items:
 * [2155014] fatal error when parsing 'myclass extends DOMDocument'</n>
  <f>1534088</f>
- <g>https://pear.php.net/get/PhpDocumentor-1.4.4.tgz</g>
+ <g>https://pear.php.net/get/PhpDocumentor-1.4.4</g>
  <x xlink:href="package.1.4.4.xml"/>
 </r>

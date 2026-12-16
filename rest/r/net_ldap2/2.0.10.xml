@@ -28,6 +28,6 @@
 * Bugfix for #17770. Some Net_LDAP2 files were included with relative path (&quot;Util.php&quot;), not absolute (&quot;Net/LDAP2/Util.php&quot;).
 * Bugfix for #17314. LDIF support for attributes with modifiers (&quot;attr1;binary&quot;).</n>
  <f>89935</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.10.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.10</g>
  <x xlink:href="package.2.0.10.xml"/>
 </r>

@@ -16,6 +16,6 @@
  <n>* Fix security bug: Remote Code Execution.
   Thanks to Craig Arendt of Stratum Security for reporting the bug.</n>
  <f>140109</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.5.7.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.5.7</g>
  <x xlink:href="package.0.5.7.xml"/>
 </r>

@@ -38,6 +38,6 @@ the 1.2 and the 1.3+ releases.
 Changes in this release:
 - Changed tests to work with current versions of PHPUnit.</n>
  <f>50479</f>
- <g>https://pear.php.net/get/DB_NestedSet-1.4.1.tgz</g>
+ <g>https://pear.php.net/get/DB_NestedSet-1.4.1</g>
  <x xlink:href="package.1.4.1.xml"/>
 </r>

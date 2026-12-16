@@ -19,6 +19,6 @@
   (Invalid characters, bug #23516)
 - Installs correctly the CLI tools</n>
  <f>32821</f>
- <g>https://pear.php.net/get/PEAR_Frontend_Web-0.3.tgz</g>
+ <g>https://pear.php.net/get/PEAR_Frontend_Web-0.3</g>
  <x xlink:href="package.0.3.xml"/>
 </r>

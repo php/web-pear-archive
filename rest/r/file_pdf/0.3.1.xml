@@ -17,6 +17,6 @@
 * Always reset position to the left margin before starting footers.
 * Fixed fill color overwriting text color (PEAR Bug #12310).</n>
  <f>31202</f>
- <g>https://pear.php.net/get/File_PDF-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/File_PDF-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

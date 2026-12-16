@@ -40,6 +40,6 @@ open todo items:
 - ensure that all primary/unique/foreign key handling is only in the contraint methods
 - enable use of read() for LOBs to read a LOB in chunks</n>
  <f>23317</f>
- <g>https://pear.php.net/get/MDB2_Driver_oci8-0.3.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_oci8-0.3.0</g>
  <x xlink:href="package.0.3.0.xml"/>
 </r>

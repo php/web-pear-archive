@@ -19,6 +19,6 @@ Changed RSS feeds for homepage
 Individual bugs now render Baetle (RDF)
 Improved homepage to focus on the human side(s) of PEAR</n>
  <f>28002</f>
- <g>https://pear.php.net/get/pearweb_pepr-1.0.2.tgz</g>
+ <g>https://pear.php.net/get/pearweb_pepr-1.0.2</g>
  <x xlink:href="package.1.0.2.xml"/>
 </r>

@@ -37,6 +37,6 @@
   -- Thanks to Sebastian Bergmann for the patch.
 - Fixed bug #12517 : getNewlineAfter() and dos files</n>
  <f>202496</f>
- <g>https://pear.php.net/get/PHP_CodeSniffer-1.0.0RC3.tgz</g>
+ <g>https://pear.php.net/get/PHP_CodeSniffer-1.0.0RC3</g>
  <x xlink:href="package.1.0.0RC3.xml"/>
 </r>

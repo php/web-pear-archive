@@ -47,6 +47,6 @@ DB is compatible with PHP 5.</d>
  <da>2014-11-27 17:24:34</da>
  <n>* Fix bug #20447 (Have quoteString() remove quotes like it used to)</n>
  <f>131693</f>
- <g>https://pear.php.net/get/DB-1.8.2.tgz</g>
+ <g>https://pear.php.net/get/DB-1.8.2</g>
  <x xlink:href="package.1.8.2.xml"/>
 </r>

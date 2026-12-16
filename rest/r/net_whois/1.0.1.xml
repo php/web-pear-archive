@@ -22,6 +22,6 @@ Bug #4859 DB_FETCHMODE_ASSOC and CaseSensitiveField
 Bug #6348 Using = before domain name hangs ?
 Bug #14799  Improve PHPCS results</n>
  <f>3786</f>
- <g>https://pear.php.net/get/Net_Whois-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Whois-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

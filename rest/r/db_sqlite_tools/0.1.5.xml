@@ -20,6 +20,6 @@ extension</d>
  <da>2006-05-26 13:31:31</da>
  <n>* Fixed bug: print_r() with no return value</n>
  <f>18757</f>
- <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.5.tgz</g>
+ <g>https://pear.php.net/get/DB_Sqlite_Tools-0.1.5</g>
  <x xlink:href="package.0.1.5.xml"/>
 </r>

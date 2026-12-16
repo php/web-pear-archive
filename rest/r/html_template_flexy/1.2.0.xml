@@ -77,6 +77,6 @@ to use it too!)
           (they should really be examples, that end user can modify, rather than a method)
   #3145 - fixed missing ; in an error message.</n>
  <f>117845</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-1.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-1.2.0</g>
  <x xlink:href="package.1.2.0.xml"/>
 </r>

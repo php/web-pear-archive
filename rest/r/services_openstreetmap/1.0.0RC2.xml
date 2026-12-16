@@ -23,6 +23,6 @@
 * Support for OAuth has been added (thanks to khvalov)
 * Support for variable times around sunset/sunrise has been added.</n>
  <f>773206</f>
- <g>https://pear.php.net/get/Services_OpenStreetMap-1.0.0RC2.tgz</g>
+ <g>https://pear.php.net/get/Services_OpenStreetMap-1.0.0RC2</g>
  <x xlink:href="package.1.0.0RC2.xml"/>
 </r>

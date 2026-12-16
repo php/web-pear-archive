@@ -74,6 +74,6 @@
 - setRememberCookie() no longer accepts a remember parameter
 - added PDO backend and optional pdo based config for example5</n>
  <f>74181</f>
- <g>https://pear.php.net/get/LiveUser-0.16.8.tgz</g>
+ <g>https://pear.php.net/get/LiveUser-0.16.8</g>
  <x xlink:href="package.0.16.8.xml"/>
 </r>

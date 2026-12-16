@@ -35,6 +35,6 @@ However, it still has a very simple set of goals.
 Note: Filter features of original HTML_Template_Flexy are now depreciated.
 Note: This is not backwards compatible with version 0.1!</n>
  <f>28015</f>
- <g>https://pear.php.net/get/HTML_Template_Flexy-0.2.tgz</g>
+ <g>https://pear.php.net/get/HTML_Template_Flexy-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

@@ -49,6 +49,6 @@ Some other bugs need a new release of PEAR (1.4.7 ?)
 - Bug #6537: wrong export compatible v1 dependencies list with exclude limit
 - Bug #6576: PFM2 run in trouble with sessions</n>
  <f>70379</f>
- <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a6.tgz</g>
+ <g>https://pear.php.net/get/PEAR_PackageFileManager-1.6.0a6</g>
  <x xlink:href="package.1.6.0a6.xml"/>
 </r>

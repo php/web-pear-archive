@@ -16,6 +16,6 @@
  <n>* PR #1: added support for XML &quot;nillable&quot; when using SOAP overload extension
 * PR #3: added composer support</n>
  <f>86450</f>
- <g>https://pear.php.net/get/SOAP-0.14.0.tgz</g>
+ <g>https://pear.php.net/get/SOAP-0.14.0</g>
  <x xlink:href="package.0.14.0.xml"/>
 </r>

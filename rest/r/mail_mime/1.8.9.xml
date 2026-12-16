@@ -27,6 +27,6 @@ using RFC2047 and/or RFC2231.</d>
 * Fixed Bug #20226: Mail_mimePart::encodeHeader does not encode ISO-2022-JP string [alec]
 * Fixed Bug #20222: Broken Compatybility with PHP4 [alec]</n>
  <f>33796</f>
- <g>https://pear.php.net/get/Mail_Mime-1.8.9.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.8.9</g>
  <x xlink:href="package.1.8.9.xml"/>
 </r>

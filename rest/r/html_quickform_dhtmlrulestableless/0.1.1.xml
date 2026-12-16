@@ -30,6 +30,6 @@ echo $form-&gt;display();</d>
  <da>2006-07-11 15:05:27</da>
  <n>initial PEAR release</n>
  <f>4048</f>
- <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_DHTMLRulesTableless-0.1.1</g>
  <x xlink:href="package.0.1.1.xml"/>
 </r>

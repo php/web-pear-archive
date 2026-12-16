@@ -17,6 +17,6 @@
  <n>* Stable release
 * Switched Tests to PHPUnit3</n>
  <f>70637</f>
- <g>https://pear.php.net/get/File_Bittorrent-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/File_Bittorrent-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

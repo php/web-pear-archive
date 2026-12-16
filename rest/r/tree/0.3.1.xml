@@ -27,6 +27,6 @@ from either structure to another (from XML into DB).</d>
  <da>2007-06-23 18:37:26</da>
  <n>* Fix Bug #11365 Tree class doesnt contains raiseError method</n>
  <f>75170</f>
- <g>https://pear.php.net/get/Tree-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/Tree-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

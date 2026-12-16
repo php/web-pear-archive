@@ -61,6 +61,6 @@ Minor  feature and fix release. (Basically a yearly release now..)
       #19479 - link loaded test was incorrect
       #19475 - comment out a few echos that got left in</n>
  <f>80134</f>
- <g>https://pear.php.net/get/DB_DataObject-1.11.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.11.2</g>
  <x xlink:href="package.1.11.2.xml"/>
 </r>

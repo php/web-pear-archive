@@ -23,6 +23,6 @@ to RFC 6415 (host-meta + lrdd).</d>
  <da>2024-03-10 14:02:21</da>
  <n>- Fix user-agent header</n>
  <f>12802</f>
- <g>https://pear.php.net/get/Net_WebFinger-0.4.1.tgz</g>
+ <g>https://pear.php.net/get/Net_WebFinger-0.4.1</g>
  <x xlink:href="package.0.4.1.xml"/>
 </r>

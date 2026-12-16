@@ -21,6 +21,6 @@ The frontend is a clientside javascript dialog that goes through the misspelt wo
 - The word delimiter is now settable from setOption().  This is a regular expression character class.
 - Added ability to change all text from setOption().</n>
  <f>7448</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Rule_Spelling-0.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Rule_Spelling-0.2.0</g>
  <x xlink:href="package.0.2.0.xml"/>
 </r>

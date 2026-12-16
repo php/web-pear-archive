@@ -22,6 +22,6 @@
 * Only key-value associative arrays are now used, XHTML compliant (Alexey Borzov)
 * Fix a bug related to getAttribute case sensitivity detected by Ian Harder #22628 (Alexey Borzov)</n>
  <f>3008</f>
- <g>https://pear.php.net/get/HTML_Common-1.1.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common-1.1</g>
  <x xlink:href="package.1.1.xml"/>
 </r>

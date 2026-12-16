@@ -20,6 +20,6 @@ Services_Technorati provides an interface to all of the query types in Technorat
 Refactored most calls and broke up _sendRequest method
 Fixed typos in comments</n>
  <f>6057</f>
- <g>https://pear.php.net/get/Services_Technorati-0.6.4beta.tgz</g>
+ <g>https://pear.php.net/get/Services_Technorati-0.6.4beta</g>
  <x xlink:href="package.0.6.4beta.xml"/>
 </r>

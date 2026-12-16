@@ -23,6 +23,6 @@ Since version 0.8 the package is able to treat XML documents like the simplexml 
  <n>Bugfix release:
 - XML_Unserializer now again extends PEAR to use PEAR error management</n>
  <f>16460</f>
- <g>https://pear.php.net/get/XML_Serializer-0.14.1.tgz</g>
+ <g>https://pear.php.net/get/XML_Serializer-0.14.1</g>
  <x xlink:href="package.0.14.1.xml"/>
 </r>

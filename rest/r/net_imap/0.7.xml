@@ -17,6 +17,6 @@
  <n>- Fixed bug in mailboxExist
 - Fixed bug #55</n>
  <f>26063</f>
- <g>https://pear.php.net/get/Net_IMAP-0.7.tgz</g>
+ <g>https://pear.php.net/get/Net_IMAP-0.7</g>
  <x xlink:href="package.0.7.xml"/>
 </r>

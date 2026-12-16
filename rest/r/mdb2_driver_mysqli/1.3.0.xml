@@ -22,6 +22,6 @@
   because this prevents lastInsertID() from working
 - migrated to package.xml version 2</n>
  <f>33833</f>
- <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.3.0.tgz</g>
+ <g>https://pear.php.net/get/MDB2_Driver_mysqli-1.3.0</g>
  <x xlink:href="package.1.3.0.xml"/>
 </r>

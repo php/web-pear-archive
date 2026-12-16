@@ -21,6 +21,6 @@
  <da>2002-07-12 05:07:00</da>
  <n>Removed list method call, First upload as pear package. - Documentation now in PEAR Manual</n>
  <f>13363</f>
- <g>https://pear.php.net/get/DB_DataObject-0.2.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-0.2</g>
  <x xlink:href="package.0.2.xml"/>
 </r>

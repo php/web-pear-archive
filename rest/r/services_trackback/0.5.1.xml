@@ -20,6 +20,6 @@
 * Fix PEAR_Error issue in test cases.
 * Added development environment include_path settings to test runner.</n>
  <f>16761</f>
- <g>https://pear.php.net/get/Services_Trackback-0.5.1.tgz</g>
+ <g>https://pear.php.net/get/Services_Trackback-0.5.1</g>
  <x xlink:href="package.0.5.1.xml"/>
 </r>

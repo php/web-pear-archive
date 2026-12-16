@@ -33,6 +33,6 @@ spawning standalone daemons, and for example includes:
  * Fixed bug: Restart waits on child process &amp; blocks parent
  * Serious tesing done by Arne Wieding. Thanks.</n>
  <f>32352</f>
- <g>https://pear.php.net/get/System_Daemon-0.6.9.tgz</g>
+ <g>https://pear.php.net/get/System_Daemon-0.6.9</g>
  <x xlink:href="package.0.6.9.xml"/>
 </r>

@@ -17,6 +17,6 @@
  <da>2008-04-11 14:22:51</da>
  <n>Adjust to PHP-Gtk2 stable's version API changes</n>
  <f>6571</f>
- <g>https://pear.php.net/get/Gtk2_IndexedComboBox-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/Gtk2_IndexedComboBox-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

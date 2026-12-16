@@ -23,6 +23,6 @@
 -Fixed further problems with ElementTable (crossLinks with extraFields / tripleLinks)
 -Fixed warnings when no links are defined (bug #3941)</n>
  <f>48298</f>
- <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.13.0.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject_FormBuilder-0.13.0</g>
  <x xlink:href="package.0.13.0.xml"/>
 </r>

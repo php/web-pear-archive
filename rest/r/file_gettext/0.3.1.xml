@@ -16,6 +16,6 @@
  <da>2004-12-06 03:01:37</da>
  <n>* Fixed handling of magic number (corrupt MO files with PHP5)</n>
  <f>4811</f>
- <g>https://pear.php.net/get/File_Gettext-0.3.1.tgz</g>
+ <g>https://pear.php.net/get/File_Gettext-0.3.1</g>
  <x xlink:href="package.0.3.1.xml"/>
 </r>

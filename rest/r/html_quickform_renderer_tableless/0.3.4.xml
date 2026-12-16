@@ -28,6 +28,6 @@ echo $renderer-&gt;toHtml();</d>
  <da>2006-09-18 15:24:36</da>
  <n></n>
  <f>5242</f>
- <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.3.4.tgz</g>
+ <g>https://pear.php.net/get/HTML_QuickForm_Renderer_Tableless-0.3.4</g>
  <x xlink:href="package.0.3.4.xml"/>
 </r>

@@ -26,6 +26,6 @@
 * Fixed some minor issues with Net_LDAP2_Filter and Net_LDAP2-&gt;dnExists()
 * Added NOT filter to Net_LDAP2_Filter::create() so negating is more easily now</n>
  <f>90846</f>
- <g>https://pear.php.net/get/Net_LDAP2-2.0.12.tgz</g>
+ <g>https://pear.php.net/get/Net_LDAP2-2.0.12</g>
  <x xlink:href="package.2.0.12.xml"/>
 </r>

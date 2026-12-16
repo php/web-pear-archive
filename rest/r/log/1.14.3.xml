@@ -15,6 +15,6 @@
  <da>2024-02-07 10:07:57</da>
  <n>- Correct Composer minimum PHP version constraint</n>
  <f>45536</f>
- <g>https://pear.php.net/get/Log-1.14.3.tgz</g>
+ <g>https://pear.php.net/get/Log-1.14.3</g>
  <x xlink:href="package.1.14.3.xml"/>
 </r>

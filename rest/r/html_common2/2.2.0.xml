@@ -21,6 +21,6 @@
 * Fixed composer autoloading to prevent errors on classmap generation,
   see https://github.com/pear/HTML_QuickForm2/issues/4</n>
  <f>8884</f>
- <g>https://pear.php.net/get/HTML_Common2-2.2.0.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common2-2.2.0</g>
  <x xlink:href="package.2.2.0.xml"/>
 </r>

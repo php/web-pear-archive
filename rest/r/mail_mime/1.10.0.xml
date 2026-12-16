@@ -26,6 +26,6 @@ using RFC2047 and/or RFC2231.</d>
  <n>* Add possibility to add externally created Mail_mimePart objects as attachments [alec]
 * Add possibility to set preamble text for multipart messages [alec]</n>
  <f>35375</f>
- <g>https://pear.php.net/get/Mail_Mime-1.10.0.tgz</g>
+ <g>https://pear.php.net/get/Mail_Mime-1.10.0</g>
  <x xlink:href="package.1.10.0.xml"/>
 </r>

@@ -18,6 +18,6 @@
 - Fixed bug #10041; update_id now parsed.
 - Fixed bug #10022 Filename bug fixed.</n>
  <f>8242</f>
- <g>https://pear.php.net/get/Net_MPD-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_MPD-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

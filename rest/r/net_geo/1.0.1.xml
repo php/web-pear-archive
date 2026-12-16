@@ -21,6 +21,6 @@ or AS number. Makes use of CAIDA Net_Geo lookup or locaizer extension.
 * Bug #10 fixed
 * Typo in example fixed.</n>
  <f>6468</f>
- <g>https://pear.php.net/get/Net_Geo-1.0.1.tgz</g>
+ <g>https://pear.php.net/get/Net_Geo-1.0.1</g>
  <x xlink:href="package.1.0.1.xml"/>
 </r>

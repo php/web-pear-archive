@@ -20,6 +20,6 @@ The Log_file class now registers its own destructor to ensure that the logfile i
 
 A ZendEngine 1 incompatibility was introduced in the previous release.  This has been corrrected.</n>
  <f>11263</f>
- <g>https://pear.php.net/get/Log-1.6.4.tgz</g>
+ <g>https://pear.php.net/get/Log-1.6.4</g>
  <x xlink:href="package.1.6.4.xml"/>
 </r>

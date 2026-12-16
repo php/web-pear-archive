@@ -41,6 +41,6 @@ Major features:
   to be used (LDAP or LDAP2). Then simply run
   'pear run-tests -p XML_Query2XML'</n>
  <f>142137</f>
- <g>https://pear.php.net/get/XML_Query2XML-1.7.0RC1.tgz</g>
+ <g>https://pear.php.net/get/XML_Query2XML-1.7.0RC1</g>
  <x xlink:href="package.1.7.0RC1.xml"/>
 </r>

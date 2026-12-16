@@ -22,6 +22,6 @@
 * Properly document getAttribute() method (bug #5704), fix PHPDoc comments
   for several other methods</n>
  <f>4746</f>
- <g>https://pear.php.net/get/HTML_Common-1.2.3.tgz</g>
+ <g>https://pear.php.net/get/HTML_Common-1.2.3</g>
  <x xlink:href="package.1.2.3.xml"/>
 </r>

@@ -26,6 +26,6 @@ mails every few minutes) by crontab or in other way.</d>
 - better error handling in the MDB2 container
 - code cleanup</n>
  <f>18192</f>
- <g>https://pear.php.net/get/Mail_Queue-1.2.2.tgz</g>
+ <g>https://pear.php.net/get/Mail_Queue-1.2.2</g>
  <x xlink:href="package.1.2.2.xml"/>
 </r>

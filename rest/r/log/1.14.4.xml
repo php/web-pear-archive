@@ -15,6 +15,6 @@
  <da>2024-02-20 16:02:02</da>
  <n>- Correct syslog handler $name typing.</n>
  <f>45534</f>
- <g>https://pear.php.net/get/Log-1.14.4.tgz</g>
+ <g>https://pear.php.net/get/Log-1.14.4</g>
  <x xlink:href="package.1.14.4.xml"/>
 </r>

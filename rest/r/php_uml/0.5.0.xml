@@ -34,6 +34,6 @@ PHP_UML:
 * Namespace comments support
 * acceptedExtension and ignoredDirectories properties deprecated, in favour of setMatchPatterns() and setIgnorePatterns() (accept wildcards)</n>
  <f>513271</f>
- <g>https://pear.php.net/get/PHP_UML-0.5.0.tgz</g>
+ <g>https://pear.php.net/get/PHP_UML-0.5.0</g>
  <x xlink:href="package.0.5.0.xml"/>
 </r>

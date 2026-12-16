@@ -17,6 +17,6 @@ http://pear.php.net/manual/.</d>
  <da>2008-11-30 08:45:04</da>
  <n>* Fixed bug #12220: potential problems with global var use (Patch by Christian Weiske)</n>
  <f>4357</f>
- <g>https://pear.php.net/get/Text_Password-1.1.1.tgz</g>
+ <g>https://pear.php.net/get/Text_Password-1.1.1</g>
  <x xlink:href="package.1.1.1.xml"/>
 </r>

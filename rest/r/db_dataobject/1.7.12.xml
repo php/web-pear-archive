@@ -23,6 +23,6 @@
 #3898 - mysqli quote bug fixed. (Greg Beaver)
 #------ provisional support for mysql blobs in Cast object (Antony Jankelowitz)</n>
  <f>49860</f>
- <g>https://pear.php.net/get/DB_DataObject-1.7.12.tgz</g>
+ <g>https://pear.php.net/get/DB_DataObject-1.7.12</g>
  <x xlink:href="package.1.7.12.xml"/>
 </r>

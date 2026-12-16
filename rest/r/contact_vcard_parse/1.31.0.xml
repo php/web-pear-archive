@@ -20,6 +20,6 @@
 * fixed issues similar for bug 4445 in ADR and GEO fields
 * added eyeball-test files to the package</n>
  <f>7288</f>
- <g>https://pear.php.net/get/Contact_Vcard_Parse-1.31.0.tgz</g>
+ <g>https://pear.php.net/get/Contact_Vcard_Parse-1.31.0</g>
  <x xlink:href="package.1.31.0.xml"/>
 </r>

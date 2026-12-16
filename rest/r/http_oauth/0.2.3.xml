@@ -16,6 +16,6 @@
  <n>* Fixed GH issue #10.  don't use reset() to get the first array value
 * Disabled E_DEPRECTED error logging when creating packages</n>
  <f>54213</f>
- <g>https://pear.php.net/get/HTTP_OAuth-0.2.3.tgz</g>
+ <g>https://pear.php.net/get/HTTP_OAuth-0.2.3</g>
  <x xlink:href="package.0.2.3.xml"/>
 </r>

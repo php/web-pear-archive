@@ -21,6 +21,6 @@
 + Extra documentation
 * Replaced addNewLine + addIndent for addNewLineIndent</n>
  <f>36963</f>
- <g>https://pear.php.net/get/PHP_Beautifier-0.0.9.tgz</g>
+ <g>https://pear.php.net/get/PHP_Beautifier-0.0.9</g>
  <x xlink:href="package.0.0.9.xml"/>
 </r>

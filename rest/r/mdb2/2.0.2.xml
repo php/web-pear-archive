@@ -87,6 +87,6 @@ open todo items:
 - add support for ADODB style &quot;smart transactions&quot;:
   http://phplens.com/lens/adodb/docs-adodb.htm#ex11</n>
  <f>87306</f>
- <g>https://pear.php.net/get/MDB2-2.0.2.tgz</g>
+ <g>https://pear.php.net/get/MDB2-2.0.2</g>
  <x xlink:href="package.2.0.2.xml"/>
 </r>

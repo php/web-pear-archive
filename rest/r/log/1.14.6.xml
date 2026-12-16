@@ -15,6 +15,6 @@
  <da>2025-07-26 20:27:30</da>
  <n>- Fix composite handler boolean return values</n>
  <f>45503</f>
- <g>https://pear.php.net/get/Log-1.14.6.tgz</g>
+ <g>https://pear.php.net/get/Log-1.14.6</g>
  <x xlink:href="package.1.14.6.xml"/>
 </r>

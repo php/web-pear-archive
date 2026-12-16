@@ -19,6 +19,6 @@
  <n>* Fix lot of CS issues
 * Add renderer for QA_PEAR_CI_StatusOverview integration</n>
  <f>17405</f>
- <g>https://pear.php.net/get/QA_Peardoc_Coverage-1.1.0.tgz</g>
+ <g>https://pear.php.net/get/QA_Peardoc_Coverage-1.1.0</g>
  <x xlink:href="package.1.1.0.xml"/>
 </r>

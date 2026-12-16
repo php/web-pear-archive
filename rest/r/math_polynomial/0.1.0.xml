@@ -25,6 +25,6 @@ as add, multiply, divide, etc.
 * Added method: PolynomialOp::getAntiDerivative()
 * Added behavior related methods: PolynomialOp::isEven(), PolynomialOp::isOdd(), PolynomialOp::getEndBehavior()</n>
  <f>13846</f>
- <g>https://pear.php.net/get/Math_Polynomial-0.1.0.tgz</g>
+ <g>https://pear.php.net/get/Math_Polynomial-0.1.0</g>
  <x xlink:href="package.0.1.0.xml"/>
 </r>

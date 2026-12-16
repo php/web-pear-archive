@@ -40,6 +40,6 @@
 * Implement Feature #10824: Missing link to elections [davidc]
 * Implement Feature #10826: Missing &quot;select all&quot; notes [davidc]</n>
  <f>941189</f>
- <g>https://pear.php.net/get/pearweb-1.14.0.tgz</g>
+ <g>https://pear.php.net/get/pearweb-1.14.0</g>
  <x xlink:href="package.1.14.0.xml"/>
 </r>

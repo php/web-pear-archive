@@ -21,6 +21,6 @@
       * on create, check if a table exists before creating it
       * on delete, check if other translations share the same table before dropping it</n>
  <f>16202</f>
- <g>https://pear.php.net/get/Translation-1.2.6.tgz</g>
+ <g>https://pear.php.net/get/Translation-1.2.6</g>
  <x xlink:href="package.1.2.6.xml"/>
 </r>

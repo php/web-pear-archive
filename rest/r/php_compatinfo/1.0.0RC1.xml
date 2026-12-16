@@ -19,6 +19,6 @@ which shows which functions require which version and CLI output script
  <n>Now doesn't detect foo::bar() or $foo-&gt;bar() as a function call.
 State moved to beta, first RC.</n>
  <f>93321</f>
- <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/PHP_CompatInfo-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>

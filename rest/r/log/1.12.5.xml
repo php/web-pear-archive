@@ -16,6 +16,6 @@
  <n>- Corrected the &quot;levels&quot; unit test on 32-bit systems. (Bug 18099)
 - Corrected quote handling in Firebug console output. (Bug 18141)</n>
  <f>46311</f>
- <g>https://pear.php.net/get/Log-1.12.5.tgz</g>
+ <g>https://pear.php.net/get/Log-1.12.5</g>
  <x xlink:href="package.1.12.5.xml"/>
 </r>

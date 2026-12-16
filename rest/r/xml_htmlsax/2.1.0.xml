@@ -27,6 +27,6 @@
  <da>2003-09-10 06:47:00</da>
  <n>* Well (unit) tested with SimpleTest</n>
  <f>15745</f>
- <g>https://pear.php.net/get/XML_HTMLSax-2.1.0.tgz</g>
+ <g>https://pear.php.net/get/XML_HTMLSax-2.1.0</g>
  <x xlink:href="package.2.1.0.xml"/>
 </r>

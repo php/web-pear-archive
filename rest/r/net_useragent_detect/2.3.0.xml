@@ -25,6 +25,6 @@ version 1.3 of Horde.</d>
 * Added new feature detection for if a browsers has CSS2
 * Fixed a bug that crashed the script when running with APC</n>
  <f>10178</f>
- <g>https://pear.php.net/get/Net_UserAgent_Detect-2.3.0.tgz</g>
+ <g>https://pear.php.net/get/Net_UserAgent_Detect-2.3.0</g>
  <x xlink:href="package.2.3.0.xml"/>
 </r>

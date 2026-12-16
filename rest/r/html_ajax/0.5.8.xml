@@ -16,6 +16,6 @@
  <n>* Fix security bug #21165, CVE-2017-5677: Possible Remote Code Execution through unserializer
   Thanks to Egidio Romano for reporting the bug.</n>
  <f>140357</f>
- <g>https://pear.php.net/get/HTML_AJAX-0.5.8.tgz</g>
+ <g>https://pear.php.net/get/HTML_AJAX-0.5.8</g>
  <x xlink:href="package.0.5.8.xml"/>
 </r>

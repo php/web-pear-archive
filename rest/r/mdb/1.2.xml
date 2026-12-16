@@ -58,6 +58,6 @@ MDB_mssql:
 test suite:
 - fixed typo in the output of console test results</n>
  <f>214556</f>
- <g>https://pear.php.net/get/MDB-1.2.tgz</g>
+ <g>https://pear.php.net/get/MDB-1.2</g>
  <x xlink:href="package.1.2.xml"/>
 </r>

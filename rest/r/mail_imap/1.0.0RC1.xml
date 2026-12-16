@@ -30,6 +30,6 @@ Fixed missing `empty` in getQuota method.
 MAIL_IMAP_CLEAR_FLAGS option added for setFlags() method, new constant toggles
 flag operation to imap_clearflag_full instead of imap_setflag_full.</n>
  <f>16817</f>
- <g>https://pear.php.net/get/Mail_IMAP-1.0.0RC1.tgz</g>
+ <g>https://pear.php.net/get/Mail_IMAP-1.0.0RC1</g>
  <x xlink:href="package.1.0.0RC1.xml"/>
 </r>
